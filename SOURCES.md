@@ -6,7 +6,7 @@ Every place `harvest.py` looks for candidates, capped at 100. Past the
 cap a new source has to displace a worse one: move the loser to the
 [retired](#retired) table with a reason, so nobody re-adds it next month.
 
-`100/100 active` · `17 retired` · updated 2026-11-28
+`100/100 active` · `17 retired` · updated 2026-11-29
 
 | group | what it means | sources |
 |---|---|---:|
@@ -26,20 +26,20 @@ Health is counted by `harvest.py` and written to `source_health.json`: `warn` is
 | [404media](https://www.404media.co/rss/) | `rss` | 14d window | 2026-09-13 | `ok` <sub>15 items</sub> |
 | [9to5google](https://9to5google.com/feed/)<br><sub>Google product changes, ahead of the official post</sub> | `rss` | 7d window | 2026-09-13 | `ok` <sub>100 items</sub> |
 | [arstechnica](https://feeds.arstechnica.com/arstechnica/index) | `rss` | 7d window | 2026-09-13 | `ok` <sub>20 items</sub> |
-| [aws-whats-new](https://aws.amazon.com/about-aws/whats-new/recent/feed/)<br><sub>high volume; the end-of-support notices are the point</sub> | `rss` | 7d window | 2026-09-13 | `ok` <sub>69 items</sub> |
+| [aws-whats-new](https://aws.amazon.com/about-aws/whats-new/recent/feed/)<br><sub>high volume; the end-of-support notices are the point</sub> | `rss` | 7d window | 2026-09-13 | `ok` <sub>63 items</sub> |
 | [cloudflare-blog](https://blog.cloudflare.com/rss/) | `rss` | 21d window | 2026-09-13 | `ok` <sub>14 items</sub> |
 | [github-changelog](https://github.blog/changelog/feed/)<br><sub>ships deprecations and forced migrations first</sub> | `rss` | 14d window | 2026-09-13 | `ok` <sub>10 items</sub> |
 | [google-workspace-updates](https://workspaceupdates.googleblog.com/atom.xml)<br><sub>every Workspace change, including the removals</sub> | `rss` | 14d window | 2026-09-13 | `ok` <sub>25 items</sub> |
-| [hn-deprecated-api](https://hn.algolia.com/?query=deprecating%20API&tags=story&sort=byDate) | `hn_algolia` | "deprecating API" · ≥20 pts · 14d | 2026-09-12 | `retire?` <sub>0 failed / 32 dry runs in a row</sub> |
-| [hn-end-of-life](https://hn.algolia.com/?query=end%20of%20life&tags=story&sort=byDate) | `hn_algolia` | "end of life" · ≥30 pts · 60d | 2026-09-13 | `ok` <sub>17 items</sub> |
-| [hn-enshittification](https://hn.algolia.com/?query=enshittification&tags=story&sort=byDate) | `hn_algolia` | "enshittification" · ≥15 pts · 14d | 2026-09-12 | `retire?` <sub>0 failed / 37 dry runs in a row</sub> |
+| [hn-deprecated-api](https://hn.algolia.com/?query=deprecating%20API&tags=story&sort=byDate) | `hn_algolia` | "deprecating API" · ≥20 pts · 14d | 2026-09-12 | `retire?` <sub>0 failed / 33 dry runs in a row</sub> |
+| [hn-end-of-life](https://hn.algolia.com/?query=end%20of%20life&tags=story&sort=byDate) | `hn_algolia` | "end of life" · ≥30 pts · 60d | 2026-09-13 | `ok` <sub>32 items</sub> |
+| [hn-enshittification](https://hn.algolia.com/?query=enshittification&tags=story&sort=byDate) | `hn_algolia` | "enshittification" · ≥15 pts · 14d | 2026-09-12 | `retire?` <sub>0 failed / 38 dry runs in a row</sub> |
 | [hn-price-increase](https://hn.algolia.com/?query=price%20increase&tags=story&sort=byDate) | `hn_algolia` | "price increase" · ≥25 pts · 14d | 2026-09-12 | `ok` <sub>0 items</sub> |
-| [hn-relicensing](https://hn.algolia.com/?query=license%20change&tags=story&sort=byDate) | `hn_algolia` | "license change" · ≥20 pts · 14d | 2026-09-12 | `retire?` <sub>0 failed / 16 dry runs in a row</sub> |
-| [hn-rug-pull](https://hn.algolia.com/?query=rug%20pull&tags=story&sort=byDate) | `hn_algolia` | "rug pull" · ≥15 pts · 90d | 2026-09-13 | `ok` <sub>3 items</sub> |
+| [hn-relicensing](https://hn.algolia.com/?query=license%20change&tags=story&sort=byDate) | `hn_algolia` | "license change" · ≥20 pts · 14d | 2026-09-12 | `retire?` <sub>0 failed / 17 dry runs in a row</sub> |
+| [hn-rug-pull](https://hn.algolia.com/?query=rug%20pull&tags=story&sort=byDate) | `hn_algolia` | "rug pull" · ≥15 pts · 90d | 2026-09-13 | `ok` <sub>9 items</sub> |
 | [hn-shutting-down](https://hn.algolia.com/?query=shutting%20down&tags=story&sort=byDate) | `hn_algolia` | "shutting down" · ≥30 pts · 14d | 2026-09-12 | `ok` <sub>2 items</sub> |
 | [hn-telemetry](https://hn.algolia.com/?query=telemetry&tags=story&sort=byDate) | `hn_algolia` | "telemetry" · ≥25 pts · 60d | 2026-09-13 | `ok` <sub>8 items</sub> |
 | [hn-vendor-lockin](https://hn.algolia.com/?query=vendor%20lock-in&tags=story&sort=byDate) | `hn_algolia` | "vendor lock-in" · ≥20 pts · 90d | 2026-09-13 | `ok` <sub>1 items</sub> |
-| [home-assistant-blog](https://www.home-assistant.io/atom.xml)<br><sub>names the clouds that shut their local APIs</sub> | `rss` | 30d window | 2026-09-13 | `ok` <sub>6 items</sub> |
+| [home-assistant-blog](https://www.home-assistant.io/atom.xml)<br><sub>names the clouds that shut their local APIs</sub> | `rss` | 30d window | 2026-09-13 | `ok` <sub>5 items</sub> |
 | [killed-by-google](https://killedbygoogle.com) | `killedbygoogle` | closed within 540d | 2026-09-12 | `ok` <sub>12 items</sub> |
 | [mozilla-blog](https://blog.mozilla.org/en/feed/) | `rss` | 30d window | 2026-09-13 | `ok` <sub>5 items</sub> |
 | [netzpolitik](https://netzpolitik.org/feed/)<br><sub>German digital policy; catches EU mandates before the English press</sub> | `rss` | 21d window | 2026-09-13 | `ok` <sub>25 items</sub> |
@@ -79,38 +79,38 @@ Health is counted by `harvest.py` and written to `source_health.json`: `warn` is
 | [discourse-fdroid](https://forum.f-droid.org) | `discourse` | top/monthly · ≥5 likes | 2026-09-12 | `ok` <sub>7 items</sub> |
 | [discourse-framework](https://community.frame.work) | `discourse` | top/monthly · ≥15 likes | 2026-09-12 | `ok` <sub>9 items</sub> |
 | [discourse-gnome](https://discourse.gnome.org) | `discourse` | top/monthly · ≥10 likes | 2026-09-13 | `ok` <sub>6 items</sub> |
-| [discourse-home-assistant](https://community.home-assistant.io) | `discourse` | top/weekly · ≥10 likes | 2026-09-12 | `ok` <sub>7 items</sub> |
+| [discourse-home-assistant](https://community.home-assistant.io) | `discourse` | top/weekly · ≥10 likes | 2026-09-12 | `warn` <sub>HTTP 403 for https://community.home-assistant.io/top.json?pe</sub> |
 | [discourse-kde](https://discuss.kde.org) | `discourse` | top/monthly · ≥10 likes | 2026-09-13 | `ok` <sub>12 items</sub> |
-| [discourse-level1techs](https://forum.level1techs.com) | `discourse` | top/weekly · ≥10 likes | 2026-09-13 | `ok` <sub>5 items</sub> |
+| [discourse-level1techs](https://forum.level1techs.com) | `discourse` | top/weekly · ≥10 likes | 2026-09-13 | `ok` <sub>3 items</sub> |
 | [discourse-nextcloud](https://help.nextcloud.com)<br><sub>the self-hosted replacement hitting the platform's edges</sub> | `discourse` | top/monthly · ≥5 likes | 2026-09-13 | `ok` <sub>18 items</sub> |
 | [discourse-nixos](https://discourse.nixos.org) | `discourse` | top/monthly · ≥10 likes | 2026-09-13 | `ok` <sub>41 items</sub> |
 | [discourse-obsidian](https://forum.obsidian.md)<br><sub>a closed app's own users listing what they cannot have</sub> | `discourse` | top/monthly · ≥10 likes | 2026-09-13 | `ok` <sub>3 items</sub> |
 | [discourse-openhab](https://community.openhab.org)<br><sub>devices whose vendor cloud went away</sub> | `discourse` | top/monthly · ≥5 likes | 2026-09-13 | `ok` <sub>11 items</sub> |
-| [discourse-openwrt](https://forum.openwrt.org) | `discourse` | top/weekly · ≥10 likes | 2026-09-12 | `ok` <sub>6 items</sub> |
-| [discourse-privacyguides](https://discuss.privacyguides.net) | `discourse` | top/monthly · ≥10 likes | 2026-09-12 | `ok` <sub>40 items</sub> |
-| [discourse-python](https://discuss.python.org) | `discourse` | top/monthly · ≥15 likes | 2026-09-13 | `ok` <sub>37 items</sub> |
-| [discourse-qubes](https://forum.qubes-os.org) | `discourse` | top/monthly · ≥5 likes | 2026-09-13 | `ok` <sub>38 items</sub> |
+| [discourse-openwrt](https://forum.openwrt.org) | `discourse` | top/weekly · ≥10 likes | 2026-09-12 | `ok` <sub>4 items</sub> |
+| [discourse-privacyguides](https://discuss.privacyguides.net) | `discourse` | top/monthly · ≥10 likes | 2026-09-12 | `ok` <sub>42 items</sub> |
+| [discourse-python](https://discuss.python.org) | `discourse` | top/monthly · ≥15 likes | 2026-09-13 | `ok` <sub>38 items</sub> |
+| [discourse-qubes](https://forum.qubes-os.org) | `discourse` | top/monthly · ≥5 likes | 2026-09-13 | `ok` <sub>40 items</sub> |
 | [discourse-signal](https://community.signalusers.org) | `discourse` | top/monthly · ≥10 likes | 2026-09-13 | `ok` <sub>6 items</sub> |
 | [discourse-syncthing](https://forum.syncthing.net)<br><sub>low volume; the seat opposite iCloud and Dropbox</sub> | `discourse` | top/monthly · ≥3 likes | 2026-09-13 | `ok` <sub>6 items</sub> |
-| [discourse-ubuntu](https://discourse.ubuntu.com) | `discourse` | top/monthly · ≥10 likes | 2026-09-13 | `ok` <sub>26 items</sub> |
-| [discourse-yunohost](https://forum.yunohost.org) | `discourse` | top/monthly · ≥5 likes | 2026-09-13 | `ok` <sub>12 items</sub> |
+| [discourse-ubuntu](https://discourse.ubuntu.com) | `discourse` | top/monthly · ≥10 likes | 2026-09-13 | `ok` <sub>25 items</sub> |
+| [discourse-yunohost](https://forum.yunohost.org) | `discourse` | top/monthly · ≥5 likes | 2026-09-13 | `ok` <sub>11 items</sub> |
 | [documentfoundation](https://blog.documentfoundation.org/feed/) | `rss` | 60d window | 2026-09-13 | `ok` <sub>10 items</sub> |
-| [fosspost](https://fosspost.org/feed/) | `rss` | 30d window | 2026-09-13 | `retire?` <sub>1 failed / 17 dry runs in a row</sub> |
+| [fosspost](https://fosspost.org/feed/) | `rss` | 30d window | 2026-09-13 | `retire?` <sub>2 failed / 18 dry runs in a row</sub> |
 | [hn-ask-hn](https://hn.algolia.com/?query=&tags=ask_hn&sort=byDate) | `hn_algolia` | ask_hn · ≥60 pts · 14d | 2026-09-12 | `ok` <sub>13 items</sub> |
-| [hn-open-alternative](https://hn.algolia.com/?query=open%20source%20alternative&tags=story&sort=byDate) | `hn_algolia` | "open source alternative" · ≥15 pts · 14d | 2026-09-12 | `ok` <sub>2 items</sub> |
+| [hn-open-alternative](https://hn.algolia.com/?query=open%20source%20alternative&tags=story&sort=byDate) | `hn_algolia` | "open source alternative" · ≥15 pts · 14d | 2026-09-12 | `ok` <sub>3 items</sub> |
 | [hn-selfhosted](https://hn.algolia.com/?query=self-hosted&tags=story&sort=byDate) | `hn_algolia` | "self-hosted" · ≥15 pts · 14d | 2026-09-12 | `ok` <sub>9 items</sub> |
 | [itsfoss](https://feed.itsfoss.com/) | `rss` | 14d window | 2026-09-13 | `ok` <sub>15 items</sub> |
-| [lemmy-android](https://lemmy.world/c/android) | `lemmy` | TopMonth · ≥40 | 2026-09-13 | `ok` <sub>11 items</sub> |
-| [lemmy-degoogle](https://lemmy.ml/c/degoogle) | `lemmy` | TopMonth · ≥40 | 2026-09-12 | `ok` <sub>9 items</sub> |
+| [lemmy-android](https://lemmy.world/c/android) | `lemmy` | TopMonth · ≥40 | 2026-09-13 | `ok` <sub>9 items</sub> |
+| [lemmy-degoogle](https://lemmy.ml/c/degoogle) | `lemmy` | TopMonth · ≥40 | 2026-09-12 | `ok` <sub>8 items</sub> |
 | [lemmy-fediverse](https://lemmy.ml/c/fediverse) | `lemmy` | TopMonth · ≥20 | 2026-09-13 | `ok` <sub>5 items</sub> |
-| [lemmy-linux](https://lemmy.ml/c/linux) | `lemmy` | TopWeek · ≥100 | 2026-09-12 | `ok` <sub>8 items</sub> |
+| [lemmy-linux](https://lemmy.ml/c/linux) | `lemmy` | TopWeek · ≥100 | 2026-09-12 | `ok` <sub>7 items</sub> |
 | [lemmy-opensource](https://lemmy.ml/c/opensource) | `lemmy` | TopMonth · ≥60 | 2026-09-12 | `ok` <sub>33 items</sub> |
-| [lemmy-opensource-pd](https://programming.dev/c/opensource) | `lemmy` | TopMonth · ≥40 | 2026-09-13 | `ok` <sub>18 items</sub> |
+| [lemmy-opensource-pd](https://programming.dev/c/opensource) | `lemmy` | TopMonth · ≥40 | 2026-09-13 | `ok` <sub>19 items</sub> |
 | [lemmy-privacy](https://lemmy.ml/c/privacy) | `lemmy` | TopMonth · ≥60 | 2026-09-12 | `ok` <sub>50 items</sub> |
-| [lemmy-selfhosted](https://lemmy.world/c/selfhosted) | `lemmy` | TopWeek · ≥60 | 2026-09-12 | `ok` <sub>14 items</sub> |
-| [lemmy-technology](https://lemmy.world/c/technology) | `lemmy` | TopWeek · ≥300 | 2026-09-12 | `ok` <sub>30 items</sub> |
+| [lemmy-selfhosted](https://lemmy.world/c/selfhosted) | `lemmy` | TopWeek · ≥60 | 2026-09-12 | `ok` <sub>15 items</sub> |
+| [lemmy-technology](https://lemmy.world/c/technology) | `lemmy` | TopWeek · ≥300 | 2026-09-12 | `ok` <sub>29 items</sub> |
 | [linuxiac](https://linuxiac.com/feed/) | `rss` | 14d window | 2026-09-13 | `ok` <sub>10 items</sub> |
-| [lobsters-hottest](https://lobste.rs) | `lobsters` | hottest · ≥15 | 2026-09-12 | `ok` <sub>15 items</sub> |
+| [lobsters-hottest](https://lobste.rs) | `lobsters` | hottest · ≥15 | 2026-09-12 | `ok` <sub>12 items</sub> |
 | [lupa-cz](https://www.lupa.cz/rss/clanky-samostatne/)<br><sub>Czech internet policy, telecom and e-government</sub> | `rss` | 14d window | 2026-09-13 | `ok` <sub>10 items</sub> |
 | [lwn](https://lwn.net/headlines/newrss) | `rss` | 14d window | 2026-09-13 | `ok` <sub>15 items</sub> |
 | [omgubuntu](https://www.omgubuntu.co.uk/feed) | `rss` | 14d window | 2026-09-13 | `ok` <sub>18 items</sub> |
