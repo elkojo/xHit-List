@@ -24,6 +24,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import harvest  # noqa: E402
 import render  # noqa: E402
 import scout  # noqa: E402
 
@@ -70,16 +71,23 @@ def last_edition_date() -> str:
 
 
 def load_signals(since: str) -> list[dict]:
-    """Latest row per url, for urls first or again collected after `since`."""
+    """Latest row per url, for urls new since that day or grown a lot since.
+
+    The day itself counts as new. An edition is often made before that day's harvest
+    lands, and those signals would otherwise never be read."""
+    before: dict[str, int] = {}
     rows: dict[str, dict] = {}
     for path in sorted((ROOT / "candidates").glob("*.jsonl")):
-        if path.stem <= since:
-            continue
         with path.open(encoding="utf-8") as fh:
             for line in fh:
-                if line.strip():
-                    row = json.loads(line)
-                    rows[row["url"]] = row
+                if not line.strip():
+                    continue
+                row = json.loads(line)
+                url = row["url"]
+                if path.stem < since:
+                    before[url] = max(before.get(url, 0), harvest.engagement(row))
+                elif harvest.worth_storing(row, before):
+                    rows[url] = row
     return list(rows.values())
 
 
