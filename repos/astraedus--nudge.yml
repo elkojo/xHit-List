@@ -1,0 +1,37 @@
+repo: astraedus/nudge
+theme: android
+verdict: use
+what: App blocker that makes you wait before opening a distracting app and sets daily time
+  limits.
+why: It is free, on F-Droid, and open, which matters because every app blocker can read your
+  screen. The owner fixes reports within days.
+first_step: Install it from F-Droid, put a ten-second delay on the one app you open most,
+  and look at the count after three days.
+scores:
+  potential: 4
+  opening: 4
+  usability: 5
+  proof: 4
+  effort: 1
+  risk: 2
+ai: assisted
+evidence:
+- url: https://github.com/astraedus/nudge/issues/253
+  date: '2026-12-22'
+  note: Screen time counted system screens
+- url: https://github.com/astraedus/nudge/issues/275
+  date: '2026-12-29'
+  note: Blocked sites do not work in Vanadium
+added: '2026-12-30'
+risk_note: It needs the accessibility service, which can see everything on the screen.
+facts:
+  stars: 76
+  outsiders: 17
+  open_issues: 8
+  closed_issues: 69
+  releases: 112
+  last_release: '2026-12-29'
+  pushed: '2026-12-29'
+  licence: GPL-3.0
+  language: Kotlin
+  as_of: '2026-12-30'

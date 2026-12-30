@@ -1,0 +1,38 @@
+repo: maciekmm/container-tabs-sidebar
+theme: privacy
+verdict: take_over
+what: Firefox add-on that lists open tabs in a sidebar, grouped by privacy container.
+why: It is on the Firefox add-on site and 19 outside people have written in. A finished search
+  box has waited as a pull request since 2022.
+first_step: Check out pull request 110, bring the search box up to the current code, try it
+  with 50 tabs, and ask the owner whether you may help publish.
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 3
+  effort: 3
+  risk: 2
+ai: none
+evidence:
+- url: https://github.com/maciekmm/container-tabs-sidebar/pull/110
+  date: '2022-06-29'
+  note: Search box waiting since 2022
+- url: https://github.com/maciekmm/container-tabs-sidebar/issues/109
+  date: '2022-06-25'
+  note: Request for a search box
+- url: https://github.com/maciekmm/container-tabs-sidebar/issues/113
+  date: '2023-02-18'
+  note: Scrollbar covers the close button
+added: '2026-12-30'
+facts:
+  stars: 128
+  outsiders: 19
+  open_issues: 5
+  closed_issues: 85
+  releases: 0
+  last_release: ''
+  pushed: '2026-06-26'
+  licence: MPL-2.0
+  language: JavaScript
+  as_of: '2026-12-30'

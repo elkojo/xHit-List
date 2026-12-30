@@ -1,0 +1,39 @@
+repo: SUNCAT-Center/CatKit
+theme: engineering
+verdict: take_over
+what: Python tools for building catalyst surfaces and placing molecules on them for high-throughput
+  calculations.
+why: The last release on GitHub is from 2018 and the last push from May 2025, yet people keep
+  sending fixes, the newest on 26 December. Current NumPy breaks it.
+first_step: Merge pull requests 106 and 109 in a fork, run the tests on a current Python and
+  NumPy, then offer the maintainers to take over the release.
+scores:
+  potential: 3
+  opening: 4
+  usability: 2
+  proof: 4
+  effort: 3
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/SUNCAT-Center/CatKit/pull/106
+  date: '2023-10-10'
+  note: Waiting update for newer Python and NumPy
+- url: https://github.com/SUNCAT-Center/CatKit/issues/105
+  date: '2023-09-17'
+  note: Adsorption sites break with newer NumPy
+- url: https://github.com/SUNCAT-Center/CatKit/pull/112
+  date: '2026-12-26'
+  note: Outsider still sending fixes
+added: '2026-12-30'
+facts:
+  stars: 110
+  outsiders: 20
+  open_issues: 9
+  closed_issues: 9
+  releases: 7
+  last_release: '2018-07-27'
+  pushed: '2025-05-20'
+  licence: GPL-3.0
+  language: Python
+  as_of: '2026-12-30'

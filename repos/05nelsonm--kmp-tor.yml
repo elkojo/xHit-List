@@ -1,0 +1,37 @@
+repo: 05nelsonm/kmp-tor
+theme: privacy
+verdict: take_over
+what: Kotlin library that builds Tor into Android, iOS, desktop and server apps.
+why: The Bisq mobile apps ship it. A Bisq contributor reports five Tor security releases since
+  the bundled version and offers help. The last push was in February.
+first_step: Read issue 628, then answer there with an offer to build and test the newer Tor
+  version together with them.
+scores:
+  potential: 4
+  opening: 5
+  usability: 3
+  proof: 4
+  effort: 3
+  risk: 4
+ai: none
+evidence:
+- url: https://github.com/05nelsonm/kmp-tor/issues/628
+  date: '2026-09-16'
+  note: Asks for newer Tor with security fixes, offers help
+- url: https://github.com/05nelsonm/kmp-tor/issues/626
+  date: '2026-02-26'
+  note: Bridges needed where Tor relays are blocked
+added: '2026-12-30'
+risk_note: Apps that embed this rely on it for anonymity. Do not ship your own Tor builds
+  without review.
+facts:
+  stars: 48
+  outsiders: 4
+  open_issues: 24
+  closed_issues: 285
+  releases: 45
+  last_release: '2026-02-10'
+  pushed: '2026-02-10'
+  licence: Apache-2.0
+  language: Kotlin
+  as_of: '2026-12-30'

@@ -1,0 +1,36 @@
+repo: IamAndelib/Tally-android
+theme: android
+verdict: use
+what: 'Pocket notebook for your spending: one tap per expense, each account in its own currency,
+  fully offline.'
+why: It has no account, no ads and no tracking, and the owner answers requests within days.
+  Useful if you pay in more than one currency.
+first_step: Set up two accounts, each in its own currency, record a week of spending, and
+  check that the balances match your bank.
+scores:
+  potential: 3
+  opening: 4
+  usability: 5
+  proof: 4
+  effort: 1
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/IamAndelib/Tally-android/issues/57
+  date: '2026-11-20'
+  note: Reminders with a custom rhythm, planned
+- url: https://github.com/IamAndelib/Tally-android/issues/92
+  date: '2026-12-26'
+  note: Hide amounts in the history, in progress
+added: '2026-12-30'
+facts:
+  stars: 103
+  outsiders: 21
+  open_issues: 20
+  closed_issues: 19
+  releases: 31
+  last_release: '2026-12-28'
+  pushed: '2026-12-28'
+  licence: MIT
+  language: JavaScript
+  as_of: '2026-12-30'

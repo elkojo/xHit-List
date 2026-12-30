@@ -1,0 +1,35 @@
+repo: YunoHost-Apps/peertube_ynh
+theme: decentralised
+verdict: contribute
+what: Installs PeerTube, the federated video platform, on a home server that runs YunoHost.
+why: 'Upgrades are the weak point: one failed so badly that the automatic backup would not
+  restore. Users now share workarounds by hand.'
+first_step: 'On a test server, follow issue 511: break an upgrade on purpose, try the restore,
+  and turn the manual fix from the last comment into a script change.'
+scores:
+  potential: 3
+  opening: 4
+  usability: 3
+  proof: 5
+  effort: 2
+  risk: 2
+ai: none
+evidence:
+- url: https://github.com/YunoHost-Apps/peertube_ynh/issues/511
+  date: '2025-12-18'
+  note: Backup cannot be restored after a failed upgrade
+- url: https://github.com/YunoHost-Apps/peertube_ynh/issues/550
+  date: '2026-05-26'
+  note: Newer versions fail on old processors
+added: '2026-12-30'
+facts:
+  stars: 99
+  outsiders: 20
+  open_issues: 21
+  closed_issues: 205
+  releases: 0
+  last_release: ''
+  pushed: '2026-12-25'
+  licence: AGPL-3.0
+  language: Shell
+  as_of: '2026-12-30'

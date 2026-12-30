@@ -1,0 +1,36 @@
+repo: hassio-addons/app-tor
+theme: privacy
+verdict: contribute
+what: Home Assistant app that makes your home reachable as an onion site, with no open firewall
+  port.
+why: It works, but you have to dig the onion address out of the log. Two requests from December
+  describe exactly what is missing for normal users.
+first_step: Install the app, find where the onion address is written to the log, and propose
+  in issue 369 how to show it on a page or as a sensor.
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 3
+  effort: 2
+  risk: 2
+ai: none
+evidence:
+- url: https://github.com/hassio-addons/app-tor/issues/369
+  date: '2026-12-21'
+  note: Show the onion address on the dashboard
+- url: https://github.com/hassio-addons/app-tor/issues/370
+  date: '2026-12-21'
+  note: Page for adding client keys
+added: '2026-12-30'
+facts:
+  stars: 63
+  outsiders: 18
+  open_issues: 3
+  closed_issues: 37
+  releases: 50
+  last_release: '2026-10-24'
+  pushed: '2026-12-18'
+  licence: MIT
+  language: Jinja
+  as_of: '2026-12-30'

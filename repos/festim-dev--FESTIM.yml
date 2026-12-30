@@ -1,0 +1,36 @@
+repo: festim-dev/FESTIM
+theme: engineering
+verdict: contribute
+what: Finite element tool for how hydrogen and tritium diffuse and get trapped in materials,
+  coupled to heat transfer.
+why: Outside users file precise numerical bugs and the maintainers answer within a day or
+  two. Correct end times and fluxes decide whether results can be trusted.
+first_step: Run the example in issue 1275 with a step of 0.3 and a final time of 1.0. If it
+  still overshoots, propose a fix for fixed time steps and add the case as a test.
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 5
+  effort: 2
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/festim-dev/FESTIM/issues/1275
+  date: '2026-09-24'
+  note: Simulations can run past final_time
+- url: https://github.com/festim-dev/FESTIM/issues/1307
+  date: '2026-12-10'
+  note: Surface flux differs from the flux solved for
+added: '2026-12-30'
+facts:
+  stars: 141
+  outsiders: 10
+  open_issues: 59
+  closed_issues: 466
+  releases: 52
+  last_release: '2026-11-10'
+  pushed: '2026-12-29'
+  licence: Apache-2.0
+  language: Python
+  as_of: '2026-12-30'

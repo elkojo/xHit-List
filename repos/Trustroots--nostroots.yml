@@ -1,0 +1,36 @@
+repo: Trustroots/nostroots
+theme: nostr
+verdict: contribute
+what: Moves Trustroots, a hospitality network of travellers with over 112,000 members, onto
+  the open Nostr network.
+why: This is a rare case of a real community leaving its own closed platform. New users still
+  hit an error when their profile is published.
+first_step: Install the app with a new Trustroots account, try to trigger the profile error
+  from issue 371, and post the steps and the log.
+scores:
+  potential: 4
+  opening: 4
+  usability: 3
+  proof: 4
+  effort: 2
+  risk: 2
+ai: assisted
+evidence:
+- url: https://github.com/Trustroots/nostroots/issues/371
+  date: '2026-12-10'
+  note: Profile publishing fails for new installs
+- url: https://github.com/Trustroots/nostroots/issues/305
+  date: '2026-08-25'
+  note: Use common Nostr formats
+added: '2026-12-30'
+facts:
+  stars: 49
+  outsiders: 4
+  open_issues: 27
+  closed_issues: 209
+  releases: 6
+  last_release: '2026-08-04'
+  pushed: '2026-12-30'
+  licence: AGPL-3.0
+  language: JavaScript
+  as_of: '2026-12-30'

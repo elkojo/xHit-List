@@ -1,0 +1,39 @@
+repo: alexpdev/torrentfile
+theme: decentralised
+verdict: take_over
+what: Command line tool and Python library to create, check and edit torrent files, including
+  version 2 and hybrid ones.
+why: It covers both torrent versions, but the last release is from 2023. Two features sent
+  from outside in May are still not merged.
+first_step: Test pull requests 195 and 196 on a private torrent and a public one, report the
+  result there, and ask the owner for merge rights.
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 3
+  effort: 3
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/alexpdev/torrentfile/pull/195
+  date: '2026-05-30'
+  note: Several tiers of trackers, waiting
+- url: https://github.com/alexpdev/torrentfile/pull/196
+  date: '2026-05-31'
+  note: Editing public torrents, waiting
+- url: https://github.com/alexpdev/torrentfile/issues/197
+  date: '2026-10-25'
+  note: Asks for file hashes in v1 torrents
+added: '2026-12-30'
+facts:
+  stars: 55
+  outsiders: 12
+  open_issues: 1
+  closed_issues: 38
+  releases: 21
+  last_release: '2023-07-26'
+  pushed: '2026-05-19'
+  licence: Apache-2.0
+  language: Python
+  as_of: '2026-12-30'

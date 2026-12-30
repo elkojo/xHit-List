@@ -1,0 +1,38 @@
+repo: jlawyerorg/j-lawyer-org
+theme: civic
+verdict: contribute
+what: 'Complete open-source case management for German law firms: files, deadlines, e-mail
+  and electronic invoices.'
+why: It is a rare open product in a market of closed ones, and its users write detailed requests.
+  Automatic reminder dates can still fall on a holiday.
+first_step: Read issue 3884 (in German). Create an appointment from a template whose reminder
+  lands on a public holiday, then look for a holiday check elsewhere in the program that you
+  can reuse.
+scores:
+  potential: 4
+  opening: 4
+  usability: 4
+  proof: 5
+  effort: 2
+  risk: 2
+ai: assisted
+evidence:
+- url: https://github.com/jlawyerorg/j-lawyer-org/issues/3884
+  date: '2026-12-21'
+  note: Reminder dates ignore public holidays
+- url: https://github.com/jlawyerorg/j-lawyer-org/issues/3877
+  date: '2026-12-20'
+  note: Advance payments in electronic invoices
+added: '2026-12-30'
+risk_note: A wrong deadline can cost a client the case. Changes here need tests.
+facts:
+  stars: 98
+  outsiders: 8
+  open_issues: 877
+  closed_issues: 2559
+  releases: 26
+  last_release: '2026-12-26'
+  pushed: '2026-12-29'
+  licence: AGPL-3.0
+  language: Java
+  as_of: '2026-12-30'

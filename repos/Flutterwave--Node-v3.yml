@@ -1,0 +1,41 @@
+repo: Flutterwave/Node-v3
+theme: payments
+verdict: take_over
+what: Node.js library for Flutterwave, a payment service for cards, bank transfers and mobile
+  money.
+why: A user reports that version 1.4.1 sends merchant details home without saying so, and
+  another lists outdated parts. Typed code has been asked for since 2020.
+first_step: Read utils/logger.js in version 1.4.1 and confirm or refute issue 217 yourself.
+  If it is true, a clean typed fork has a clear reason to exist.
+scores:
+  potential: 4
+  opening: 4
+  usability: 3
+  proof: 4
+  effort: 3
+  risk: 4
+ai: none
+evidence:
+- url: https://github.com/Flutterwave/Node-v3/issues/217
+  date: '2026-06-17'
+  note: Report of undisclosed telemetry
+- url: https://github.com/Flutterwave/Node-v3/issues/218
+  date: '2026-07-07'
+  note: Outdated parts with known flaws
+- url: https://github.com/Flutterwave/Node-v3/issues/69
+  date: '2022-04-19'
+  note: Long thread asking for TypeScript
+added: '2026-12-30'
+risk_note: The telemetry claim comes from one user and was not checked here. The payment service
+  itself stays closed.
+facts:
+  stars: 49
+  outsiders: 27
+  open_issues: 14
+  closed_issues: 70
+  releases: 32
+  last_release: '2026-06-17'
+  pushed: '2026-06-17'
+  licence: MIT
+  language: JavaScript
+  as_of: '2026-12-30'

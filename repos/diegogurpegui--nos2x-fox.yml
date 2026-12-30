@@ -1,0 +1,40 @@
+repo: diegogurpegui/nos2x-fox
+theme: nostr
+verdict: contribute
+what: Firefox add-on that signs in to Nostr sites for you, so no site ever sees your private
+  key.
+why: An outsider sent two security fixes in November, for PIN guessing and for checking who
+  asks. Both were still open when the notes were saved.
+first_step: Build pull request 71, try to open the PIN prompt from an ordinary web page before
+  and after the change, and post what you find.
+scores:
+  potential: 4
+  opening: 5
+  usability: 5
+  proof: 4
+  effort: 1
+  risk: 4
+ai: assisted
+evidence:
+- url: https://github.com/diegogurpegui/nos2x-fox/pull/71
+  date: '2026-11-21'
+  note: Stricter prompt checks and PIN limits, waiting
+- url: https://github.com/diegogurpegui/nos2x-fox/pull/72
+  date: '2026-11-21'
+  note: Stronger key protection, waiting
+- url: https://github.com/diegogurpegui/nos2x-fox/issues/70
+  date: '2026-09-21'
+  note: Login problems reported in 1.21.0
+added: '2026-12-30'
+risk_note: It holds your private key. Test with a throwaway identity.
+facts:
+  stars: 120
+  outsiders: 29
+  open_issues: 4
+  closed_issues: 39
+  releases: 20
+  last_release: '2026-09-21'
+  pushed: '2026-12-09'
+  licence: Unlicense
+  language: TypeScript
+  as_of: '2026-12-30'

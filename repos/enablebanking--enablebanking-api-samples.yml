@@ -1,0 +1,38 @@
+repo: enablebanking/enablebanking-api-samples
+theme: payments
+verdict: contribute
+what: Example programs in six languages for reading bank accounts through the Enable Banking
+  service.
+why: Open banking is hard to start with, and these samples are the shortest way in. A Kotlin
+  example and a PHP fix from outside have waited since late summer.
+first_step: Register a test application, run the Python sample, then try pull request 29 and
+  confirm there that it works.
+scores:
+  potential: 3
+  opening: 3
+  usability: 4
+  proof: 3
+  effort: 1
+  risk: 3
+ai: none
+evidence:
+- url: https://github.com/enablebanking/enablebanking-api-samples/pull/29
+  date: '2026-08-09'
+  note: Kotlin example, waiting
+- url: https://github.com/enablebanking/enablebanking-api-samples/issues/31
+  date: '2026-09-30'
+  note: Unused variable in the PHP example
+added: '2026-12-30'
+risk_note: The samples are open but the service is not. It needs an account and the company
+  can change its terms.
+facts:
+  stars: 90
+  outsiders: 12
+  open_issues: 1
+  closed_issues: 6
+  releases: 0
+  last_release: ''
+  pushed: '2026-03-30'
+  licence: Apache-2.0
+  language: Go
+  as_of: '2026-12-30'
