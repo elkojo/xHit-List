@@ -57,9 +57,9 @@ Status: approved 2026-12-30. Phases 1 and 2 are built; phase 3 is under way.
 
 - [x] First `/xhit`: backlog 500 plus the newest repos, giving the first 30 (separate PR)
 - [x] Re-score the 11 current ideas (over 30 days old); check SmartThings, whose October date has passed
-- [ ] Create the weekly cloud run: Sunday evening, opens a PR, never pushes to `main`
-      Network limited to GitHub plus the source sites, because it reads untrusted pages.
-- [ ] Trigger it once by hand and confirm the PR appears
+- [x] Create the weekly cloud run: Sunday 18:00 Prague time, opens a PR, never pushes to `main`
+- [ ] Give it its own environment with the network list in `SETUP.md` (only possible on claude.ai)
+- [ ] After both PRs are merged: trigger it by hand and confirm the PR appears
 
 ## Verification
 
