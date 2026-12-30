@@ -54,3 +54,7 @@ gem = (2·potential + 2·opening + usability + proof) / (effort + risk/2)
 ```
 
 Computed by `render.py`, never written by hand. It is not comparable with `xhit`.
+
+Effort divides, so a take-over scores below something you only install. An edition
+therefore holds seats for the best of every theme and the best four of each verdict
+before it fills up by gem.

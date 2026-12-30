@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Build one edition: 30 entries nobody has seen in an edition before.
 
-Up to 10 new ideas by xhit, then small repos by gem until there are 30. No model:
-the judging is already done by the time idea and repo files exist. An edition is a
+Up to 10 new ideas by xhit, then small repos by gem until there are 30, with seats
+held for every theme and every verdict. No model: the judging is already done by the
+time idea and repo files exist. An edition is a
 snapshot. Once it is on main it is never rewritten; the next one gets a new name.
 
 Usage:
@@ -25,6 +26,7 @@ import render  # noqa: E402
 import scout  # noqa: E402
 
 SIZE, MAX_IDEAS = 30, 10
+PER_VERDICT = 4           # seats held for each verdict, if that many were judged
 FIRST_DAY = "2026-12-30"  # ideas older than this predate editions
 GROWTH_DAYS = 28          # shorter star histories say nothing yet
 
@@ -59,19 +61,31 @@ def pick(ideas: list[dict], repos: list[dict], past: list[dict]) -> tuple[list, 
     ]
     chosen_ideas = sorted(fresh, key=render.sort_key)[:MAX_IDEAS]
 
+    def by_gem(repo: dict) -> tuple:
+        return -render.gem(repo["scores"]), repo["repo"]
+
+    def is_new(repo: dict) -> bool:
+        seen_on = shown_repos.get(repo["repo"])
+        return not seen_on or (repo.get("relisted") or {}).get("on", "") > seen_on
+
+    ranked = sorted(filter(is_new, repos), key=by_gem)
+    # Effort divides the gem, so on score alone the things you merely install would
+    # take every seat. The best of each theme and verdict goes in first.
+    held = [next((r for r in ranked if r["theme"] == t), None) for t in render.theme_caps()]
+    for verdict in VERDICT:
+        held += [r for r in ranked if r["verdict"] == verdict][:PER_VERDICT]
+    queue = {r["repo"]: r for r in [*filter(None, held), *ranked]}
+
     caps = render.theme_caps()
     used: dict[str, int] = {}
     chosen_repos = []
-    for repo in sorted(repos, key=lambda r: (-render.gem(r["scores"]), r["repo"])):
+    for repo in queue.values():
         if len(chosen_ideas) + len(chosen_repos) == SIZE:
             break
-        seen_on = shown_repos.get(repo["repo"])
-        if seen_on and (repo.get("relisted") or {}).get("on", "") <= seen_on:
-            continue
         if used.get(repo["theme"], 0) < caps[repo["theme"]]:
             used[repo["theme"]] = used.get(repo["theme"], 0) + 1
             chosen_repos.append(repo)
-    return chosen_ideas, chosen_repos
+    return chosen_ideas, sorted(chosen_repos, key=by_gem)
 
 
 def growth(name: str, stars: dict) -> str:
