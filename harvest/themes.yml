@@ -1,0 +1,48 @@
+# What scout.py looks for: small, active, open-source repos in these themes.
+#
+# A repo does not have to threaten an incumbent (that rule is for ideas). It has to
+# fit a theme, be small, and show that people other than its owner care about it.
+#
+# `cap` is the most repos one edition may take from a theme.
+
+defaults:
+  min_stars: 5
+  max_stars: 149
+  active_days: 90          # pushed within this many days
+  stalled_days: [180, 730] # quiet for this long counts as stalled, not dead
+  min_outsiders: 3         # distinct people outside the project, in issues or PRs
+  keep_days: 45            # drop a repo from the pool when not seen for this long
+  cap: 4
+
+themes:
+  - id: privacy
+    label: Privacy and encryption
+    topics: [privacy, e2ee, tor, anonymity]
+  - id: self-hosted
+    label: Self-hosted and local-first
+    topics: [self-hosted, local-first, offline-first, homelab]
+  - id: decentralised
+    label: Decentralised and federated
+    topics: [decentralized, fediverse, activitypub, p2p]
+  - id: bitcoin
+    label: Bitcoin and Lightning
+    topics: [bitcoin, lightning-network, cashu]
+  - id: nostr
+    label: Nostr
+    topics: [nostr, nostr-protocol]
+  - id: android
+    label: De-Googled Android
+    topics: [fdroid, degoogle, grapheneos, lineageos]
+  - id: civic
+    label: Civic tech and open data
+    topics: [civic-tech, open-data, eidas, legaltech, open-government, czech]
+  - id: local-ai
+    label: Local AI
+    topics: [local-ai, on-device-ai, speech-to-text]
+    cap: 3                 # the noisiest theme
+  - id: engineering
+    label: Engineering and chemical engineering
+    topics: [chemical-engineering, process-engineering, process-simulation, thermodynamics, heat-transfer, cfd, engineering]
+  - id: payments
+    label: Payments and stablecoins
+    topics: [stablecoin, stablecoins, usdc, x402, payments, open-banking, sepa]
