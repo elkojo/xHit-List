@@ -8,7 +8,18 @@ Pick up here.
 
 ---
 
-## 0. Where this stands (2026-09-13)
+## Weekly editions (added 2026-12-30)
+
+- The nightly workflow also runs `scout.py`. It needs nothing beyond the built-in token.
+- `/xhit` in Claude Code does the judging and opens a PR with the next edition. It works
+  from this folder or as a cloud scheduled task on claude.ai.
+- A cloud task needs access to this repo and a network list with `github.com`,
+  `api.github.com` and the sites in `harvest/sources.yml`, or it cannot check evidence.
+- The merge stays with you. Nothing the run does reaches `main` without it.
+
+---
+
+## 0. Where this stood on 2026-09-13
 
 The repo is live at **<https://github.com/elkojo/xHit-List>** (public). `main`
 holds the scaffold plus one harvest-audit commit; the work from the 2026-09-12 and
