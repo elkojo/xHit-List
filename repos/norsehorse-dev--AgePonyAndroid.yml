@@ -1,0 +1,38 @@
+repo: norsehorse-dev/AgePonyAndroid
+theme: privacy
+verdict: use
+what: Encrypts files and text on Android in the open age format, with keys that can live in
+  secure hardware or on a YubiKey.
+why: Files stay readable with the standard age command-line tool, so you are not tied to the
+  app. Requests from outside, such as YubiKey support, were built within months.
+first_step: Install a release, encrypt one unimportant file, and open it with the age tool
+  on a computer. Do that before you trust it with anything real.
+scores:
+  potential: 3
+  opening: 2
+  usability: 5
+  proof: 3
+  effort: 1
+  risk: 3
+ai: none
+evidence:
+- url: https://github.com/norsehorse-dev/AgePonyAndroid/issues/10
+  date: '2026-08-24'
+  note: YubiKey compatibility, requested and closed after 18 comments
+- url: https://github.com/norsehorse-dev/AgePonyAndroid/issues/15
+  date: '2026-09-10'
+  note: Verifying downloads explained; signing key changed in 5.0.1
+added: '2026-12-30'
+risk_note: One developer, and the README mentions no independent review. The signing key changed
+  with version 5.0.1; issue 15 has the new fingerprint.
+facts:
+  stars: 64
+  outsiders: 16
+  open_issues: 1
+  closed_issues: 19
+  releases: 19
+  last_release: '2026-12-25'
+  pushed: '2026-12-25'
+  licence: Apache-2.0
+  language: Kotlin
+  as_of: '2026-12-30'

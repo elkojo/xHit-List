@@ -1,0 +1,38 @@
+repo: 7Ds7/AODLed
+theme: android
+verdict: use
+what: 'Brings back the notification light: a coloured ring or dot on the always-on screen,
+  in the colour of the app that called.'
+why: It is on F-Droid, and 22 outside people have written in after only six releases. It turns
+  itself off when you dismiss the notification, and shifts slightly to protect the screen.
+first_step: Install it from F-Droid, allow only the two or three apps that matter, and check
+  the battery the next morning. On a Motorola phone read issue 34 first.
+scores:
+  potential: 3
+  opening: 3
+  usability: 5
+  proof: 4
+  effort: 1
+  risk: 2
+ai: none
+evidence:
+- url: https://github.com/7Ds7/AODLed/issues/34
+  date: '2026-12-30'
+  note: Fingerprint reader stops on a Motorola
+- url: https://github.com/7Ds7/AODLed/issues/29
+  date: '2026-12-22'
+  note: Report from another device
+added: '2026-12-30'
+risk_note: It needs notification access and the accessibility service. The app itself has
+  no internet permission.
+facts:
+  stars: 81
+  outsiders: 22
+  open_issues: 5
+  closed_issues: 23
+  releases: 6
+  last_release: '2026-12-17'
+  pushed: '2026-12-17'
+  licence: GPL-3.0
+  language: Kotlin
+  as_of: '2026-12-30'

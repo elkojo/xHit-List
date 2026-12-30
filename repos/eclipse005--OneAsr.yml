@@ -1,0 +1,37 @@
+repo: eclipse005/OneAsr
+theme: local-ai
+verdict: use
+what: Desktop program that turns a folder of audio or video into subtitles or text, entirely
+  on your own computer.
+why: It handles batches, matches an existing script to the audio, and has a command-line version
+  for automation. Windows, Linux and Mac.
+first_step: Install the .deb or the portable version, run one short recording in your language,
+  and compare the result with what you use now.
+scores:
+  potential: 3
+  opening: 3
+  usability: 5
+  proof: 3
+  effort: 1
+  risk: 2
+ai: assisted
+evidence:
+- url: https://github.com/eclipse005/OneAsr/issues/29
+  date: '2026-12-20'
+  note: Request for a lyrics format
+- url: https://github.com/eclipse005/OneAsr/issues/25
+  date: '2026-11-21'
+  note: Problem worked through in 24 comments
+added: '2026-12-30'
+risk_note: Most of the discussion is in Chinese.
+facts:
+  stars: 133
+  outsiders: 16
+  open_issues: 3
+  closed_issues: 16
+  releases: 35
+  last_release: '2026-12-30'
+  pushed: '2026-12-30'
+  licence: MIT
+  language: Rust
+  as_of: '2026-12-30'

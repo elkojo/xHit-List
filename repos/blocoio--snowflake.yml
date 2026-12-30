@@ -1,0 +1,38 @@
+repo: blocoio/snowflake
+theme: privacy
+verdict: contribute
+what: Android app that turns a phone into a Tor Snowflake volunteer, so people in censored
+  countries can connect through it.
+why: 'It is on F-Droid and Google Play, and two users independently asked for the same missing
+  thing: one limit while charging or on Wi-Fi, another on battery or mobile data.'
+first_step: Read issues 16 and 47 together, then propose one settings screen with separate
+  limits for charging, Wi-Fi and mobile data before you write code.
+scores:
+  potential: 4
+  opening: 4
+  usability: 5
+  proof: 4
+  effort: 2
+  risk: 2
+ai: none
+evidence:
+- url: https://github.com/blocoio/snowflake/issues/16
+  date: '2026-05-15'
+  note: Separate limits on and off the charger
+- url: https://github.com/blocoio/snowflake/issues/47
+  date: '2026-12-18'
+  note: Daily user asks for limits per network type
+added: '2026-12-30'
+risk_note: Volunteers carry other people's traffic towards Tor. Check your data plan and local
+  rules.
+facts:
+  stars: 111
+  outsiders: 13
+  open_issues: 17
+  closed_issues: 13
+  releases: 19
+  last_release: '2026-11-20'
+  pushed: '2026-12-26'
+  licence: GPL-3.0
+  language: Kotlin
+  as_of: '2026-12-30'

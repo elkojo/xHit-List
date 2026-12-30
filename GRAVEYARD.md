@@ -8,7 +8,8 @@ that stops the harvester re-proposing the same dead idea every week.
 An entry comes back to life if new evidence lifts its score above the
 current rank-30 cutoff.
 
-`0 buried` · updated 2026-12-29
+`1 buried` · updated 2026-12-30
 
 | idea | xhit | target | evicted | why |
 |---|---:|---|---|---|
+| Offline screen translator for Android, without Google | 6.00 | Google Lens and Translate screen overlay | 2026-12-30 | Already exists: Offline Translator on F-Droid reads the screen and translates on the device (GPL-3.0). |

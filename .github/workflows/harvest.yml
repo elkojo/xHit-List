@@ -47,6 +47,20 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 harvest/harvest.py
 
+      # A bad night on GitHub's search must not throw away the signals above.
+      - name: Scout small repos
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 harvest/scout.py
+
+      # Claude's cloud cannot read other people's repos, so a weekly run there needs these.
+      - name: Save reading notes
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 harvest/shortlist.py --notes
+
       # Only runs when an endpoint is configured. The scoring pass is normally
       # done by the agent connected to the repo -- see CLAUDE.md section 8 -- and
       # without this guard a repo with no MODEL_* secrets fails here every night,
@@ -74,7 +88,7 @@ jobs:
           git config user.name  "xhit-bot"
           git config user.email "bot@xhit.list"
           git add -A ideas candidates HITLIST.md GRAVEYARD.md SHIPPED.md \
-                    SOURCES.md harvest/source_health.json
+                    SOURCES.md harvest/source_health.json scout editions/README.md
           if git diff --cached --quiet; then
             echo "nothing changed today"
             exit 0

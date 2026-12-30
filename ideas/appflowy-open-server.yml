@@ -31,7 +31,7 @@ evidence:
   date: '2026-09-11'
   note: archived on relicensing; 2003 stars, 584 forks, 114 open issues
 first_seen: '2026-09-12'
-last_scored: '2026-09-12'
+last_scored: '2026-12-30'
 rubric_version: 1
 legal_note: 'AGPL-3.0 code, forked at the last licensed commit — permitted in perpetuity.
   The name and trademark are not; a fork needs its own. Wire compatibility depends on clients

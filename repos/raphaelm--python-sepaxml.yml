@@ -1,0 +1,41 @@
+repo: raphaelm/python-sepaxml
+theme: payments
+verdict: take_over
+what: Python library that creates the payment files European banks accept for transfers and
+  direct debits.
+why: Quiet since November 2025, with eight pull requests from eight different outsiders waiting.
+  Without them, exporting twice duplicates the payments and addresses break under the newer
+  bank format.
+first_step: Apply pull requests 83 and 76 to a copy, run the tests, check one file against
+  your bank's validator, and offer the owner help as co-maintainer.
+scores:
+  potential: 4
+  opening: 5
+  usability: 3
+  proof: 5
+  effort: 2
+  risk: 3
+ai: none
+evidence:
+- url: https://github.com/raphaelm/python-sepaxml/pull/83
+  date: '2026-09-05'
+  note: Exporting twice duplicates payments
+- url: https://github.com/raphaelm/python-sepaxml/issues/72
+  date: '2025-10-13'
+  note: Address format wrong for the newer standard
+- url: https://github.com/raphaelm/python-sepaxml/issues/82
+  date: '2026-08-06'
+  note: Defaults no longer match current rules
+added: '2026-12-30'
+risk_note: Errors here move real money. Test every file with a bank validator before use.
+facts:
+  stars: 134
+  outsiders: 34
+  open_issues: 18
+  closed_issues: 27
+  releases: 0
+  last_release: ''
+  pushed: '2025-11-27'
+  licence: MIT
+  language: Python
+  as_of: '2026-12-30'

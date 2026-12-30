@@ -1,0 +1,40 @@
+repo: drumandbytes/delistd
+theme: privacy
+verdict: use
+what: Emails more than 800 data brokers a GDPR or CCPA deletion request from your own mailbox,
+  then reads the replies and shows only those that need you.
+why: It does for free most of what the paid removal services do, and your details stay on
+  your own computer. Outsiders report real problems and releases are frequent.
+first_step: 'Install it with Homebrew or Docker, run the ten-minute wizard, and check the
+  list of companies before you send. On iCloud Mail read issue 572 first: replies are not
+  recognised as verified there yet.'
+scores:
+  potential: 4
+  opening: 3
+  usability: 5
+  proof: 4
+  effort: 1
+  risk: 2
+ai: assisted
+evidence:
+- url: https://github.com/drumandbytes/delistd/issues/572
+  date: '2026-12-30'
+  note: iCloud replies are never seen as verified
+- url: https://github.com/drumandbytes/delistd/issues/489
+  date: '2026-12-21'
+  note: Request to receive a copy of each letter
+added: '2026-12-30'
+risk_note: The letters contain your personal details. Keep the Docker port on 127.0.0.1, as
+  its README says.
+idea: self-hosted-sar-engine
+facts:
+  stars: 144
+  outsiders: 21
+  open_issues: 2
+  closed_issues: 24
+  releases: 115
+  last_release: '2026-12-29'
+  pushed: '2026-12-29'
+  licence: MIT
+  language: Go
+  as_of: '2026-12-30'

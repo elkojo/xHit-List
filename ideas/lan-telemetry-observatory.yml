@@ -30,9 +30,6 @@ evidence:
 - url: https://lemmy.ml/post/52408726
   date: '2026-09-07'
   note: 216 million LG TVs; 377 upvotes, 62 comments
-- url: https://lemmy.world/post/51634894
-  date: '2026-09-07'
-  note: TV scanning the LAN while off; 863 upvotes, 164 comments
 - url: https://lemmy.world/post/51699830
   date: '2026-09-09'
   note: TV enumerating third-party phones on the network
@@ -45,8 +42,11 @@ evidence:
 - url: https://community.home-assistant.io/t/lg-spying-on-its-customers/1024689
   date: '2026-09-11'
   note: home-automation owners asking what their sets send
+- url: https://news.ycombinator.com/item?id=50328896
+  date: '2026-11-01'
+  note: '733-point thread: which TV respects privacy? Mostly none'
 first_seen: '2026-09-12'
-last_scored: '2026-09-12'
+last_scored: '2026-12-30'
 rubric_version: 1
 legal_note: 'Passive observation of traffic on a network the user owns. Publishing per-model
   profiles invites vendor complaint but breaks no interface and circumvents no access control.

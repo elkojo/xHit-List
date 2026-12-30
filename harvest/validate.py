@@ -8,6 +8,8 @@ Checks, in order of how much damage they prevent:
   4. harvest/sources.yml is coherent and inside the source cap
   5. generated files are not out of date (i.e. nobody hand-edited them)
   6. no two live ideas are near-duplicates (warning, not failure)
+  7. every repos/*.yml validates, and every edition is 30 entries without repeats
+  8. AGENTS.md is the same contract as CLAUDE.md
 
 Usage:
     python3 harvest/validate.py
@@ -34,11 +36,14 @@ ROOT = Path(__file__).resolve().parent.parent
 IDEAS = ROOT / "ideas"
 SCHEMA = ROOT / "schema" / "idea.schema.json"
 SOURCES = ROOT / "harvest" / "sources.yml"
+REPO_SCHEMA = ROOT / "schema" / "repo.schema.json"
+EDITION_SIZE, EDITION_IDEAS = 30, 10
 MAX_LIVE = 30
 DUP_RATIO = 0.82
 
 sys.path.insert(0, str(ROOT / "harvest"))
 import harvest  # noqa: E402  -- for COLLECTORS, the one list of what exists
+import render  # noqa: E402  -- for loading repos, editions and themes one way
 
 # What each collector cannot work without. A source missing one of these fails at
 # 3am inside a try/except and reads as "the world went quiet" for weeks.
@@ -125,6 +130,49 @@ def check_sources() -> None:
         )
 
 
+def check_repos(slugs: set[str]) -> None:
+    validator = Draft7Validator(json.loads(REPO_SCHEMA.read_text()))
+    caps = render.theme_caps()
+    try:
+        repos = {r["repo"]: r for r in render.load_repos()}
+    except (SystemExit, yaml.YAMLError) as exc:
+        errors.append(str(exc))
+        return
+    for name, repo in repos.items():
+        for err in sorted(validator.iter_errors(repo), key=lambda e: list(map(str, e.path))):
+            where = "/".join(str(p) for p in err.path) or "(root)"
+            errors.append(f"repos/{name}: {where}: {err.message}")
+        if repo.get("theme") not in caps:
+            errors.append(f"repos/{name}: unknown theme {repo.get('theme')!r}")
+        if repo.get("idea") and repo["idea"] not in slugs:
+            errors.append(f"repos/{name}: no idea called {repo['idea']!r}")
+
+    shown: dict[str, str] = {}
+    for e in render.load_editions():
+        label = f"editions/{e['name']}"
+        page = render.EDITIONS / f"{e['name']}.md"
+        text = page.read_text() if page.exists() else ""
+        if len(e["ideas"]) + len(e["repos"]) != EDITION_SIZE or len(e["ideas"]) > EDITION_IDEAS:
+            errors.append(f"{label}: {len(e['ideas'])} ideas and {len(e['repos'])} repos")
+        used: dict[str, int] = {}
+        for entry in e["ideas"] + e["repos"]:
+            if entry not in (repos if "/" in entry else slugs):
+                errors.append(f"{label}: {entry} has no file")
+                continue
+            back = ((repos.get(entry) or {}).get("relisted") or {}).get("on", "")
+            if entry in shown and not shown[entry] < back:
+                errors.append(f"{label}: {entry} was already in an earlier edition")
+            shown[entry] = e["date"]
+            if "/" in entry:
+                theme = repos[entry].get("theme")
+                used[theme] = used.get(theme, 0) + 1
+                if f"github.com/{entry})" not in text:
+                    errors.append(f"{label}.md: {entry} is missing from the page")
+        for theme, n in used.items():
+            if n > caps.get(theme, 0):
+                errors.append(f"{label}: {n} repos from {theme}, the cap is {caps.get(theme)}")
+
+
 def main() -> int:
     validator = Draft7Validator(json.loads(SCHEMA.read_text()))
     ideas = []
@@ -188,8 +236,11 @@ def main() -> int:
                     f"{', same target' if same_target else ''})"
                 )
 
-    # --- sources
+    # --- sources, repos, editions, contract
     check_sources()
+    check_repos({i.get("slug") for i in ideas})
+    if (ROOT / "AGENTS.md").read_text() != (ROOT / "CLAUDE.md").read_text():
+        errors.append("AGENTS.md differs from CLAUDE.md: copy one over the other")
 
     # --- generated files current
     if not errors:
@@ -217,7 +268,8 @@ def main() -> int:
     cap = (spec.get("defaults") or {}).get("max_sources", 100)
     print(
         f"\nok — {len(ideas)} idea file(s), {len(live)}/{MAX_LIVE} live, "
-        f"{n_src}/{cap} sources"
+        f"{n_src}/{cap} sources, {len(render.load_repos())} repo(s), "
+        f"{len(render.load_editions())} edition(s)"
         f"{f', {len(warnings)} warning(s)' if warnings else ''}"
     )
     return 0

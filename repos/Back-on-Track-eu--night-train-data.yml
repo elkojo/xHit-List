@@ -1,0 +1,36 @@
+repo: Back-on-Track-eu/night-train-data
+theme: civic
+verdict: contribute
+what: Open database of every night train in Europe, about 200 routes, kept by volunteers and
+  free to reuse.
+why: The timetable changed on 13 December and the data has no 2027 entries yet. An outsider
+  already compared every trip with the official feeds and listed 53 that differ.
+first_step: Open issue 15, take five of the 53 trips, check each against the operator's website,
+  and send the corrected times as one pull request.
+scores:
+  potential: 3
+  opening: 5
+  usability: 4
+  proof: 4
+  effort: 2
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/Back-on-Track-eu/night-train-data/issues/15
+  date: '2026-12-13'
+  note: 53 trips differ from the 2027 timetable
+- url: https://github.com/Back-on-Track-eu/night-train-data/issues/14
+  date: '2026-12-05'
+  note: Berlin to Paris times are wrong
+added: '2026-12-30'
+facts:
+  stars: 25
+  outsiders: 9
+  open_issues: 2
+  closed_issues: 5
+  releases: 1
+  last_release: '2026-10-16'
+  pushed: '2026-12-30'
+  licence: GPL-3.0
+  language: Python
+  as_of: '2026-12-30'

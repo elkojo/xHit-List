@@ -8,7 +8,105 @@ Pick up here.
 
 ---
 
-## 0. Where this stands (2026-09-13)
+## Weekly editions (added 2026-12-30)
+
+- The nightly workflow also runs `scout.py` and saves reading notes on the shortlisted
+  repos to `scout/notes.json`. It needs nothing beyond the built-in token.
+- `/xhit` in Claude Code does the judging and opens a PR with the next edition. It works
+  from this folder or as a cloud scheduled task on claude.ai.
+- Claude's cloud reaches GitHub only for this repo. That is why the notes exist.
+- To check evidence, the cloud task needs its own environment with the network list below.
+  Without it the edition will have repos and few or no ideas.
+- The merge stays with you. The run is told never to push to `main`; nothing but that
+  instruction stops it, unless you add branch protection that lets `xhit-bot` through.
+
+### The network list for the cloud environment
+
+On claude.ai/code, open the environment selector under the message box and choose **New
+environment**. Name it `xHit`, set **Network access** to **Limited**, leave **Allow package
+managers** checked, and paste this into **Allowed domains**. Then edit the scheduled task
+and select `xHit`.
+
+```text
+news.ycombinator.com
+hn.algolia.com
+lobste.rs
+*.stackexchange.com
+lemmy.world
+lemmy.ml
+lemmy.ca
+lemmy.zip
+lemmy.dbzer0.com
+programming.dev
+sh.itjust.works
+reddthat.com
+discuss.tchncs.de
+suppo.fi
+jlai.lu
+piefed.social
+piefed.ca
+feddit.online
+discuss.privacyguides.net
+forum.f-droid.org
+f-droid.org
+forum.qubes-os.org
+discourse.nixos.org
+discuss.python.org
+discourse.ubuntu.com
+discuss.kde.org
+discourse.gnome.org
+community.openhab.org
+community.home-assistant.io
+www.home-assistant.io
+forum.openwrt.org
+help.nextcloud.com
+community.signalusers.org
+forum.yunohost.org
+forum.syncthing.net
+community.frame.work
+forum.level1techs.com
+blog.cloudflare.com
+aws.amazon.com
+workspaceupdates.googleblog.com
+github.blog
+blog.mozilla.org
+blog.seznam.cz
+blog.documentfoundation.org
+blog.openstreetmap.org
+blog.codeberg.org
+arstechnica.com
+www.theverge.com
+9to5google.com
+www.404media.co
+www.techdirt.com
+www.xda-developers.com
+www.phoronix.com
+www.omgubuntu.co.uk
+linuxiac.com
+lwn.net
+itsfoss.com
+fosspost.org
+selfh.st
+www.root.cz
+www.lupa.cz
+*.slashdot.org
+pluralistic.net
+killedbygoogle.com
+netzpolitik.org
+www.eff.org
+edri.org
+noyb.eu
+www.openrightsgroup.org
+opensource.org
+sfconservancy.org
+www.ifixit.com
+www.gov.uk
+*.europa.eu
+```
+
+---
+
+## 0. Where this stood on 2026-09-13
 
 The repo is live at **<https://github.com/elkojo/xHit-List>** (public). `main`
 holds the scaffold plus one harvest-audit commit; the work from the 2026-09-12 and

@@ -1,0 +1,38 @@
+repo: privacyratings/privacyratings.com
+theme: privacy
+verdict: contribute
+what: Public privacy ratings for apps and services. Every answer needs a primary source, and
+  security tests run on a schedule.
+why: Five stars, yet 23 outside people have already filed suggestions and corrections, and
+  none of the 28 open issues has been closed. The method is good and the backlog needs hands.
+first_step: 'Take issue 26: rerun the Mozilla Observatory test for 4get.ca, compare it with
+  the published rating, and open a pull request with the result.'
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 3
+  effort: 2
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/privacyratings/privacyratings.com/issues/26
+  date: '2026-12-20'
+  note: Correction with a test result that contradicts the page
+- url: https://github.com/privacyratings/privacyratings.com/issues/27
+  date: '2026-12-20'
+  note: Second correction for the same service
+added: '2026-12-30'
+risk_note: Many of the open suggestions come from services that want to be listed. Check each
+  claim yourself.
+facts:
+  stars: 5
+  outsiders: 23
+  open_issues: 28
+  closed_issues: 0
+  releases: 1
+  last_release: '2026-10-01'
+  pushed: '2026-12-29'
+  licence: MIT
+  language: JavaScript
+  as_of: '2026-12-30'

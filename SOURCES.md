@@ -6,20 +6,20 @@ Every place `harvest.py` looks for candidates, capped at 100. Past the
 cap a new source has to displace a worse one: move the loser to the
 [retired](#retired) table with a reason, so nobody re-adds it next month.
 
-`100/100 active` · `17 retired` · updated 2026-12-29
+`98/100 active` · `19 retired` · updated 2026-12-30
 
 | group | what it means | sources |
 |---|---|---:|
-| `enshittification` | an incumbent closing a door — the highest-yield signal there is | 24 |
+| `enshittification` | an incumbent closing a door — the highest-yield signal there is | 23 |
 | `mandate` | a rule that forces an interface open | 18 |
-| `pain` | someone saying a dependency hurts | 49 |
+| `pain` | someone saying a dependency hurts | 48 |
 | `vacancy` | a solved problem whose solution died | 9 |
 
 Health is counted by `harvest.py` and written to `source_health.json`: `warn` is one failed run, `failing` is 3 in a row, `dry` is 6 runs that returned nothing, `retire?` means stop carrying it.
 
 ---
 
-## enshittification <sub>24</sub>
+## enshittification <sub>23</sub>
 
 | source | via | fetches | added | health |
 |---|---|---|---|---|
@@ -30,10 +30,9 @@ Health is counted by `harvest.py` and written to `source_health.json`: `warn` is
 | [cloudflare-blog](https://blog.cloudflare.com/rss/) | `rss` | 21d window | 2026-09-13 | `ok` <sub>20 items</sub> |
 | [github-changelog](https://github.blog/changelog/feed/)<br><sub>ships deprecations and forced migrations first</sub> | `rss` | 14d window | 2026-09-13 | `ok` <sub>10 items</sub> |
 | [google-workspace-updates](https://workspaceupdates.googleblog.com/atom.xml)<br><sub>every Workspace change, including the removals</sub> | `rss` | 14d window | 2026-09-13 | `ok` <sub>16 items</sub> |
-| [hn-deprecated-api](https://hn.algolia.com/?query=deprecating%20API&tags=story&sort=byDate) | `hn_algolia` | "deprecating API" · ≥20 pts · 14d | 2026-09-12 | `retire?` <sub>0 failed / 62 dry runs in a row</sub> |
 | [hn-end-of-life](https://hn.algolia.com/?query=end%20of%20life&tags=story&sort=byDate) | `hn_algolia` | "end of life" · ≥30 pts · 60d | 2026-09-13 | `ok` <sub>48 items</sub> |
 | [hn-enshittification](https://hn.algolia.com/?query=enshittification&tags=story&sort=byDate) | `hn_algolia` | "enshittification" · ≥15 pts · 14d | 2026-09-12 | `ok` <sub>2 items</sub> |
-| [hn-price-increase](https://hn.algolia.com/?query=price%20increase&tags=story&sort=byDate) | `hn_algolia` | "price increase" · ≥25 pts · 14d | 2026-09-12 | `retire?` <sub>0 failed / 16 dry runs in a row</sub> |
+| [hn-price-increase](https://hn.algolia.com/?query=raises%20prices&tags=story&sort=byDate) | `hn_algolia` | "raises prices" · ≥15 pts · 60d | 2026-09-12 | `retire?` <sub>0 failed / 16 dry runs in a row</sub> |
 | [hn-relicensing](https://hn.algolia.com/?query=license%20change&tags=story&sort=byDate) | `hn_algolia` | "license change" · ≥20 pts · 14d | 2026-09-12 | `ok` <sub>1 items</sub> |
 | [hn-rug-pull](https://hn.algolia.com/?query=rug%20pull&tags=story&sort=byDate) | `hn_algolia` | "rug pull" · ≥15 pts · 90d | 2026-09-13 | `ok` <sub>5 items</sub> |
 | [hn-shutting-down](https://hn.algolia.com/?query=shutting%20down&tags=story&sort=byDate) | `hn_algolia` | "shutting down" · ≥30 pts · 14d | 2026-09-12 | `ok` <sub>3 items</sub> |
@@ -59,7 +58,7 @@ Health is counted by `harvest.py` and written to `source_health.json`: `warn` is
 | [hn-antitrust](https://hn.algolia.com/?query=antitrust&tags=story&sort=byDate) | `hn_algolia` | "antitrust" · ≥25 pts · 90d | 2026-09-12 | `ok` <sub>2 items</sub> |
 | [hn-digital-identity](https://hn.algolia.com/?query=digital%20identity&tags=story&sort=byDate) | `hn_algolia` | "digital identity" · ≥10 pts · 90d | 2026-09-13 | `ok` <sub>3 items</sub> |
 | [hn-digital-markets-act](https://hn.algolia.com/?query=Digital%20Markets%20Act&tags=story&sort=byDate) | `hn_algolia` | "Digital Markets Act" · ≥10 pts · 90d | 2026-09-13 | `ok` <sub>3 items</sub> |
-| [hn-digital-sovereignty](https://hn.algolia.com/?query=digital%20sovereignty&tags=story&sort=byDate) | `hn_algolia` | "digital sovereignty" · ≥15 pts · 90d | 2026-09-12 | `retire?` <sub>0 failed / 28 dry runs in a row</sub> |
+| [hn-digital-sovereignty](https://hn.algolia.com/?query=digital%20sovereignty&tags=story&sort=byDate) | `hn_algolia` | "digital sovereignty" · ≥3 pts · 90d | 2026-09-12 | `retire?` <sub>0 failed / 28 dry runs in a row</sub> |
 | [hn-gdpr](https://hn.algolia.com/?query=GDPR&tags=story&sort=byDate) | `hn_algolia` | "GDPR" · ≥25 pts · 90d | 2026-09-13 | `ok` <sub>4 items</sub> |
 | [hn-government-software](https://hn.algolia.com/?query=government%20software&tags=story&sort=byDate) | `hn_algolia` | "government software" · ≥10 pts · 90d | 2026-09-13 | `ok` <sub>2 items</sub> |
 | [hn-interoperability](https://hn.algolia.com/?query=interoperability&tags=story&sort=byDate) | `hn_algolia` | "interoperability" · ≥20 pts · 90d | 2026-09-12 | `ok` <sub>2 items</sub> |
@@ -71,7 +70,7 @@ Health is counted by `harvest.py` and written to `source_health.json`: `warn` is
 | [opensource-org](https://opensource.org/feed) | `rss` | 60d window | 2026-09-13 | `ok` <sub>10 items</sub> |
 | [sfconservancy](https://sfconservancy.org/feeds/news/)<br><sub>licence enforcement; a win vacates a seat</sub> | `rss` | 90d window | 2026-09-13 | `ok` <sub>1 items</sub> |
 
-## pain <sub>49</sub>
+## pain <sub>48</sub>
 
 | source | via | fetches | added | health |
 |---|---|---|---|---|
@@ -84,7 +83,6 @@ Health is counted by `harvest.py` and written to `source_health.json`: `warn` is
 | [discourse-level1techs](https://forum.level1techs.com) | `discourse` | top/weekly · ≥10 likes | 2026-09-13 | `ok` <sub>5 items</sub> |
 | [discourse-nextcloud](https://help.nextcloud.com)<br><sub>the self-hosted replacement hitting the platform's edges</sub> | `discourse` | top/monthly · ≥5 likes | 2026-09-13 | `ok` <sub>13 items</sub> |
 | [discourse-nixos](https://discourse.nixos.org) | `discourse` | top/monthly · ≥10 likes | 2026-09-13 | `ok` <sub>35 items</sub> |
-| [discourse-obsidian](https://forum.obsidian.md)<br><sub>a closed app's own users listing what they cannot have</sub> | `discourse` | top/monthly · ≥10 likes | 2026-09-13 | `retire?` <sub>0 failed / 23 dry runs in a row</sub> |
 | [discourse-openhab](https://community.openhab.org)<br><sub>devices whose vendor cloud went away</sub> | `discourse` | top/monthly · ≥5 likes | 2026-09-13 | `ok` <sub>20 items</sub> |
 | [discourse-openwrt](https://forum.openwrt.org) | `discourse` | top/weekly · ≥10 likes | 2026-09-12 | `ok` <sub>13 items</sub> |
 | [discourse-privacyguides](https://discuss.privacyguides.net) | `discourse` | top/monthly · ≥10 likes | 2026-09-12 | `ok` <sub>42 items</sub> |
@@ -166,3 +164,5 @@ for sources, the same way GRAVEYARD.md is the one for ideas.
 | privacyguides-blog | <https://www.privacyguides.org/en/blog/feed_rss_created.xml> | 2026-09-13 | 404; discuss.privacyguides.net already covers it |
 | sh-itjust-works-technology | <https://sh.itjust.works/c/technology> | 2026-09-13 | no posts above threshold; lemmy.world/c/technology already covers it |
 | theregister | <https://www.theregister.com/headlines.atom> | 2026-09-13 | answered the probe, then served a proof-of-work "are we human" page instead |
+| discourse-obsidian | <https://forum.obsidian.md> | 2026-12-30 | 23 dry runs in a row; monthly top is bug reports with under 12 likes |
+| hn-deprecated-api | <https://hn.algolia.com/?query=deprecating%20API> | 2026-12-30 | 62 dry runs in a row; one off-topic hit in 90 days even at 5 points |

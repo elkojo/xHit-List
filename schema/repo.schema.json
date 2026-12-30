@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "xHit-List small repo",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["repo", "theme", "verdict", "what", "why", "first_step", "scores", "ai", "evidence", "added", "facts"],
+  "properties": {
+    "repo": { "type": "string", "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$" },
+    "theme": { "type": "string", "description": "An id from harvest/themes.yml" },
+    "verdict": { "type": "string", "enum": ["use", "contribute", "take_over"] },
+    "what": { "type": "string", "minLength": 20, "maxLength": 300 },
+    "why": { "type": "string", "minLength": 20, "maxLength": 400 },
+    "first_step": { "type": "string", "minLength": 20, "maxLength": 300 },
+    "scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["potential", "opening", "usability", "proof", "effort", "risk"],
+      "properties": {
+        "potential": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "opening": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "usability": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "proof": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "effort": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "risk": { "type": "integer", "minimum": 0, "maximum": 5 }
+      }
+    },
+    "ai": { "type": "string", "enum": ["none", "assisted", "generated"] },
+    "idea": { "type": ["string", "null"], "description": "Slug of an idea this repo already works on" },
+    "risk_note": { "type": ["string", "null"], "maxLength": 300 },
+    "relisted": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["on", "why"],
+      "properties": {
+        "on": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "why": { "type": "string", "minLength": 10, "maxLength": 200 }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["url", "date"],
+        "properties": {
+          "url": { "type": "string", "pattern": "^https?://" },
+          "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "note": { "type": "string", "maxLength": 140 }
+        }
+      }
+    },
+    "added": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "facts": { "type": "object", "description": "Stamped by edition.py from scout/pool.json", "required": ["stars", "as_of"] }
+  }
+}

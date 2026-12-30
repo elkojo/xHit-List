@@ -5,3 +5,7 @@ __pycache__/
 
 # stray probe file that remote tools cannot delete
 .github/workflows/probe.tmp
+
+# local working files
+scout/.lock
+.brief/
