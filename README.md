@@ -4,10 +4,13 @@ A rolling, agent-maintained list of the **30 software projects most worth buildi
 right now** — ranked by reward against effort, and weighted toward ideas that
 disrupt **closed source**, **state service monopolies**, and **(pseudo)monopolies**.
 
-**→ [`HITLIST.md`](HITLIST.md)** is the list. Position 1 is the best
+**→ [`editions/`](editions/README.md)** has the latest 30: new ideas to build, plus small,
+overlooked GitHub repos to use, help or take over.
+
+**→ [`HITLIST.md`](HITLIST.md)** is the all-time list. Position 1 is the best
 reward-to-effort bet on the board today.
 
-Everything else in this repo exists to keep that one file honest.
+Everything else in this repo exists to keep those two honest.
 
 ---
 
@@ -73,8 +76,9 @@ was ordered to open.
 
 ## Status
 
-Not yet live. `SETUP.md` has the remaining steps: create the remote, add the three
-model secrets, allow the workflow to push, and trigger the first run.
+Live. Signals and small repos are collected every night by a GitHub Action, without a
+model. Judging happens in a weekly run of `/xhit` in Claude Code, which opens a pull
+request with the next edition.
 
 ## Contributing
 
@@ -94,6 +98,8 @@ New ideas are also welcome as issues — an agent will triage them into the list
 pip install -r harvest/requirements.txt
 
 python3 harvest/harvest.py --dry-run          # see what the sources return
+python3 harvest/scout.py --dry-run            # see which small repos pass
+python3 harvest/shortlist.py                  # write the reading list to .brief/
 python3 harvest/score.py --dry-run            # see what would be added
 python3 harvest/render.py                     # regenerate the markdown
 python3 harvest/validate.py                   # schema + cap + drift
