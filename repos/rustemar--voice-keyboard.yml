@@ -1,0 +1,38 @@
+repo: rustemar/voice-keyboard
+theme: local-ai
+verdict: use
+what: Android keyboard that turns speech into text on the phone itself, with swipe typing
+  for the rest.
+why: It replaces Google's voice typing on phones without Google. All 30 issues are closed,
+  and an outsider's switch-back feature was merged.
+first_step: Install it from F-Droid, tap Download and start to get the offline model, and
+  dictate one message in each language you use.
+scores:
+  potential: 4
+  opening: 2
+  usability: 5
+  proof: 4
+  effort: 1
+  risk: 2
+ai: none
+evidence:
+- url: https://github.com/rustemar/voice-keyboard/issues/9
+  date: '2026-10-25'
+  note: Switching between voice and keys, requested and closed
+- url: https://github.com/rustemar/voice-keyboard/issues/22
+  date: '2026-12-13'
+  note: Dictionary export, requested and closed
+added: '2026-12-30'
+risk_note: A keyboard sees everything you type. Offline mode needs Android 10 and a 64-bit
+  ARM phone.
+facts:
+  stars: 54
+  outsiders: 22
+  open_issues: 0
+  closed_issues: 30
+  releases: 71
+  last_release: '2026-12-30'
+  pushed: '2026-12-30'
+  licence: MIT
+  language: Kotlin
+  as_of: '2026-12-30'

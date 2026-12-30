@@ -1,0 +1,37 @@
+repo: 256foundation/asic-rs
+theme: bitcoin
+verdict: contribute
+what: Rust library that finds Bitcoin miners on a network and controls them through one interface,
+  with Python and Go versions.
+why: Miner makers each use their own interface, and this gives open tools one. Another open
+  project already depends on it and sent a user here to ask for a missing model.
+first_step: Read issue 429. The reporter gives firmware and model for the NMAxe Gamma, whose
+  answers differ from the supported Bitaxe. Ask for a raw reply and add a parser with a test.
+scores:
+  potential: 4
+  opening: 4
+  usability: 3
+  proof: 4
+  effort: 2
+  risk: 2
+ai: none
+evidence:
+- url: https://github.com/256foundation/asic-rs/issues/429
+  date: '2026-10-20'
+  note: Support for the NMAxe Gamma miner
+- url: https://github.com/256foundation/asic-rs/issues/319
+  date: '2026-07-29'
+  note: Scan of 461 miners takes nine minutes; owner open to changes
+added: '2026-12-30'
+risk_note: Tests need real hardware or recorded replies from it.
+facts:
+  stars: 59
+  outsiders: 11
+  open_issues: 5
+  closed_issues: 64
+  releases: 26
+  last_release: '2026-12-09'
+  pushed: '2026-12-29'
+  licence: Apache-2.0
+  language: Rust
+  as_of: '2026-12-30'

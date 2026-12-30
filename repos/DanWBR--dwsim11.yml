@@ -1,0 +1,39 @@
+repo: DanWBR/dwsim11
+theme: engineering
+verdict: contribute
+what: The new generation of DWSIM, the open chemical process simulator, rebuilt to run on
+  Windows, Linux and Mac.
+why: It is an open alternative to costly commercial simulators. The owner answers engineering
+  questions in detail and is planning an interface to other simulation tools.
+first_step: Read issue 197, which asks for exergy analysis as in ProSimPlus. Offer the balance
+  for one unit, such as a heat exchanger, with a hand-checked example.
+scores:
+  potential: 5
+  opening: 4
+  usability: 4
+  proof: 4
+  effort: 3
+  risk: 1
+ai: assisted
+evidence:
+- url: https://github.com/DanWBR/dwsim11/issues/197
+  date: '2026-12-28'
+  note: Request for exergy analysis
+- url: https://github.com/DanWBR/dwsim11/issues/14
+  date: '2026-08-16'
+  note: Owner agrees to support FMI 3.0
+- url: https://github.com/DanWBR/dwsim11/issues/127
+  date: '2026-11-04'
+  note: Optimisation with whole-number variables
+added: '2026-12-30'
+facts:
+  stars: 86
+  outsiders: 10
+  open_issues: 8
+  closed_issues: 140
+  releases: 28
+  last_release: '2026-12-29'
+  pushed: '2026-12-30'
+  licence: GPL-3.0
+  language: C#
+  as_of: '2026-12-30'

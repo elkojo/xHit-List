@@ -1,0 +1,38 @@
+slug: platform-lockout-appeal-kit
+title: Appeal kit for people locked out of a platform account
+status: live
+pinned: false
+target:
+  kind: pseudo_monopoly
+  name: Apple, Google and Wix account suspensions
+  why_vulnerable: EU law already gives suspended users a free complaint reviewed by qualified
+    staff and an outside dispute body. The platforms do not advertise it.
+what: A local tool that asks what was suspended and where you live, picks the rules that apply,
+  writes the complaint with its deadlines, keeps the evidence log, and lists the certified
+  bodies you can escalate to.
+rationale: An Apple developer waited 69 days for a human and a Wix customer lost a domain.
+  The Digital Services Act gives six months to complain and bans purely automated decisions,
+  but only for EU users of online platforms. Knowing which rule applies is the hard part.
+scores:
+  reward: 3
+  disruption: 2
+  effort: 2
+  demand: 3
+  moat_risk: 1
+evidence:
+- url: https://news.ycombinator.com/item?id=50962809
+  date: '2026-12-19'
+  note: '1,197-point thread: Wix locked the account and kept the domain'
+- url: https://news.ycombinator.com/item?id=50697631
+  date: '2026-11-30'
+  note: '706-point thread: 69 days suspended, no human reply'
+- url: https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng
+  date: '2022-10-19'
+  note: 'Digital Services Act, Articles 20 and 21: complaints and disputes'
+first_seen: '2026-12-30'
+last_scored: '2026-12-30'
+rubric_version: 1
+legal_note: Not legal advice. The rules cover online platforms and users in the EU, so neither
+  cited case is clearly covered. Domain disputes follow ICANN rules instead. Coverage by country
+  has to be stated on every letter.
+xhit: 5.2

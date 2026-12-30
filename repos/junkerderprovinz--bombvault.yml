@@ -1,0 +1,35 @@
+repo: junkerderprovinz/bombvault
+theme: self-hosted
+verdict: use
+what: Backs up Docker containers, virtual machines and folders with restic, encrypted and
+  off-site if you want, and restores them already configured.
+why: Restoring a container together with its configuration is the part most backup scripts
+  skip. The README explains how AI is used, and 258 issues are closed with two open.
+first_step: Back up one container you do not need, then restore it on another machine. Add
+  what you find to issue 639, which asks for automatic restore checks.
+scores:
+  potential: 3
+  opening: 3
+  usability: 5
+  proof: 3
+  effort: 1
+  risk: 3
+ai: generated
+evidence:
+- url: https://github.com/junkerderprovinz/bombvault/issues/639
+  date: '2026-12-29'
+  note: 'Request: prove that a backup can be restored'
+added: '2026-12-30'
+risk_note: Young and built at a pace no person sustains. Keep your current backups running
+  next to it.
+facts:
+  stars: 109
+  outsiders: 11
+  open_issues: 2
+  closed_issues: 258
+  releases: 84
+  last_release: '2026-12-28'
+  pushed: '2026-12-30'
+  licence: AGPL-3.0
+  language: Go
+  as_of: '2026-12-30'

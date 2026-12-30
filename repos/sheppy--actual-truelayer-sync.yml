@@ -1,0 +1,40 @@
+repo: sheppy/actual-truelayer-sync
+theme: payments
+verdict: take_over
+what: Brings transactions from UK banks into Actual Budget, a self-hosted budgeting app, on
+  a schedule.
+why: Quiet since June. On 10 October one outsider sent six fixes at once, and another updated
+  the connection to Actual. None is merged, so new users hit solved problems.
+first_step: Merge pull requests 11 to 14 into a fork, run it with `--dry-run` against a copy
+  of your budget, and offer the result upstream.
+scores:
+  potential: 3
+  opening: 5
+  usability: 3
+  proof: 4
+  effort: 2
+  risk: 3
+ai: none
+evidence:
+- url: https://github.com/sheppy/actual-truelayer-sync/pull/13
+  date: '2026-10-10'
+  note: The look-back setting is ignored
+- url: https://github.com/sheppy/actual-truelayer-sync/pull/11
+  date: '2026-10-03'
+  note: Update for the current Actual version
+- url: https://github.com/sheppy/actual-truelayer-sync/issues/8
+  date: '2026-07-12'
+  note: Sync fails with current servers
+added: '2026-12-30'
+risk_note: UK banks only. It holds a token that can read your bank account.
+facts:
+  stars: 33
+  outsiders: 11
+  open_issues: 6
+  closed_issues: 0
+  releases: 0
+  last_release: ''
+  pushed: '2026-06-26'
+  licence: MIT
+  language: TypeScript
+  as_of: '2026-12-30'

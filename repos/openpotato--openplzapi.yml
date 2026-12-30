@@ -1,0 +1,40 @@
+repo: openpotato/openplzapi
+theme: civic
+verdict: take_over
+what: Free lookup service for postcodes, streets and towns in Germany, Austria, Switzerland
+  and Liechtenstein.
+why: Address checks usually cost money. No change since 12 February, while people report missing
+  streets and wrong Vienna districts. A stranger's Docker setup is waiting too.
+first_step: Ask the live service for Vienna's postcode 1230. Next to Liesing it returns Perchtoldsdorf,
+  which is 2380 (issue 26). Find where the Austrian import mixes these up, and offer the owner
+  the fix and your help.
+scores:
+  potential: 4
+  opening: 5
+  usability: 3
+  proof: 5
+  effort: 3
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/openpotato/openplzapi/issues/26
+  date: '2026-08-14'
+  note: Vienna postcodes return the wrong towns
+- url: https://github.com/openpotato/openplzapi/issues/25
+  date: '2026-06-24'
+  note: Missing place in Schleswig-Holstein
+- url: https://github.com/openpotato/openplzapi/pull/20
+  date: '2026-03-11'
+  note: Docker setup from outside, not merged
+added: '2026-12-30'
+facts:
+  stars: 50
+  outsiders: 21
+  open_issues: 8
+  closed_issues: 16
+  releases: 0
+  last_release: ''
+  pushed: '2026-02-12'
+  licence: AGPL-3.0
+  language: C#
+  as_of: '2026-12-30'

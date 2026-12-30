@@ -1,6 +1,6 @@
 slug: offline-screen-translator
 title: Offline screen translator for Android, without Google
-status: live
+status: graveyard
 pinned: false
 target:
   kind: closed_source
@@ -28,8 +28,14 @@ scores:
 evidence:
 - url: https://lemmy.world/post/51616037
   date: '2026-09-07'
-  note: Request for an open screen translator that is not Google's
+  note: Request for an open screen translator (post since deleted)
+- url: https://f-droid.org/en/packages/dev.davidv.translator/
+  date: '2026-12-28'
+  note: 'Offline Translator already does this: OCR overlay, on-device, GPL'
 first_seen: '2026-09-13'
-last_scored: '2026-09-13'
+last_scored: '2026-12-30'
 rubric_version: 1
 xhit: 6.0
+evicted_on: '2026-12-30'
+evicted_reason: 'Already exists: Offline Translator on F-Droid reads the screen and translates
+  on the device (GPL-3.0).'

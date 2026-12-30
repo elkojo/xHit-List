@@ -1,0 +1,38 @@
+repo: arditore/Seca
+theme: android
+verdict: use
+what: Contacts, phone and messages for Android as three matching apps. The first two have
+  no internet permission at all.
+why: 'A complete replacement for Google''s three apps, published on F-Droid. Users write in
+  often: 93 issues closed and 83 still open.'
+first_step: Install Seca Contacts and Seca Phone from F-Droid first, import a contact backup,
+  and use them for a week before you move your messages.
+scores:
+  potential: 4
+  opening: 4
+  usability: 4
+  proof: 5
+  effort: 1
+  risk: 3
+ai: none
+evidence:
+- url: https://github.com/arditore/Seca/issues/10
+  date: '2026-11-04'
+  note: Twelve-comment debate on merging the three apps
+- url: https://github.com/arditore/Seca/issues/132
+  date: '2026-12-10'
+  note: Encrypted messages sometimes arrive late
+added: '2026-12-30'
+risk_note: The README mentions no independent review of its encrypted messaging, and messages
+  can be delayed. Keep Signal for anything sensitive.
+facts:
+  stars: 97
+  outsiders: 17
+  open_issues: 83
+  closed_issues: 93
+  releases: 15
+  last_release: '2026-12-11'
+  pushed: '2026-12-11'
+  licence: GPL-3.0
+  language: Kotlin
+  as_of: '2026-12-30'

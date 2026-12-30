@@ -1,0 +1,41 @@
+repo: finitoapp/finito
+theme: payments
+verdict: contribute
+what: 'Turns a phone into a till for small shops in Czechia and Slovakia: bank QR codes, cash
+  and Bitcoin, without fees or a contract.'
+why: Money goes straight to the merchant's account. According to a user it can confirm bank
+  payments only at Fio so far, and they propose plugins for other banks.
+first_step: 'Answer issue 282 with a small interface: list new payments, match by reference,
+  report the balance. Then build it for one bank you have an account with.'
+scores:
+  potential: 4
+  opening: 4
+  usability: 4
+  proof: 3
+  effort: 2
+  risk: 3
+ai: assisted
+evidence:
+- url: https://github.com/finitoapp/finito/issues/282
+  date: '2026-11-24'
+  note: Request for bank plugins beyond Fio
+- url: https://github.com/finitoapp/finito/issues/270
+  date: '2026-11-21'
+  note: Merchants need a familiar way to recover data
+- url: https://github.com/finitoapp/finito/issues/273
+  date: '2026-11-22'
+  note: Request for card terminals
+added: '2026-12-30'
+risk_note: Young project handling takings. Czech sales reporting rules apply to the merchant,
+  not to the app.
+facts:
+  stars: 20
+  outsiders: 8
+  open_issues: 14
+  closed_issues: 39
+  releases: 34
+  last_release: '2026-12-20'
+  pushed: '2026-12-30'
+  licence: MIT
+  language: TypeScript
+  as_of: '2026-12-30'

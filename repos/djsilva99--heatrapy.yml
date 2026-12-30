@@ -1,0 +1,37 @@
+repo: djsilva99/heatrapy
+theme: engineering
+verdict: contribute
+what: Small Python library for heat transfer in one and two dimensions, including materials
+  that melt or change phase.
+why: An outsider showed that one of its solvers counts the heat source twice, so internal
+  heating comes out twice as strong there. The doubled term is visible in the code, next to
+  a correct solver.
+first_step: 'Take issue 79: remove the extra factor in `implicit_general.py` and add a test
+  that heats an insulated rod and compares the solvers.'
+scores:
+  potential: 2
+  opening: 4
+  usability: 4
+  proof: 3
+  effort: 1
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/djsilva99/heatrapy/issues/79
+  date: '2026-10-30'
+  note: Heat source applied twice per step
+- url: https://github.com/djsilva99/heatrapy/issues/69
+  date: '2026-02-20'
+  note: Old library versions, eight comments
+added: '2026-12-30'
+facts:
+  stars: 105
+  outsiders: 11
+  open_issues: 9
+  closed_issues: 15
+  releases: 35
+  last_release: '2026-02-27'
+  pushed: '2026-04-14'
+  licence: MIT
+  language: Python
+  as_of: '2026-12-30'

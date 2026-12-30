@@ -1,0 +1,41 @@
+repo: Letdown2491/signet
+theme: nostr
+verdict: take_over
+what: Keeps your Nostr keys on your own server and signs for other apps, so the key itself
+  never leaves it.
+why: Quiet since 29 June. In October one outsider sent five pull requests, including one that
+  stops the admin secret from being written to the log.
+first_step: Review pull requests 47 and 49 on a test key. If the owner does not answer within
+  two weeks, publish a fork with both merged and link it there.
+scores:
+  potential: 3
+  opening: 5
+  usability: 3
+  proof: 4
+  effort: 3
+  risk: 4
+ai: assisted
+evidence:
+- url: https://github.com/Letdown2491/signet/pull/47
+  date: '2026-10-05'
+  note: Stops the admin secret from reaching the log
+- url: https://github.com/Letdown2491/signet/pull/49
+  date: '2026-10-05'
+  note: A security setting stops the program when enabled
+- url: https://github.com/Letdown2491/signet/issues/51
+  date: '2026-11-28'
+  note: Copy button fails on a home network
+added: '2026-12-30'
+risk_note: It guards private keys, and the README mentions no independent review. Do not use
+  your main key until the October fixes are merged.
+facts:
+  stars: 31
+  outsiders: 9
+  open_issues: 1
+  closed_issues: 38
+  releases: 17
+  last_release: '2026-06-29'
+  pushed: '2026-06-29'
+  licence: MIT
+  language: TypeScript
+  as_of: '2026-12-30'

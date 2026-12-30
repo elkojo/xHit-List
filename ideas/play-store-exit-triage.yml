@@ -40,7 +40,7 @@ evidence:
   date: '2026-08-26'
   note: users unable to remove a vendor-pushed scanning component
 first_seen: '2026-09-12'
-last_scored: '2026-09-12'
+last_scored: '2026-12-30'
 rubric_version: 1
 legal_note: 'Reads the device''s own package list through public Android APIs. Distributes
   nothing; it points at each app''s existing upstream release channel.

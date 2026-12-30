@@ -1,0 +1,39 @@
+repo: tgangte/LocalCA
+theme: self-hosted
+verdict: take_over
+what: Web interface for running your own certificate authority at home, so local services
+  get HTTPS without warnings.
+why: The last change was in June and updates to its cryptography library are waiting. On 26
+  December somebody offered 47 commits from an active fork, with a new interface and an encrypted
+  key store.
+first_step: Read issue 72, which nobody has answered yet. Install the Dynesshely/LocalCA fork
+  next to the original and say in the thread which parts you would review.
+scores:
+  potential: 3
+  opening: 5
+  usability: 2
+  proof: 4
+  effort: 3
+  risk: 4
+ai: none
+evidence:
+- url: https://github.com/tgangte/LocalCA/issues/72
+  date: '2026-12-26'
+  note: Fork owner offers 47 commits upstream
+- url: https://github.com/tgangte/LocalCA/issues/65
+  date: '2026-05-11'
+  note: Docker image misses critical parts
+added: '2026-12-30'
+risk_note: It holds the private keys your devices trust. Use it only on a test network until
+  somebody has reviewed it.
+facts:
+  stars: 89
+  outsiders: 11
+  open_issues: 19
+  closed_issues: 8
+  releases: 0
+  last_release: ''
+  pushed: '2026-06-19'
+  licence: AGPL-3.0
+  language: Python
+  as_of: '2026-12-30'

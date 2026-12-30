@@ -1,0 +1,34 @@
+slug: earth-pro-project-rescue
+title: Open viewer for Google Earth Pro projects before it retires
+status: live
+pinned: false
+target:
+  kind: closed_source
+  name: Google Earth Pro desktop
+  why_vulnerable: Google ends downloads on 25 June 2027 and updates with them. Years of local
+    KML projects depend on a program nobody can fix.
+what: A desktop viewer that opens KML and KMZ projects with tours, overlays and measurements
+  intact, on open imagery or any map server you choose, and reports what it could not convert.
+rationale: TechRadar quotes users who expect a heavy impact on their companies. KML is an
+  open standard and QGIS and Marble already read parts of it. The gap is faithful overlays,
+  tours and measuring tools. Google's own imagery cannot be reused.
+scores:
+  reward: 3
+  disruption: 3
+  effort: 4
+  demand: 3
+  moat_risk: 1
+evidence:
+- url: https://www.theverge.com/tech/962479/get-google-earth-pro-while-you-still-can
+  date: '2026-07-07'
+  note: Downloads end on 25 June 2027
+- url: https://techradar.com/computing/the-impact-to-thousands-of-companies-across-industries-will-be-huge-google-earth-pro-for-desktop-is-being-discontinued-and-some-users-are-furious
+  date: '2026-07-08'
+  note: Users describe the effect on their companies
+- url: https://hackaday.com/2026/07/16/google-earth-desktop-client-to-be-retired-in-2027/
+  date: '2026-07-16'
+  note: 46 comments on what replaces it
+first_seen: '2026-12-30'
+last_scored: '2026-12-30'
+rubric_version: 1
+xhit: 3.33

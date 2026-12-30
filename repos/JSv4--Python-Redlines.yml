@@ -1,0 +1,36 @@
+repo: JSv4/Python-Redlines
+theme: civic
+verdict: use
+what: Compares two Word files and produces a third with every change marked as a real tracked
+  change. No Microsoft Word needed.
+why: Commercial software has long dominated this job. An outside benchmark gave it three of
+  three stars in December and named it the best Python tool for it.
+first_step: Install it with `pip install python-redlines[docxodus]`, compare two versions
+  of a contract you know, and look for a change it missed.
+scores:
+  potential: 4
+  opening: 2
+  usability: 5
+  proof: 4
+  effort: 1
+  risk: 2
+ai: assisted
+evidence:
+- url: https://github.com/JSv4/Python-Redlines/issues/47
+  date: '2026-12-07'
+  note: Outside benchmark gives it three of three stars
+- url: https://github.com/JSv4/Python-Redlines/issues/41
+  date: '2026-12-03'
+  note: Existing tracked changes were accepted silently, now closed
+added: '2026-12-30'
+facts:
+  stars: 144
+  outsiders: 17
+  open_issues: 1
+  closed_issues: 15
+  releases: 14
+  last_release: '2026-12-20'
+  pushed: '2026-12-22'
+  licence: MIT
+  language: Python
+  as_of: '2026-12-30'

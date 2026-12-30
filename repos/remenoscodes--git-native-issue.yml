@@ -1,0 +1,39 @@
+repo: remenoscodes/git-native-issue
+theme: self-hosted
+verdict: contribute
+what: Keeps issues inside the Git repository itself, so they travel with every clone and can
+  be synced with GitHub, GitLab, Gitea and Forgejo.
+why: 'It removes a quiet lock-in: your code can leave GitHub and your issues cannot. Small
+  jobs with clear edges are waiting, such as shell completion and a Debian package.'
+first_step: Take issue 172, bash completion for the `git issue` commands. It should be one
+  file; the reporter wants issue numbers completed too.
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 3
+  effort: 1
+  risk: 2
+ai: assisted
+evidence:
+- url: https://github.com/remenoscodes/git-native-issue/issues/172
+  date: '2026-09-08'
+  note: Request for bash completion
+- url: https://github.com/remenoscodes/git-native-issue/issues/171
+  date: '2026-09-08'
+  note: Request for a Debian package
+- url: https://github.com/remenoscodes/git-native-issue/issues/204
+  date: '2026-12-26'
+  note: Outside suggestions on prior art
+added: '2026-12-30'
+facts:
+  stars: 69
+  outsiders: 5
+  open_issues: 32
+  closed_issues: 159
+  releases: 12
+  last_release: '2026-02-16'
+  pushed: '2026-12-16'
+  licence: GPL-2.0
+  language: Shell
+  as_of: '2026-12-30'

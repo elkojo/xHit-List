@@ -1,0 +1,41 @@
+slug: car-modem-offline-atlas
+title: How to take your car's modem offline, model by model
+status: live
+pinned: false
+target:
+  kind: closed_source
+  name: Carmaker telematics (Toyota, GM, Honda and others)
+  why_vulnerable: The modem is a part in a car you own. The knowledge of where it sits and
+    what breaks without it is scattered over brand forums.
+what: 'A structured, versioned guide per model and year: where the modem and antenna are,
+  how to disconnect them reversibly, which functions stop working, and what owners report
+  months later.'
+rationale: Tests of 21 cars found advertisers and trackers in the traffic, and GM agreed to
+  a $220 million settlement. The good write-ups exist one by one, for a RAV4 or a Prius. Collecting
+  those makes it useful before anyone contributes.
+scores:
+  reward: 3
+  disruption: 3
+  effort: 3
+  demand: 4
+  moat_risk: 1
+evidence:
+- url: https://programming.dev/post/60674469
+  date: '2026-12-11'
+  note: 590-point thread asking for exactly this, with outcomes
+- url: https://arstechnica.com/cars/2026/09/connected-car-data-privacy-is-still-abysmal-study-finds/
+  date: '2026-09-29'
+  note: 21 cars from 19 brands measured sending data to trackers
+- url: https://lemmy.world/post/53757513
+  date: '2026-10-30'
+  note: 186-point thread on GM's $220M settlement
+- url: https://www.thedrive.com/news/this-security-pros-toyota-rav4-cant-spy-on-him-anymore-heres-how-he-did-it
+  date: '2026-05-19'
+  note: One owner's modem removal, documented step by step
+first_seen: '2026-12-30'
+last_scored: '2026-12-30'
+rubric_version: 1
+legal_note: Removing the modem also removes automatic emergency calls. EU rules require eCall
+  in new car types since 31 March 2018 (Regulation 2015/758), so a disconnected car may fail
+  inspection. Every guide must say so first.
+xhit: 4.57

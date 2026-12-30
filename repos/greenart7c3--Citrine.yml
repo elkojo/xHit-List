@@ -1,0 +1,36 @@
+repo: greenart7c3/Citrine
+theme: nostr
+verdict: contribute
+what: Runs a Nostr relay on your Android phone, so your posts are kept and served by you even
+  when other relays drop them.
+why: The author of a desktop port of Amethyst wants to embed its core, about 90 percent of
+  which could be shared. The owner said yes in February, and the issue is still open.
+first_step: Ask in issue 102 whether anybody has started. If not, move the event store into
+  a shared Kotlin module first, with its tests, as one small pull request.
+scores:
+  potential: 4
+  opening: 5
+  usability: 5
+  proof: 4
+  effort: 3
+  risk: 1
+ai: assisted
+evidence:
+- url: https://github.com/greenart7c3/Citrine/issues/102
+  date: '2026-02-23'
+  note: Owner agrees to a multiplatform core
+- url: https://github.com/greenart7c3/Citrine/issues/119
+  date: '2026-04-21'
+  note: Accept only events that involve your contacts
+added: '2026-12-30'
+facts:
+  stars: 140
+  outsiders: 12
+  open_issues: 9
+  closed_issues: 33
+  releases: 82
+  last_release: '2026-12-29'
+  pushed: '2026-12-29'
+  licence: MIT
+  language: Kotlin
+  as_of: '2026-12-30'

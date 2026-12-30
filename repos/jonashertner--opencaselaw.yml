@@ -1,0 +1,42 @@
+repo: jonashertner/opencaselaw
+theme: civic
+verdict: contribute
+what: More than a million Swiss court decisions and laws, searchable for free and downloadable
+  as open data.
+why: Case law search is often a paid product. From January 2027 ETH Zurich and the University
+  of Basel take over its operation, so the work has a long-term home. The owner answers outside
+  reports in detail.
+first_step: Take the date errors in issue 79. The owner names nine wrongly dated entries as
+  the test set. Write the parser fix for those, and ask first who merges during the January
+  handover.
+scores:
+  potential: 4
+  opening: 4
+  usability: 5
+  proof: 4
+  effort: 2
+  risk: 1
+ai: assisted
+evidence:
+- url: https://github.com/jonashertner/opencaselaw/issues/79
+  date: '2026-08-15'
+  note: Wrong dates and markup in one collection, confirmed by the owner
+- url: https://github.com/jonashertner/opencaselaw/issues/74
+  date: '2026-08-13'
+  note: Law code tables requested, published five days later
+- url: https://github.com/jonashertner/opencaselaw/pull/179
+  date: '2026-12-23'
+  note: Notice of the move to ETH Zurich and Basel
+added: '2026-12-30'
+risk_note: Service may be limited during the handover in January 2027.
+facts:
+  stars: 93
+  outsiders: 12
+  open_issues: 21
+  closed_issues: 45
+  releases: 14
+  last_release: '2026-10-17'
+  pushed: '2026-12-29'
+  licence: MIT
+  language: Python
+  as_of: '2026-12-30'

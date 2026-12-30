@@ -1,0 +1,41 @@
+repo: getAlby/lndhub.go
+theme: bitcoin
+verdict: take_over
+what: Gives several people separate Lightning accounts on one shared node. It speaks the LndHub
+  protocol that wallets already know.
+why: The original LndHub was archived in November. This successor no longer pays with current
+  nodes, because lnd 0.21 removed the call it uses. A stranger's fix has waited since June.
+first_step: Run pull request 499 against a test node with lnd 0.21 or newer, report the result
+  there, and ask Alby whether they still want to maintain it.
+scores:
+  potential: 3
+  opening: 5
+  usability: 2
+  proof: 4
+  effort: 3
+  risk: 4
+ai: none
+evidence:
+- url: https://github.com/getAlby/lndhub.go/issues/498
+  date: '2026-06-12'
+  note: The payment call was removed in lnd 0.21
+- url: https://github.com/getAlby/lndhub.go/pull/499
+  date: '2026-06-12'
+  note: Fix from outside, not merged
+- url: https://github.com/BlueWallet/LndHub
+  date: '2026-11-08'
+  note: The original project is archived
+added: '2026-12-30'
+risk_note: It keeps other people's balances. That is custody, with legal duties in many countries.
+  Fine for a family, not for the public.
+facts:
+  stars: 90
+  outsiders: 12
+  open_issues: 29
+  closed_issues: 139
+  releases: 22
+  last_release: '2024-06-28'
+  pushed: '2026-02-24'
+  licence: GPL-3.0
+  language: Go
+  as_of: '2026-12-30'
