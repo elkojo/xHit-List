@@ -1,0 +1,36 @@
+repo: cyb3rko/pincredible
+theme: android
+verdict: take_over
+what: Hides your PINs in a grid of coloured numbers that only you know how to read.
+why: Users praise the idea, but restoring several backups corrupts entries and changing the
+  icon crashes the app. The last push was in June 2025.
+first_step: 'Reproduce issue 37 on an emulator: export several PINs, import them again, and
+  compare. A fix with a test is the best way to ask for access.'
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 4
+  effort: 3
+  risk: 3
+ai: none
+evidence:
+- url: https://github.com/cyb3rko/pincredible/issues/37
+  date: '2025-05-11'
+  note: Restoring a backup corrupts entries
+- url: https://github.com/cyb3rko/pincredible/issues/36
+  date: '2025-04-14'
+  note: Changing the icon crashes the app
+added: '2026-12-30'
+risk_note: It stores PINs. Keep a second copy until the backup bug is fixed.
+facts:
+  stars: 105
+  outsiders: 22
+  open_issues: 11
+  closed_issues: 26
+  releases: 15
+  last_release: '2025-04-27'
+  pushed: '2025-06-15'
+  licence: Apache-2.0
+  language: Kotlin
+  as_of: '2026-12-30'

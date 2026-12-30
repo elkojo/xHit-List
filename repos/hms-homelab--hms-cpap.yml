@@ -1,0 +1,38 @@
+repo: hms-homelab/hms-cpap
+theme: self-hosted
+verdict: use
+what: Reads the data of your sleep apnoea machine at home and shows your nights in a web page
+  or in Home Assistant.
+why: It keeps health data off vendor servers and supports ResMed, Philips, Löwenstein, Sefam
+  and BMC. Users compare it night by night with other tools and get fixes quickly.
+first_step: Start the Docker version, copy one SD card into a folder, and compare three nights
+  with what the machine or OSCAR shows.
+scores:
+  potential: 4
+  opening: 4
+  usability: 4
+  proof: 5
+  effort: 1
+  risk: 3
+ai: none
+evidence:
+- url: https://github.com/hms-homelab/hms-cpap/issues/247
+  date: '2026-12-18'
+  note: Event counts differed from OSCAR, then fixed
+- url: https://github.com/hms-homelab/hms-cpap/issues/249
+  date: '2026-12-19'
+  note: Missing recordings with one Wi-Fi card
+added: '2026-12-30'
+risk_note: Not a medical device. The formats are reverse-engineered and numbers can be wrong,
+  so never change therapy because of it.
+facts:
+  stars: 116
+  outsiders: 12
+  open_issues: 9
+  closed_issues: 95
+  releases: 208
+  last_release: '2026-12-29'
+  pushed: '2026-12-30'
+  licence: MIT
+  language: C++
+  as_of: '2026-12-30'

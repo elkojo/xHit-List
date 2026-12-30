@@ -1,0 +1,35 @@
+repo: FireDynamics/fdsreader
+theme: engineering
+verdict: contribute
+what: Python reader that turns the output of the NIST fire simulator FDS into NumPy arrays.
+why: The merge of several meshes into one grid still fails when cell sizes differ, an issue
+  open since 2022. A contributor asked about it again in October.
+first_step: Build a small FDS case with two meshes of different cell size, call to_global
+  on a slice, and post the result in issue 49 with a proposed common grid.
+scores:
+  potential: 3
+  opening: 4
+  usability: 5
+  proof: 4
+  effort: 2
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/FireDynamics/fdsreader/issues/49
+  date: '2022-12-05'
+  note: to_global fails with different cell sizes
+- url: https://github.com/FireDynamics/fdsreader/issues/155
+  date: '2026-11-14'
+  note: Unclear height of cell-centred slices
+added: '2026-12-30'
+facts:
+  stars: 80
+  outsiders: 10
+  open_issues: 5
+  closed_issues: 103
+  releases: 13
+  last_release: '2026-10-15'
+  pushed: '2026-12-16'
+  licence: GPL-3.0
+  language: Python
+  as_of: '2026-12-30'

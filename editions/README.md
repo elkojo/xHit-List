@@ -6,8 +6,9 @@ Each edition is 30 new entries: things to build, and small repos to use,
 help or take over. The best ideas across all time are in
 [HITLIST.md](../HITLIST.md).
 
-`1 so far` · updated 2026-12-30
+`2 so far` · updated 2026-12-30
 
 | edition | date | ideas | repos |
 |---|---|---:|---:|
+| **[2026-W53_R01](2026-W53_R01.md)** | 2026-12-30 | 0 | 30 |
 | **[2026-W53_R00](2026-W53_R00.md)** | 2026-12-30 | 8 | 22 |

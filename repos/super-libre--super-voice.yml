@@ -1,0 +1,37 @@
+repo: super-libre/super-voice
+theme: local-ai
+verdict: contribute
+what: Dictate into any program on Linux or Mac and have selected text read aloud, with models
+  on your own computer.
+why: It covers both directions in one tool. On the COSMIC desktop the letters can arrive in
+  the wrong order, although the transcript itself is right.
+first_step: On Pop!_OS with COSMIC, follow issue 499 with the portal write method, compare
+  the typed text with the transcript in the log, and post whether the built-in method has
+  the same fault.
+scores:
+  potential: 4
+  opening: 4
+  usability: 4
+  proof: 4
+  effort: 2
+  risk: 2
+ai: assisted
+evidence:
+- url: https://github.com/super-libre/super-voice/issues/499
+  date: '2026-10-26'
+  note: Letters typed out of order on COSMIC
+- url: https://github.com/super-libre/super-voice/issues/372
+  date: '2026-08-23'
+  note: Own certificates are not accepted
+added: '2026-12-30'
+facts:
+  stars: 82
+  outsiders: 10
+  open_issues: 4
+  closed_issues: 24
+  releases: 33
+  last_release: '2026-12-30'
+  pushed: '2026-12-30'
+  licence: GPL-3.0
+  language: Rust
+  as_of: '2026-12-30'

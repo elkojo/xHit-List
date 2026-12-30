@@ -1,0 +1,36 @@
+repo: SikamikanikoBG/patzer
+theme: self-hosted
+verdict: contribute
+what: 'Your own chess site at home: play, puzzles and game review with Stockfish and a coach
+  that runs on a local model.'
+why: The owner has agreed on how guest links should work and says the job is open to anyone.
+  It would let you play a friend who has no account.
+first_step: Read the agreed design in issue 166, say that you are taking it, then start Patzer
+  in Docker and follow how a game between two accounts begins.
+scores:
+  potential: 3
+  opening: 5
+  usability: 5
+  proof: 4
+  effort: 2
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/SikamikanikoBG/patzer/issues/166
+  date: '2026-12-21'
+  note: Guest links agreed and open to take
+- url: https://github.com/SikamikanikoBG/patzer/issues/222
+  date: '2026-12-30'
+  note: Asks for builds that need no Docker
+added: '2026-12-30'
+facts:
+  stars: 130
+  outsiders: 17
+  open_issues: 16
+  closed_issues: 44
+  releases: 69
+  last_release: '2026-12-30'
+  pushed: '2026-12-30'
+  licence: MIT
+  language: TypeScript
+  as_of: '2026-12-30'

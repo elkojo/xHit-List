@@ -1,0 +1,37 @@
+repo: getAlby/go
+theme: bitcoin
+verdict: contribute
+what: Simple phone wallet that controls your own Lightning node through Alby Hub or another
+  NWC service.
+why: The app exists in English only, and a user says this alone makes people in Spanish-speaking
+  communities reject it. The request has been open for almost a year.
+first_step: 'Comment on issue 425 with a plan: move the texts of the send and receive screens
+  into a language file and add one second language as proof.'
+scores:
+  potential: 4
+  opening: 4
+  usability: 4
+  proof: 4
+  effort: 2
+  risk: 3
+ai: assisted
+evidence:
+- url: https://github.com/getAlby/go/issues/425
+  date: '2026-01-06'
+  note: Missing translations block adoption
+- url: https://github.com/getAlby/go/issues/271
+  date: '2025-02-13'
+  note: Notifications without Google
+added: '2026-12-30'
+risk_note: It can spend from your node. Test with a connection that has a small budget.
+facts:
+  stars: 58
+  outsiders: 12
+  open_issues: 45
+  closed_issues: 138
+  releases: 27
+  last_release: '2026-08-17'
+  pushed: '2026-10-13'
+  licence: MIT
+  language: TypeScript
+  as_of: '2026-12-30'

@@ -1,0 +1,38 @@
+repo: lvpp/sigma
+theme: engineering
+verdict: use
+what: Free database of COSMO surface charge profiles for more than 2500 molecules, with ready
+  COSMO-SAC parameters.
+why: It gives activity coefficient models the molecular data they need without running quantum
+  chemistry yourself. Outside researchers send back molecules they calculated.
+first_step: Pick a binary mixture you have data for, load both profiles in JCOSMO or another
+  COSMO-SAC program, and compare the activity coefficients with your measurements.
+scores:
+  potential: 3
+  opening: 3
+  usability: 4
+  proof: 4
+  effort: 1
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/lvpp/sigma/issues/126
+  date: '2026-10-26'
+  note: Doctoral project asks for four missing molecules
+- url: https://github.com/lvpp/sigma/pull/127
+  date: '2026-10-28'
+  note: The same user sends the calculated molecules
+added: '2026-12-30'
+risk_note: The database holds profiles only. You need separate software to turn them into
+  properties.
+facts:
+  stars: 78
+  outsiders: 19
+  open_issues: 8
+  closed_issues: 19
+  releases: 7
+  last_release: '2026-03-31'
+  pushed: '2026-11-26'
+  licence: MIT
+  language: Python
+  as_of: '2026-12-30'

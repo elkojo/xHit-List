@@ -1,0 +1,38 @@
+repo: dgahagan/shelf
+theme: self-hosted
+verdict: use
+what: 'Home library catalogue for books, music, films and games: scan a barcode or photograph
+  a whole shelf.'
+why: It runs in one container with your data at home. The owner answers within days, and outsiders
+  are building lending and phone app support.
+first_step: Start the container, scan ten books with your phone, including two that are not
+  in English, and see how many get the right title and cover.
+scores:
+  potential: 3
+  opening: 4
+  usability: 5
+  proof: 5
+  effort: 1
+  risk: 2
+ai: assisted
+evidence:
+- url: https://github.com/dgahagan/shelf/issues/299
+  date: '2026-12-14'
+  note: Books without ISBN barcodes
+- url: https://github.com/dgahagan/shelf/issues/352
+  date: '2026-12-28'
+  note: Outsider builds a phone app on its interface
+added: '2026-12-30'
+risk_note: The shelf photo feature uses a vision model. Check which one it calls before you
+  send pictures.
+facts:
+  stars: 70
+  outsiders: 12
+  open_issues: 16
+  closed_issues: 176
+  releases: 270
+  last_release: '2026-12-30'
+  pushed: '2026-12-30'
+  licence: AGPL-3.0
+  language: Python
+  as_of: '2026-12-30'

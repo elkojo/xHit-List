@@ -1,0 +1,36 @@
+repo: haorendashu/nostrmo
+theme: nostr
+verdict: take_over
+what: Nostr app for phones, Windows, Mac, Linux and the web from one code base.
+why: Few clients cover every platform. The last push was in May, while one user filed three
+  precise bugs in September with likely causes.
+first_step: Fix issue 35, where links with a short identifier are taken for event IDs, add
+  a test for it, and see whether the owner replies.
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 4
+  effort: 3
+  risk: 3
+ai: none
+evidence:
+- url: https://github.com/haorendashu/nostrmo/issues/35
+  date: '2026-09-17'
+  note: Links with short identifiers fail
+- url: https://github.com/haorendashu/nostrmo/issues/26
+  date: '2025-07-30'
+  note: Wrong link preview, confirmed again in November
+added: '2026-12-30'
+risk_note: It handles your private key. Test with a throwaway identity.
+facts:
+  stars: 123
+  outsiders: 16
+  open_issues: 17
+  closed_issues: 12
+  releases: 14
+  last_release: '2026-03-30'
+  pushed: '2026-05-27'
+  licence: GPL-3.0
+  language: Dart
+  as_of: '2026-12-30'

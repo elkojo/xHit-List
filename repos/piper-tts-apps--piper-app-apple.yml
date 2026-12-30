@@ -1,0 +1,36 @@
+repo: piper-tts-apps/piper-app-apple
+theme: local-ai
+verdict: contribute
+what: Natural reading voices for iPhone and Mac that work offline, also with the VoiceOver
+  screen reader.
+why: VoiceOver users test it closely. A new user gets no voice until they choose and download
+  one, which an outsider suggests fixing.
+first_step: Build the app, delete all voices, and sketch in issue 119 how a first start could
+  fetch one medium-quality voice after asking.
+scores:
+  potential: 4
+  opening: 4
+  usability: 4
+  proof: 4
+  effort: 2
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/piper-tts-apps/piper-app-apple/issues/119
+  date: '2026-12-09'
+  note: Download one voice on first start
+- url: https://github.com/piper-tts-apps/piper-app-apple/issues/24
+  date: '2026-04-26'
+  note: VoiceOver falls back to the default voice
+added: '2026-12-30'
+facts:
+  stars: 72
+  outsiders: 12
+  open_issues: 10
+  closed_issues: 13
+  releases: 11
+  last_release: '2026-11-17'
+  pushed: '2026-12-30'
+  licence: GPL-3.0
+  language: Swift
+  as_of: '2026-12-30'

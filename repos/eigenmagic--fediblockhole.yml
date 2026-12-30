@@ -1,0 +1,35 @@
+repo: eigenmagic/fediblockhole
+theme: decentralised
+verdict: take_over
+what: Keeps the block list of a Mastodon server in step with lists from servers you trust.
+why: The last release is from 2024 and the last push from May. An admin reported a crash in
+  July, and two outside pull requests have waited since spring.
+first_step: Reproduce issue 79 with max_followed_severity set, check whether the Mastodon
+  change named there solves it, then review pull request 72.
+scores:
+  potential: 3
+  opening: 4
+  usability: 3
+  proof: 4
+  effort: 3
+  risk: 2
+ai: none
+evidence:
+- url: https://github.com/eigenmagic/fediblockhole/issues/79
+  date: '2026-07-27'
+  note: Crash when checking followed accounts
+- url: https://github.com/eigenmagic/fediblockhole/pull/72
+  date: '2026-04-01'
+  note: Better errors for broken lists, waiting
+added: '2026-12-30'
+facts:
+  stars: 90
+  outsiders: 13
+  open_issues: 10
+  closed_issues: 23
+  releases: 9
+  last_release: '2024-11-01'
+  pushed: '2026-05-30'
+  licence: AGPL-3.0
+  language: Python
+  as_of: '2026-12-30'

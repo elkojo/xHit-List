@@ -1,0 +1,36 @@
+repo: Public-Tree-Map/public-tree-map
+theme: civic
+verdict: take_over
+what: Map of about 35,000 public street and park trees in Santa Monica, built from open city
+  data.
+why: The page now asks visitors for an API key and the data is old, but residents still write
+  in. The same code could show the trees of any city with open data.
+first_step: Open index.html locally, find which map service asks for the key in issue 327,
+  and replace it with one that needs none.
+scores:
+  potential: 3
+  opening: 5
+  usability: 2
+  proof: 3
+  effort: 2
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/Public-Tree-Map/public-tree-map/issues/327
+  date: '2026-10-01'
+  note: Visitor sees a request for an API key
+- url: https://github.com/Public-Tree-Map/public-tree-map/issues/326
+  date: '2025-05-27'
+  note: Tree data is out of date
+added: '2026-12-30'
+facts:
+  stars: 47
+  outsiders: 7
+  open_issues: 29
+  closed_issues: 106
+  releases: 0
+  last_release: ''
+  pushed: '2026-03-01'
+  licence: MIT
+  language: JavaScript
+  as_of: '2026-12-30'

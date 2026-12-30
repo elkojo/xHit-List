@@ -1,0 +1,36 @@
+repo: datenoio/dataportals-registry
+theme: civic
+verdict: use
+what: List of about 43,600 open data portals in 225 countries and territories, as files you
+  can query on your own computer.
+why: It answers "who publishes this data?" without a search engine or an account. Outsiders
+  keep adding portals and correcting moved ones.
+first_step: Download the DuckDB or Parquet file, list the portals for one country you know,
+  open ten of them, and report any dead link.
+scores:
+  potential: 3
+  opening: 4
+  usability: 5
+  proof: 4
+  effort: 1
+  risk: 1
+ai: assisted
+evidence:
+- url: https://github.com/datenoio/dataportals-registry/pull/144
+  date: '2026-12-14'
+  note: Correction for two portals that moved
+- url: https://github.com/datenoio/dataportals-registry/issues/167
+  date: '2026-12-29'
+  note: New catalogue proposed
+added: '2026-12-30'
+facts:
+  stars: 65
+  outsiders: 19
+  open_issues: 18
+  closed_issues: 94
+  releases: 27
+  last_release: '2026-12-11'
+  pushed: '2026-12-30'
+  licence: MIT
+  language: Python
+  as_of: '2026-12-30'

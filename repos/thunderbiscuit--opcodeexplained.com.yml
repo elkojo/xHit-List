@@ -1,0 +1,38 @@
+repo: thunderbiscuit/opcodeexplained.com
+theme: bitcoin
+verdict: contribute
+what: Website that explains every Bitcoin Script instruction in plain language.
+why: A reference with errors misleads developers. Readers found three, checked against the
+  official proposals, and corrections are still waiting.
+first_step: Read BIP 342, then draft the OP_SUCCESS explanation asked for in issue 3 and list
+  the affected opcodes. Review pull request 27 while you are there.
+scores:
+  potential: 3
+  opening: 4
+  usability: 5
+  proof: 3
+  effort: 1
+  risk: 0
+ai: none
+evidence:
+- url: https://github.com/thunderbiscuit/opcodeexplained.com/issues/3
+  date: '2023-11-08'
+  note: OP_SUCCESS opcodes are not explained
+- url: https://github.com/thunderbiscuit/opcodeexplained.com/issues/25
+  date: '2026-01-24'
+  note: Wrong stack order for OP_CHECKSIGADD
+- url: https://github.com/thunderbiscuit/opcodeexplained.com/pull/27
+  date: '2026-10-23'
+  note: Outside fix for that error, waiting
+added: '2026-12-30'
+facts:
+  stars: 38
+  outsiders: 12
+  open_issues: 6
+  closed_issues: 3
+  releases: 0
+  last_release: ''
+  pushed: '2026-06-15'
+  licence: Apache-2.0
+  language: JavaScript
+  as_of: '2026-12-30'

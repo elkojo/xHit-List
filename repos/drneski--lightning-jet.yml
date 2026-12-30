@@ -1,0 +1,37 @@
+repo: drneski/lightning-jet
+theme: bitcoin
+verdict: contribute
+what: Moves funds between the channels of a Lightning node automatically, so that payments
+  keep flowing. Runs on RaspiBlitz.
+why: It is one of few open tools for this job. The fee table does not show inbound fees, so
+  node owners cannot see the whole price of a channel.
+first_step: Read issue 112, run "jet fees" on a test node, and add two columns for the inbound
+  base fee and rate.
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 3
+  effort: 2
+  risk: 4
+ai: assisted
+evidence:
+- url: https://github.com/drneski/lightning-jet/issues/112
+  date: '2025-11-26'
+  note: Show inbound fees in the fee table
+- url: https://github.com/drneski/lightning-jet/issues/110
+  date: '2024-06-04'
+  note: Make the database size alert adjustable
+added: '2026-12-30'
+risk_note: It spends real money on rebalancing fees. Use a test network or strict limits.
+facts:
+  stars: 49
+  outsiders: 13
+  open_issues: 17
+  closed_issues: 88
+  releases: 16
+  last_release: '2026-10-21'
+  pushed: '2026-11-07'
+  licence: MIT
+  language: JavaScript
+  as_of: '2026-12-30'

@@ -1,0 +1,36 @@
+repo: ihateblueb/snowdrop
+theme: decentralised
+verdict: contribute
+what: Mastodon app for iPhone and Android that also supports the extras of Iceshrimp and similar
+  servers.
+why: The owner answers most requests and names the hard spots openly. Several open issues
+  are small and well described.
+first_step: 'Take issue 169: search in the emoji picker, tap a group arrow, and make the group
+  collapse. It is a contained first pull request.'
+scores:
+  potential: 3
+  opening: 4
+  usability: 3
+  proof: 4
+  effort: 1
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/ihateblueb/snowdrop/issues/169
+  date: '2026-08-16'
+  note: Emoji groups do not collapse in search
+- url: https://github.com/ihateblueb/snowdrop/issues/230
+  date: '2026-11-16'
+  note: Animated emoji flash on iOS
+added: '2026-12-30'
+facts:
+  stars: 90
+  outsiders: 14
+  open_issues: 59
+  closed_issues: 128
+  releases: 10
+  last_release: '2026-11-01'
+  pushed: '2026-12-29'
+  licence: AGPL-3.0
+  language: Kotlin
+  as_of: '2026-12-30'
