@@ -54,6 +54,13 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 harvest/scout.py
 
+      # Claude's cloud cannot read other people's repos, so a weekly run there needs these.
+      - name: Save reading notes
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 harvest/shortlist.py --notes
+
       # Only runs when an endpoint is configured. The scoring pass is normally
       # done by the agent connected to the repo -- see CLAUDE.md section 8 -- and
       # without this guard a repo with no MODEL_* secrets fails here every night,

@@ -7,6 +7,7 @@ word matching only: it decides what gets read, never what is good.
 Usage:
     python3 harvest/shortlist.py              # since the last edition
     python3 harvest/shortlist.py --backlog    # everything ever collected, once
+    python3 harvest/shortlist.py --notes      # save reading notes on the shortlisted repos
 """
 
 from __future__ import annotations
@@ -196,7 +197,14 @@ def repo_line(row: dict, note: str) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--backlog", action="store_true", help="read everything ever collected")
+    ap.add_argument("--notes", action="store_true", help="read the repos, for runs that cannot")
     args = ap.parse_args()
+
+    if args.notes:
+        names = [row["repo"] for _, row, _ in pick_repos(REPOS)]
+        done, due = scout.save_notes(names, scout.token(), date.today())
+        print(f"{len(names)} shortlisted, {due} due, {done} read")
+        return 0 if done or not due else 1
 
     since = "" if args.backlog else last_edition_date()
     if not since and not args.backlog:

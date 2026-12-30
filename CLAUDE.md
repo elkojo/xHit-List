@@ -78,7 +78,7 @@ harvest/themes.yml      source of truth for what scout.py searches, with per-the
 harvest/scout.py        small-repo search and star counts -> scout/  (no LLM)
 harvest/shortlist.py    cuts everything new down to one sitting -> .brief/  (no LLM)
 harvest/edition.py      builds the next edition from ideas/ and repos/  (no LLM)
-scout/                  GENERATED: the repo pool, and our own star history
+scout/                  GENERATED: the repo pool, reading notes, and our own star history
 .claude/skills/xhit/    the /xhit command: one full run, start to pull request
 harvest/sources.yml     source of truth for SOURCES.md — where to look
 harvest/*.opml          feed exports a source import was triaged from, kept as provenance
@@ -224,6 +224,7 @@ New candidates are always scored on arrival. Everything else keeps the score it 
 ```bash
 python3 harvest/scout.py                   # tonight's slice of small repos -> scout/
 python3 harvest/shortlist.py               # what to read this time -> .brief/
+python3 harvest/shortlist.py --notes       # save READMEs and issues of those repos -> scout/
 python3 harvest/edition.py                 # 30 new entries -> editions/
 python3 harvest/harvest.py                 # fetch candidates -> candidates/<date>.jsonl
 python3 harvest/score.py                   # LLM pass: triage, score, write ideas/
@@ -379,7 +380,7 @@ this by counting; judging starts after it, with `rubric/REPOS.md`.
 
 **What an entry must say.** One verdict (`use`, `contribute`, `take_over`) and a first
 step for the first hour, based on the README and open issues you actually read
-(`scout.py --peek`). Link the issue. `facts` are stamped by `edition.py`; never type them.
+(`scout.py --peek`, which uses the saved notes in Claude's cloud). Link the issue. `facts` are stamped by `edition.py`; never type them.
 
 **Commit counts are not a signal.** Agents inflate them. AI-built repos are welcome and
 labelled, and like every other repo they are judged on what outsiders do with them.
