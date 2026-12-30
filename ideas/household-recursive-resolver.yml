@@ -5,25 +5,20 @@ pinned: false
 target:
   kind: pseudo_monopoly
   name: Public DNS resolvers (Cloudflare, Google, Quad9)
-  why_vulnerable: 'Nearly every encrypted query resolves through one of three operators, and
-    the list just got shorter when a privacy vendor closed its own and sent users on.
-
-    '
+  why_vulnerable: Courts can order a public resolver to block or leave. Quad9 left France
+    in November and Cloudflare's 1.1.1.1 stops in Belgium on 9 January 2027.
 what: 'An appliance that resolves recursively from the root on your own network, speaks DoH
   and DoT to your phones and laptops, and forwards no query to any operator at all.
 
   '
-rationale: 'Encrypted DNS fixed the eavesdropper and created a bottleneck: a handful of resolvers
-  now see almost everything. Mullvad shutting its servers and pointing users at Quad9 concentrates
-  it further. Recursing locally deletes the operator from the picture. Every piece exists;
-  nobody has made it one command.
-
-  '
+rationale: Encrypted DNS moved everyone onto a handful of resolvers, and those can be sued.
+  In two months Quad9 left France and Cloudflare announced leaving Belgium. Queries sent straight
+  to the root have no operator to sue. Every piece exists; nobody has made it one command.
 scores:
   reward: 3
   disruption: 3
   effort: 2
-  demand: 2
+  demand: 5
   moat_risk: 0
 evidence:
 - url: https://discuss.privacyguides.net/t/shutting-down-our-public-encrypted-dns-servers-and-sponsoring-quad9-instead/40439
@@ -32,7 +27,19 @@ evidence:
 - url: https://news.ycombinator.com/item?id=49568579
   date: '2026-09-04'
   note: 483-point thread on the same shutdown
+- url: https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+  date: '2026-12-10'
+  note: Cloudflare withdraws 1.1.1.1 from Belgium on 9 January 2027
+- url: https://www.eff.org/deeplinks/2026/10/french-courts-site-blocking-orders-drive-quad9-out-france
+  date: '2026-10-27'
+  note: Quad9 leaves France on 24 November after a blocking order
+- url: https://programming.dev/post/60631346
+  date: '2026-12-10'
+  note: 316-point thread on the Belgian withdrawal
+- url: https://feddit.nl/post/66263849
+  date: '2026-11-18'
+  note: 326-point thread on Quad9 leaving France
 first_seen: '2026-09-13'
-last_scored: '2026-09-13'
+last_scored: '2026-12-30'
 rubric_version: 1
-xhit: 7.0
+xhit: 8.5

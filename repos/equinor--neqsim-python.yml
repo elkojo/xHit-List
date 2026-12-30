@@ -1,0 +1,38 @@
+repo: equinor/neqsim-python
+theme: engineering
+verdict: use
+what: Fluid properties, phase equilibrium and process simulation from Python, maintained by
+  the energy company Equinor.
+why: It gives a process engineer hydrate, dew point and separator calculations in a notebook,
+  without a licence. It had twelve releases between September and December.
+first_step: Run `pip install neqsim` (it needs Java 17), calculate a dew point you already
+  know from another tool, and compare.
+scores:
+  potential: 4
+  opening: 2
+  usability: 5
+  proof: 3
+  effort: 1
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/equinor/neqsim-python/issues/348
+  date: '2026-05-06'
+  note: Mass balance question on distillation, closed
+- url: https://github.com/equinor/neqsim-python/issues/330
+  date: '2025-07-16'
+  note: Absorber question, still open
+added: '2026-12-30'
+risk_note: 'Harder questions can wait: one about an absorber column has been open since July
+  2025.'
+facts:
+  stars: 120
+  outsiders: 12
+  open_issues: 2
+  closed_issues: 27
+  releases: 230
+  last_release: '2026-12-18'
+  pushed: '2026-12-27'
+  licence: Apache-2.0
+  language: Python
+  as_of: '2026-12-30'

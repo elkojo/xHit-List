@@ -1,0 +1,38 @@
+slug: cloud-switching-fee-checker
+title: Checker for cloud switching fees the EU bans in January
+status: live
+pinned: false
+target:
+  kind: pseudo_monopoly
+  name: AWS, Azure and other cloud providers' exit terms
+  why_vulnerable: From 12 January 2027 providers may not charge EU customers for switching,
+    egress included. Customers have to notice the charge themselves.
+what: 'A local tool that reads a cloud bill, flags switching and egress charges the Data Act
+  forbids, and drafts the switching notice with its legal deadlines: two months'' notice,
+  30 days to move, 30 days to retrieve data.'
+rationale: The ban starts on 12 January and the Commission has just named AWS and Azure gatekeepers.
+  The deadlines are fixed in Article 25 and the billing exports are documented, so this is
+  parsing and a template, and it is useful to its first customer.
+scores:
+  reward: 3
+  disruption: 3
+  effort: 2
+  demand: 1
+  moat_risk: 1
+evidence:
+- url: https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng
+  date: '2023-12-13'
+  note: 'Data Act, Articles 25 and 29: switching terms and the ban'
+- url: https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en
+  date: '2026-12-08'
+  note: AWS and Azure named gatekeepers, six months to comply
+- url: https://sapinsider.org/articles/eu-data-act-bans-cloud-switching-charges-2027/
+  date: '2026-12-14'
+  note: Egress falls inside the ban, standard service fees do not
+first_seen: '2026-12-30'
+last_scored: '2026-12-30'
+rubric_version: 1
+legal_note: Informational output, not legal advice. Standard service fees and early termination
+  penalties stay allowed. The Digital Omnibus proposal would exempt some smaller providers
+  and custom services; no adopted text was found on 2026-12-30.
+xhit: 5.2

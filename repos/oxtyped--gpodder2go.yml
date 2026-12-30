@@ -1,0 +1,40 @@
+repo: oxtyped/gpodder2go
+theme: decentralised
+verdict: take_over
+what: Small self-hosted server that keeps podcast subscriptions in sync between apps, as a
+  replacement for gpodder.net.
+why: 'Outsiders have already written the two missing pieces: episode progress sync and a login
+  that Kasts accepts. Both pull requests are waiting, one since 2024.'
+first_step: Fork it, merge pull requests 44 and 50, and test with AntennaPod and Kasts. Then
+  fix issue 43, passwords stored in plain text, before you suggest it to anyone.
+scores:
+  potential: 3
+  opening: 5
+  usability: 2
+  proof: 4
+  effort: 2
+  risk: 3
+ai: none
+evidence:
+- url: https://github.com/oxtyped/gpodder2go/pull/44
+  date: '2024-12-14'
+  note: Makes episode sync work, never merged
+- url: https://github.com/oxtyped/gpodder2go/pull/50
+  date: '2026-01-06'
+  note: Login support for Kasts, never merged
+- url: https://github.com/oxtyped/gpodder2go/issues/43
+  date: '2024-12-12'
+  note: Passwords are stored in plain text
+added: '2026-12-30'
+risk_note: Passwords are stored in plain text today. Do not expose it to the internet.
+facts:
+  stars: 128
+  outsiders: 26
+  open_issues: 11
+  closed_issues: 17
+  releases: 4
+  last_release: '2024-04-08'
+  pushed: '2025-11-20'
+  licence: AGPL-3.0
+  language: Go
+  as_of: '2026-12-30'

@@ -55,8 +55,8 @@ Status: approved 2026-12-30. Phases 1 and 2 are built; phase 3 is under way.
 
 ## Phase 3: first run and schedule
 
-- [ ] First `/xhit`: backlog 500 plus the newest repos, giving the first 30 (separate PR)
-- [ ] Re-score the 11 current ideas (over 30 days old); check SmartThings, whose October date has passed
+- [x] First `/xhit`: backlog 500 plus the newest repos, giving the first 30 (separate PR)
+- [x] Re-score the 11 current ideas (over 30 days old); check SmartThings, whose October date has passed
 - [ ] Create the weekly cloud run: Sunday evening, opens a PR, never pushes to `main`
       Network limited to GitHub plus the source sites, because it reads untrusted pages.
 - [ ] Trigger it once by hand and confirm the PR appears
@@ -66,7 +66,7 @@ Status: approved 2026-12-30. Phases 1 and 2 are built; phase 3 is under way.
 - [x] Harvest twice in a row: the second run adds close to zero rows (135, then 0)
 - [x] Scout finishes in about a minute and every survivor meets the checks (39s a slice)
 - [x] `render.py` is repeatable; `validate.py` passes, and fails on a broken repo file
-- [ ] The first edition has 30 entries, no repeats, every link opens
+- [x] The first edition has 30 entries, no repeats, every link opens
 - [ ] Record the Pro usage of the first run and adjust the shortlist size
 
 ## Risks
@@ -84,3 +84,20 @@ Status: approved 2026-12-30. Phases 1 and 2 are built; phase 3 is under way.
 - The shortlist first let company plugins crowd out the payments theme. The filter is
   wider and the list is twice as long (160 repos, about 12,000 tokens).
 - Not tested yet: the changed nightly workflow has not run on GitHub.
+
+## Review: phase 3, first edition
+
+- `2026-W53_R00`: 8 ideas and 22 repos, all ten themes. Verdicts: 10 use, 8 contribute,
+  4 take over. 13 more judged repos wait for the next edition.
+- One old idea is buried: `offline-screen-translator` already exists as an open app on F-Droid.
+  `self-hosted-sar-engine` lost a point because `drumandbytes/delistd` does most of it.
+- Links: 178 cited. 162 opened directly and 11 forum threads through their API. Two EU laws
+  were read in full, and two forum threads that refuse scripts are in our own harvest. One
+  post no longer exists and is marked as deleted.
+- Reading the claims a second time changed about 20 of them. The largest: OpenCaseLaw moves
+  to ETH Zurich and the University of Basel in January 2027.
+- Reading size: about 52,000 tokens of signals for the backlog, 24,000 for a normal week,
+  12,000 for the repo list, and about 1,000 per repo opened.
+- Claude's cloud reaches GitHub only for the attached repo, so a scheduled run could not have
+  judged any repo. The nightly workflow now saves notes that it reads instead.
+- The shortlist skipped everything harvested on the day of an edition. Fixed.

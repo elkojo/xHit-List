@@ -1,0 +1,36 @@
+repo: homelabforge/mygarage
+theme: self-hosted
+verdict: use
+what: 'Self-hosted service book for all the household''s vehicles: maintenance, fuel, tyres,
+  insurance, documents and live OBD2 data.'
+why: Reminders use your real service history, and it imports from Fuelio, Drivvo and Tesla
+  exports. All 73 issues are closed, including requests from outside.
+first_step: Run it on your home server, import one car from your current fuel app, and set
+  a reminder for the next oil change to see whether it fits how you keep records.
+scores:
+  potential: 3
+  opening: 2
+  usability: 5
+  proof: 3
+  effort: 1
+  risk: 2
+ai: none
+evidence:
+- url: https://github.com/homelabforge/mygarage/issues/226
+  date: '2026-10-14'
+  note: Vehicles without a VIN, requested and closed
+- url: https://github.com/homelabforge/mygarage/issues/165
+  date: '2026-09-15'
+  note: Recurring reminders, requested and closed
+added: '2026-12-30'
+facts:
+  stars: 47
+  outsiders: 17
+  open_issues: 0
+  closed_issues: 73
+  releases: 74
+  last_release: '2026-12-16'
+  pushed: '2026-12-30'
+  licence: MIT
+  language: Python
+  as_of: '2026-12-30'

@@ -1,0 +1,37 @@
+repo: hieblmi/go-host-lnaddr
+theme: bitcoin
+verdict: contribute
+what: Lets you receive Lightning payments at your own address, such as name@yourdomain, straight
+  to your own node.
+why: A small program that replaces a hosted service. Two outside pull requests bring it up
+  to the current node version and fix a detail some wallets check.
+first_step: Build it with pull requests 42 and 43 applied, pay yourself a small amount from
+  two different wallets, and post the result in both.
+scores:
+  potential: 2
+  opening: 3
+  usability: 3
+  proof: 3
+  effort: 1
+  risk: 3
+ai: none
+evidence:
+- url: https://github.com/hieblmi/go-host-lnaddr/pull/43
+  date: '2026-12-21'
+  note: Update for lnd 0.22
+- url: https://github.com/hieblmi/go-host-lnaddr/pull/42
+  date: '2026-09-07'
+  note: Payment description follows the standard
+added: '2026-12-30'
+risk_note: It needs access to your Lightning node. Give it a key that can only create invoices.
+facts:
+  stars: 32
+  outsiders: 4
+  open_issues: 4
+  closed_issues: 10
+  releases: 2
+  last_release: '2025-10-10'
+  pushed: '2025-10-10'
+  licence: MIT
+  language: Go
+  as_of: '2026-12-30'

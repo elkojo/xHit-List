@@ -6,21 +6,28 @@ Top 30 projects worth building, ranked by reward against effort and
 weighted toward breaking closed source, state service monopolies and
 pseudo-monopolies.
 
-`11/30 live` · `rubric v1` · updated 2026-12-30
+`18/30 live` · `rubric v1` · updated 2026-12-30
 
 | # | idea | xhit | target | R | D | E | Dm | M | evidence |
 |---:|---|---:|---|:-:|:-:|:-:|:-:|:-:|---|
-| 1 | **[One-command recursive DNS resolver for a household](#household-recursive-resolver)** | 7.00 | Public DNS resolvers (Cloudflare, Google, Quad9) <sup>pseudo-monopoly</sup> | 3 | 3 | 2 | 2 | 0 | [2026-09-04](https://news.ycombinator.com/item?id=49568579) |
-| 2 | **[Offline screen translator for Android, without Google](#offline-screen-translator)** | 6.00 | Google Lens and Translate screen overlay <sup>closed source</sup> | 3 | 2 | 2 | 2 | 0 | [2026-09-07](https://lemmy.world/post/51616037) |
-| 3 | **[Audit what Android installed on your phone without asking](#android-silent-install-audit)** | 6.00 | Google Play Services and system module updates <sup>pseudo-monopoly</sup> | 3 | 3 | 2 | 3 | 1 | [2026-08-26](https://lemmy.zip/post/70348981) |
+| 1 | **[One-command recursive DNS resolver for a household](#household-recursive-resolver)** | 8.50 | Public DNS resolvers (Cloudflare, Google, Quad9) <sup>pseudo-monopoly</sup> | 3 | 3 | 2 | 5 | 0 | [2026-12-10](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) |
+| 2 | **[Audit what Android installed on your phone without asking](#android-silent-install-audit)** | 6.40 | Google Play Services and system module updates <sup>pseudo-monopoly</sup> | 3 | 3 | 2 | 4 | 1 | [2026-08-26](https://lemmy.zip/post/70348981) |
+| 3 | **[Which apps refuse your phone because it is not Google's](#app-attestation-lockout-register)** | 6.00 | Google Play Integrity <sup>pseudo-monopoly</sup> | 3 | 3 | 2 | 3 | 1 | [2026-12-30](https://www.ownyourphone.org/) |
 | 4 | **[Compliance tracker for EU smartphone repair obligations](#repair-info-compliance-tracker)** | 5.60 | EPREL, the EU energy-label product database <sup>state service</sup> | 3 | 3 | 2 | 2 | 1 | [2026-09-10](https://www.ifixit.com/News/119217/one-year-into-eu-ecodesign-rules-80-of-smartphones-lack-repair-info) |
-| 5 | **[Per-device telemetry watch for smart TVs and appliances](#lan-telemetry-observatory)** | 5.43 | Smart TV and appliance firmware (LG webOS, Samsung Tizen) <sup>closed source</sup> | 4 | 3 | 3 | 5 | 1 | [2026-09-11](https://lemmy.zip/post/71321781) |
-| 6 | **[Evidence kit for illegal cookie banners](#consent-banner-evidence-kit)** | 5.33 | IAB TCF consent-management platforms <sup>pseudo-monopoly</sup> | 3 | 3 | 2 | 4 | 2 | [2026-09-10](https://noyb.eu/en/open-letter-civil-society-coalition-urges-eu-kill-cookie-banner) |
-| 7 | **[Self-hosted engine for GDPR access and erasure requests](#self-hosted-sar-engine)** | 5.14 | Data-broker removal subscriptions (Incogni, DeleteMe) <sup>closed source</sup> | 4 | 3 | 3 | 4 | 1 | [2026-09-10](https://noyb.eu/en/schufa-insists-shadow-database-noyb-lawsuit-now-certain) |
-| 8 | **[Open age-verification client for de-Googled and Linux devices](#open-age-verification-client)** | 4.17 | EU age-verification and eID wallet apps <sup>state service</sup> | 5 | 5 | 4 | 5 | 4 | [2026-09-07](https://edri.org/our-work/eu-age-verification-tool-does-not-solve-privacy-concerns/) |
-| 9 | **[Triage your Android apps before Google's sideload cutoff](#play-store-exit-triage)** | 4.00 | Google Play app distribution <sup>pseudo-monopoly</sup> | 3 | 2 | 2 | 4 | 3 | [2026-09-10](https://discuss.privacyguides.net/t/best-android-privacy-friendly-keyboard-after-google-blocks-non-play-store-in-2027/40598) |
-| 10 | **[Escape hatch for SmartThings before the October API fee](#smartthings-exit-exporter)** | 4.00 | Samsung SmartThings cloud <sup>closed source</sup> | 3 | 3 | 2 | 2 | 3 | [2026-09-05](https://community.home-assistant.io/t/leaving-smartthings-before-the-october-api-fees-my-apartment-now-runs-on-an-old-macbook/1024088) |
-| 11 | **[Community server for the last AGPL AppFlowy release](#appflowy-open-server)** | 2.33 | AppFlowy open-core relicensing <sup>closed source</sup> | 3 | 3 | 4 | 2 | 4 | [2026-09-11](https://github.com/AppFlowy-IO/AppFlowy-Cloud) |
+| 5 | **[Per-device telemetry watch for smart TVs and appliances](#lan-telemetry-observatory)** | 5.43 | Smart TV and appliance firmware (LG webOS, Samsung Tizen) <sup>closed source</sup> | 4 | 3 | 3 | 5 | 1 | [2026-11-01](https://news.ycombinator.com/item?id=50328896) |
+| 6 | **[Evidence kit for illegal cookie banners](#consent-banner-evidence-kit)** | 5.33 | IAB TCF consent-management platforms <sup>pseudo-monopoly</sup> | 3 | 3 | 2 | 4 | 2 | [2026-10-29](https://noyb.eu/en/noyb-win-french-electronics-retailer-fnac-darty-fined-eu7-million) |
+| 7 | **[Appeal kit for people locked out of a platform account](#platform-lockout-appeal-kit)** | 5.20 | Apple, Google and Wix account suspensions <sup>pseudo-monopoly</sup> | 3 | 2 | 2 | 3 | 1 | [2026-12-19](https://news.ycombinator.com/item?id=50962809) |
+| 8 | **[Checker for cloud switching fees the EU bans in January](#cloud-switching-fee-checker)** | 5.20 | AWS, Azure and other cloud providers' exit terms <sup>pseudo-monopoly</sup> | 3 | 3 | 2 | 1 | 1 | [2026-12-14](https://sapinsider.org/articles/eu-data-act-bans-cloud-switching-charges-2027/) |
+| 9 | **[How to take your car's modem offline, model by model](#car-modem-offline-atlas)** | 4.57 | Carmaker telematics (Toyota, GM, Honda and others) <sup>closed source</sup> | 3 | 3 | 3 | 4 | 1 | [2026-12-11](https://programming.dev/post/60674469) |
+| 10 | **[Self-hosted engine for GDPR access and erasure requests](#self-hosted-sar-engine)** | 4.57 | Data-broker removal subscriptions (Incogni, DeleteMe) <sup>closed source</sup> | 4 | 2 | 3 | 4 | 1 | [2026-09-10](https://noyb.eu/en/schufa-insists-shadow-database-noyb-lawsuit-now-certain) |
+| 11 | **[Monitor of websites that lock out privacy tools](#privacy-tool-breakage-monitor)** | 4.33 | Cloudflare bot checks <sup>pseudo-monopoly</sup> | 3 | 2 | 2 | 3 | 2 | [2026-12-20](https://lemmy.ml/post/56812152) |
+| 12 | **[Escape hatch for SmartThings now that its API costs money](#smartthings-exit-exporter)** | 4.29 | Samsung SmartThings cloud <sup>closed source</sup> | 3 | 3 | 2 | 3 | 3 | [2026-11-04](https://community.smartthings.com/t/311942) |
+| 13 | **[Open age-verification client for de-Googled and Linux devices](#open-age-verification-client)** | 4.17 | EU age-verification and eID wallet apps <sup>state service</sup> | 5 | 5 | 4 | 5 | 4 | [2026-09-07](https://edri.org/our-work/eu-age-verification-tool-does-not-solve-privacy-concerns/) |
+| 14 | **[Triage your Android apps before Google's sideload cutoff](#play-store-exit-triage)** | 4.00 | Google Play app distribution <sup>pseudo-monopoly</sup> | 3 | 2 | 2 | 4 | 3 | [2026-09-10](https://discuss.privacyguides.net/t/best-android-privacy-friendly-keyboard-after-google-blocks-non-play-store-in-2027/40598) |
+| 15 | **[Self-hosted archive of free EU stock trade data](#eu-trade-data-archive)** | 4.00 | Paid market data vendors <sup>pseudo-monopoly</sup> | 3 | 3 | 3 | 2 | 1 | [2026-12-21](https://news.ycombinator.com/item?id=50987780) |
+| 16 | **[One guided move out of Proton: mail, calendar, passwords, files](#proton-exit-kit)** | 4.00 | Proton's bundled suite <sup>closed source</sup> | 3 | 3 | 3 | 4 | 2 | [2026-11-06](https://jlai.lu/post/45818039) |
+| 17 | **[Open viewer for Google Earth Pro projects before it retires](#earth-pro-project-rescue)** | 3.33 | Google Earth Pro desktop <sup>closed source</sup> | 3 | 3 | 4 | 3 | 1 | [2026-07-16](https://hackaday.com/2026/07/16/google-earth-desktop-client-to-be-retired-in-2027/) |
+| 18 | **[Community server for the last AGPL AppFlowy release](#appflowy-open-server)** | 2.33 | AppFlowy open-core relicensing <sup>closed source</sup> | 3 | 3 | 4 | 2 | 4 | [2026-09-11](https://github.com/AppFlowy-IO/AppFlowy-Cloud) |
 
 <sub>R reward · D disruption · E effort (lower is easier) · Dm demand · M moat risk. See [rubric/SCORING.md](rubric/SCORING.md).</sub>
 
@@ -30,39 +37,23 @@ pseudo-monopolies.
 
 ### household-recursive-resolver
 
-**1. One-command recursive DNS resolver for a household** — xhit **7.00**
+**1. One-command recursive DNS resolver for a household** — xhit **8.50**
 
 *What:* An appliance that resolves recursively from the root on your own network, speaks DoH and DoT to your phones and laptops, and forwards no query to any operator at all.
 
-*Target:* Public DNS resolvers (Cloudflare, Google, Quad9) (pseudo-monopoly) — Nearly every encrypted query resolves through one of three operators, and the list just got shorter when a privacy vendor closed its own and sent users on.
+*Target:* Public DNS resolvers (Cloudflare, Google, Quad9) (pseudo-monopoly) — Courts can order a public resolver to block or leave. Quad9 left France in November and Cloudflare's 1.1.1.1 stops in Belgium on 9 January 2027.
 
-*Why now:* Encrypted DNS fixed the eavesdropper and created a bottleneck: a handful of resolvers now see almost everything. Mullvad shutting its servers and pointing users at Quad9 concentrates it further. Recursing locally deletes the operator from the picture. Every piece exists; nobody has made it one command.
+*Why now:* Encrypted DNS moved everyone onto a handful of resolvers, and those can be sued. In two months Quad9 left France and Cloudflare announced leaving Belgium. Queries sent straight to the root have no operator to sue. Every piece exists; nobody has made it one command.
 
-*Scores:* reward 3 · disruption 3 · effort 2 · demand 2 · moat risk 0
+*Scores:* reward 3 · disruption 3 · effort 2 · demand 5 · moat risk 0
 
-*Evidence:* [2026-09-04](https://news.ycombinator.com/item?id=49568579) · [2026-09-03](https://discuss.privacyguides.net/t/shutting-down-our-public-encrypted-dns-servers-and-sponsoring-quad9-instead/40439)
+*Evidence:* [2026-12-10](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) · [2026-12-10](https://programming.dev/post/60631346) · [2026-11-18](https://feddit.nl/post/66263849) · [2026-10-27](https://www.eff.org/deeplinks/2026/10/french-courts-site-blocking-orders-drive-quad9-out-france) · [2026-09-04](https://news.ycombinator.com/item?id=49568579) · [2026-09-03](https://discuss.privacyguides.net/t/shutting-down-our-public-encrypted-dns-servers-and-sponsoring-quad9-instead/40439)
 
-<sub>first seen 2026-09-13 · last scored 2026-09-13 · rubric v1</sub>
-
-### offline-screen-translator
-
-**2. Offline screen translator for Android, without Google** — xhit **6.00**
-
-*What:* An Android overlay that reads whatever is on screen with local OCR and translates it with on-device models — no account, no ads, and no network call in the path.
-
-*Target:* Google Lens and Translate screen overlay (closed source) — The overlay ships with Play Services, sends screen contents to Google, and has no equivalent at all on a de-Googled phone.
-
-*Why now:* Every de-Googled phone loses this capability the day it is flashed, and the request keeps coming back with the same three conditions attached: open source, no ads, works offline. On-device OCR and small translation models both run comfortably on current hardware, which is what turns this from a research project into a short build.
-
-*Scores:* reward 3 · disruption 2 · effort 2 · demand 2 · moat risk 0
-
-*Evidence:* [2026-09-07](https://lemmy.world/post/51616037)
-
-<sub>first seen 2026-09-13 · last scored 2026-09-13 · rubric v1</sub>
+<sub>first seen 2026-09-13 · last scored 2026-12-30 · rubric v1</sub>
 
 ### android-silent-install-audit
 
-**3. Audit what Android installed on your phone without asking** — xhit **6.00**
+**2. Audit what Android installed on your phone without asking** — xhit **6.40**
 
 *What:* An on-device tool that diffs installed packages and system modules over time, names whatever arrived silently, shows its permissions and network peers, and says plainly whether it can be removed.
 
@@ -70,11 +61,27 @@ pseudo-monopolies.
 
 *Why now:* Google pushed an on-device nudity scanner to phones and then opened it to third party apps; users found it days later and could not uninstall it. The install channel is the story, not that one module. A diff over time turns a rumour thread into a record somebody can act on.
 
+*Scores:* reward 3 · disruption 3 · effort 2 · demand 4 · moat risk 1
+
+*Evidence:* [2026-08-26](https://lemmy.zip/post/70348981) · [2026-08-25](https://sh.itjust.works/post/65656309) · [2026-08-16](https://lemmy.ml/post/51457768)
+
+<sub>first seen 2026-09-13 · last scored 2026-12-30 · rubric v1</sub>
+
+### app-attestation-lockout-register
+
+**3. Which apps refuse your phone because it is not Google's** — xhit **6.00**
+
+*What:* An Android app that lists which installed apps ask for Play Integrity, records which of them then refuse to run, and publishes the results per app, version and system, with a complaint letter to the company behind each.
+
+*Target:* Google Play Integrity (pseudo-monopoly) — Each refusal is a visible choice by a named bank or authority. Nobody records them across countries in a form a regulator can use.
+
+*Why now:* A European citizens' initiative against this lock-in is being drafted now and will need numbers. GrapheneOS and PrivSec keep lists for one system, mostly banks. A register fed by the phones themselves covers every app and system.
+
 *Scores:* reward 3 · disruption 3 · effort 2 · demand 3 · moat risk 1
 
-*Evidence:* [2026-08-26](https://lemmy.zip/post/70348981) · [2026-08-16](https://lemmy.ml/post/51457768)
+*Evidence:* [2026-12-30](https://www.ownyourphone.org/) · [2026-12-17](https://lemmy.ca/post/75510732) · [2026-12-16](https://lemmy.world/post/55788257) · [2026-10-15](https://lobste.rs/s/s8bo3z)
 
-<sub>first seen 2026-09-13 · last scored 2026-09-13 · rubric v1</sub>
+<sub>first seen 2026-12-30 · last scored 2026-12-30 · rubric v1</sub>
 
 ### repair-info-compliance-tracker
 
@@ -90,7 +97,7 @@ pseudo-monopolies.
 
 *Evidence:* [2026-09-10](https://www.ifixit.com/News/119217/one-year-into-eu-ecodesign-rules-80-of-smartphones-lack-repair-info) · [2026-07-31](https://news.ycombinator.com/item?id=49126652)
 
-<sub>first seen 2026-09-13 · last scored 2026-09-13 · rubric v1</sub>
+<sub>first seen 2026-09-13 · last scored 2026-12-30 · rubric v1</sub>
 
 ### lan-telemetry-observatory
 
@@ -106,9 +113,9 @@ pseudo-monopolies.
 
 *Legal note:* Passive observation of traffic on a network the user owns. Publishing per-model profiles invites vendor complaint but breaks no interface and circumvents no access control.
 
-*Evidence:* [2026-09-11](https://lemmy.zip/post/71321781) · [2026-09-11](https://community.home-assistant.io/t/lg-spying-on-its-customers/1024689) · [2026-09-09](https://lemmy.world/post/51699830) · [2026-09-07](https://lemmy.ml/post/52408726) · [2026-09-07](https://lemmy.world/post/51634894) · [2026-09-07](https://discuss.privacyguides.net/t/lg-smart-tv-investigation-by-gamernexus-highlight-privacy-issues/40519)
+*Evidence:* [2026-11-01](https://news.ycombinator.com/item?id=50328896) · [2026-09-11](https://lemmy.zip/post/71321781) · [2026-09-11](https://community.home-assistant.io/t/lg-spying-on-its-customers/1024689) · [2026-09-09](https://lemmy.world/post/51699830) · [2026-09-07](https://lemmy.ml/post/52408726) · [2026-09-07](https://discuss.privacyguides.net/t/lg-smart-tv-investigation-by-gamernexus-highlight-privacy-issues/40519)
 
-<sub>first seen 2026-09-12 · last scored 2026-09-12 · rubric v1</sub>
+<sub>first seen 2026-09-12 · last scored 2026-12-30 · rubric v1</sub>
 
 ### consent-banner-evidence-kit
 
@@ -122,13 +129,67 @@ pseudo-monopolies.
 
 *Scores:* reward 3 · disruption 3 · effort 2 · demand 4 · moat risk 2
 
-*Evidence:* [2026-09-10](https://noyb.eu/en/open-letter-civil-society-coalition-urges-eu-kill-cookie-banner) · [2026-09-10](https://lemmy.ml/post/52539308) · [2026-07-30](https://noyb.eu/en/1741-informed-consents-one-click-gdpr-complaint-against-dictcc-filed) · [2026-07-30](https://news.ycombinator.com/item?id=49106384)
+*Evidence:* [2026-10-29](https://noyb.eu/en/noyb-win-french-electronics-retailer-fnac-darty-fined-eu7-million) · [2026-09-10](https://noyb.eu/en/open-letter-civil-society-coalition-urges-eu-kill-cookie-banner) · [2026-09-10](https://lemmy.ml/post/52539308) · [2026-07-30](https://noyb.eu/en/1741-informed-consents-one-click-gdpr-complaint-against-dictcc-filed) · [2026-07-30](https://news.ycombinator.com/item?id=49106384)
 
-<sub>first seen 2026-09-13 · last scored 2026-09-13 · rubric v1</sub>
+<sub>first seen 2026-09-13 · last scored 2026-12-30 · rubric v1</sub>
+
+### platform-lockout-appeal-kit
+
+**7. Appeal kit for people locked out of a platform account** — xhit **5.20**
+
+*What:* A local tool that asks what was suspended and where you live, picks the rules that apply, writes the complaint with its deadlines, keeps the evidence log, and lists the certified bodies you can escalate to.
+
+*Target:* Apple, Google and Wix account suspensions (pseudo-monopoly) — EU law already gives suspended users a free complaint reviewed by qualified staff and an outside dispute body. The platforms do not advertise it.
+
+*Why now:* An Apple developer waited 69 days for a human and a Wix customer lost a domain. The Digital Services Act gives six months to complain and bans purely automated decisions, but only for EU users of online platforms. Knowing which rule applies is the hard part.
+
+*Scores:* reward 3 · disruption 2 · effort 2 · demand 3 · moat risk 1
+
+*Legal note:* Not legal advice. The rules cover online platforms and users in the EU, so neither cited case is clearly covered. Domain disputes follow ICANN rules instead. Coverage by country has to be stated on every letter.
+
+*Evidence:* [2026-12-19](https://news.ycombinator.com/item?id=50962809) · [2026-11-30](https://news.ycombinator.com/item?id=50697631) · [2022-10-19](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng)
+
+<sub>first seen 2026-12-30 · last scored 2026-12-30 · rubric v1</sub>
+
+### cloud-switching-fee-checker
+
+**8. Checker for cloud switching fees the EU bans in January** — xhit **5.20**
+
+*What:* A local tool that reads a cloud bill, flags switching and egress charges the Data Act forbids, and drafts the switching notice with its legal deadlines: two months' notice, 30 days to move, 30 days to retrieve data.
+
+*Target:* AWS, Azure and other cloud providers' exit terms (pseudo-monopoly) — From 12 January 2027 providers may not charge EU customers for switching, egress included. Customers have to notice the charge themselves.
+
+*Why now:* The ban starts on 12 January and the Commission has just named AWS and Azure gatekeepers. The deadlines are fixed in Article 25 and the billing exports are documented, so this is parsing and a template, and it is useful to its first customer.
+
+*Scores:* reward 3 · disruption 3 · effort 2 · demand 1 · moat risk 1
+
+*Legal note:* Informational output, not legal advice. Standard service fees and early termination penalties stay allowed. The Digital Omnibus proposal would exempt some smaller providers and custom services; no adopted text was found on 2026-12-30.
+
+*Evidence:* [2026-12-14](https://sapinsider.org/articles/eu-data-act-bans-cloud-switching-charges-2027/) · [2026-12-08](https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en) · [2023-12-13](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng)
+
+<sub>first seen 2026-12-30 · last scored 2026-12-30 · rubric v1</sub>
+
+### car-modem-offline-atlas
+
+**9. How to take your car's modem offline, model by model** — xhit **4.57**
+
+*What:* A structured, versioned guide per model and year: where the modem and antenna are, how to disconnect them reversibly, which functions stop working, and what owners report months later.
+
+*Target:* Carmaker telematics (Toyota, GM, Honda and others) (closed source) — The modem is a part in a car you own. The knowledge of where it sits and what breaks without it is scattered over brand forums.
+
+*Why now:* Tests of 21 cars found advertisers and trackers in the traffic, and GM agreed to a $220 million settlement. The good write-ups exist one by one, for a RAV4 or a Prius. Collecting those makes it useful before anyone contributes.
+
+*Scores:* reward 3 · disruption 3 · effort 3 · demand 4 · moat risk 1
+
+*Legal note:* Removing the modem also removes automatic emergency calls. EU rules require eCall in new car types since 31 March 2018 (Regulation 2015/758), so a disconnected car may fail inspection. Every guide must say so first.
+
+*Evidence:* [2026-12-11](https://programming.dev/post/60674469) · [2026-10-30](https://lemmy.world/post/53757513) · [2026-09-29](https://arstechnica.com/cars/2026/09/connected-car-data-privacy-is-still-abysmal-study-finds/) · [2026-05-19](https://www.thedrive.com/news/this-security-pros-toyota-rav4-cant-spy-on-him-anymore-heres-how-he-did-it)
+
+<sub>first seen 2026-12-30 · last scored 2026-12-30 · rubric v1</sub>
 
 ### self-hosted-sar-engine
 
-**7. Self-hosted engine for GDPR access and erasure requests** — xhit **5.14**
+**10. Self-hosted engine for GDPR access and erasure requests** — xhit **4.57**
 
 *What:* A self-hosted tool that generates, sends and tracks Article 15 and 17 requests against a maintained controller list, parses the replies, and keeps your identity documents on your own disk.
 
@@ -136,15 +197,53 @@ pseudo-monopolies.
 
 *Why now:* The right is free; exercising it a hundred times is not, which is the whole business model of the subscriptions. Someone did exactly that by hand this month and several companies deleted rather than disclose. Credit bureaus are simultaneously being sued over records they should have erased. The letters are formulaic, which is what makes this automatable.
 
-*Scores:* reward 4 · disruption 3 · effort 3 · demand 4 · moat risk 1
+*Scores:* reward 4 · disruption 2 · effort 3 · demand 4 · moat risk 1
+
+*Already started by:* [drumandbytes/delistd](https://github.com/drumandbytes/delistd)
 
 *Evidence:* [2026-09-10](https://noyb.eu/en/schufa-insists-shadow-database-noyb-lawsuit-now-certain) · [2026-08-31](https://lemmy.world/post/51351060) · [2026-08-26](https://noyb.eu/en/shadow-database-scandal-noyb-sends-schufa-cease-and-desist-letter-interest-list-class-action) · [2026-08-15](https://feddit.org/post/34114036)
 
-<sub>first seen 2026-09-13 · last scored 2026-09-13 · rubric v1</sub>
+<sub>first seen 2026-09-13 · last scored 2026-12-30 · rubric v1</sub>
+
+### privacy-tool-breakage-monitor
+
+**11. Monitor of websites that lock out privacy tools** — xhit **4.33**
+
+*What:* A scheduled test that opens well-known sites with Tor, a VPN, anti-fingerprinting add-ons and email aliases, records which combination is refused, and publishes the history per site.
+
+*Target:* Cloudflare bot checks (pseudo-monopoly) — One company's check decides who may enter a large part of the web, and no public record shows whom it turns away.
+
+*Why now:* Cloudflare now loops visitors who block canvas fingerprinting, and people keep asking which services refuse aliases. A dated public record turns anecdotes into something a site owner can fix. The hard parts are telling a block from a glitch and keeping the tests honest.
+
+*Scores:* reward 3 · disruption 2 · effort 2 · demand 3 · moat risk 2
+
+*Legal note:* Test at low volume and as an ordinary visitor. The tool records refusals and must not try to get around them.
+
+*Evidence:* [2026-12-20](https://lemmy.ml/post/56812152) · [2026-12-09](https://discuss.privacyguides.net/t/is-there-a-list-of-known-services-that-block-email-aliases/42862)
+
+<sub>first seen 2026-12-30 · last scored 2026-12-30 · rubric v1</sub>
+
+### smartthings-exit-exporter
+
+**12. Escape hatch for SmartThings now that its API costs money** — xhit **4.29**
+
+*What:* A one-shot exporter that pulls rooms, devices, scenes and automations from the SmartThings API and writes Home Assistant YAML plus a Zigbee re-pairing plan for the hardware already on the wall.
+
+*Target:* Samsung SmartThings cloud (closed source) — Since 15 December 2026 Samsung's own customers need a paid plan to connect Home Assistant. Every affected household has a reason to leave.
+
+*Why now:* Samsung put a price on access its customers already had. LocalThings now controls Samsung appliances without the cloud, but rooms, scenes, automations and Zigbee devices still move by hand, which took one owner days. An exporter turns that into an afternoon.
+
+*Scores:* reward 3 · disruption 3 · effort 2 · demand 3 · moat risk 3
+
+*Legal note:* Reads the user's own account through Samsung's documented API. A user may need one paid month to run the export.
+
+*Evidence:* [2026-11-04](https://community.smartthings.com/t/311942) · [2026-09-05](https://community.home-assistant.io/t/leaving-smartthings-before-the-october-api-fees-my-apartment-now-runs-on-an-old-macbook/1024088)
+
+<sub>first seen 2026-09-12 · last scored 2026-12-30 · rubric v1</sub>
 
 ### open-age-verification-client
 
-**8. Open age-verification client for de-Googled and Linux devices** — xhit **4.17**
+**13. Open age-verification client for de-Googled and Linux devices** — xhit **4.17**
 
 *What:* A client implementing the EU age-verification spec's proofs on GrapheneOS, LineageOS and Linux phones, using device-held keys instead of Google or Apple attestation.
 
@@ -158,11 +257,11 @@ pseudo-monopolies.
 
 *Evidence:* [2026-09-07](https://edri.org/our-work/eu-age-verification-tool-does-not-solve-privacy-concerns/) · [2026-09-07](https://lemmy.ml/post/52400553) · [2026-08-30](https://lemmy.ml/post/52060560) · [2026-08-28](https://lemmy.ml/post/52003644) · [2026-08-19](https://chachara.club/post/1541945) · [2026-07-14](https://news.ycombinator.com/item?id=48903777)
 
-<sub>first seen 2026-09-13 · last scored 2026-09-13 · rubric v1</sub>
+<sub>first seen 2026-09-13 · last scored 2026-12-30 · rubric v1</sub>
 
 ### play-store-exit-triage
 
-**9. Triage your Android apps before Google's sideload cutoff** — xhit **4.00**
+**14. Triage your Android apps before Google's sideload cutoff** — xhit **4.00**
 
 *What:* An on-device inventory that flags which installed apps depend on Play distribution, finds each one's F-Droid, Codeberg or GitHub release channel, and exports an Obtainium import file.
 
@@ -176,29 +275,61 @@ pseudo-monopolies.
 
 *Evidence:* [2026-09-10](https://discuss.privacyguides.net/t/best-android-privacy-friendly-keyboard-after-google-blocks-non-play-store-in-2027/40598) · [2026-09-01](https://lemmy.world/post/51410859) · [2026-08-26](https://lemmy.zip/post/70348981) · [2026-08-19](https://chachara.club/post/1541945)
 
-<sub>first seen 2026-09-12 · last scored 2026-09-12 · rubric v1</sub>
+<sub>first seen 2026-09-12 · last scored 2026-12-30 · rubric v1</sub>
 
-### smartthings-exit-exporter
+### eu-trade-data-archive
 
-**10. Escape hatch for SmartThings before the October API fee** — xhit **4.00**
+**15. Self-hosted archive of free EU stock trade data** — xhit **4.00**
 
-*What:* A one-shot exporter that pulls rooms, devices, scenes and automations from the SmartThings API and writes Home Assistant YAML plus a Zigbee re-pairing plan for the hardware already on the wall.
+*What:* A small collector that downloads the free delayed trade files from EU and UK exchanges every day, converts them to one format, and keeps your own history in Parquet.
 
-*Target:* Samsung SmartThings cloud (closed source) — Samsung is moving its own customers' automations behind a monthly fee in October 2026. Every affected household wants its configuration out first.
+*Target:* Paid market data vendors (pseudo-monopoly) — EU rules make exchanges publish delayed trades for free, but each uses its own format and, per one developer, keeps them about two business days.
 
-*Why now:* Samsung set a date and a price for access its customers already had. The destination is mature; the hand work is the blocker — the migration in the cited thread cost days of container debugging and a bug workaround. An exporter turns that into an afternoon, and the deadline supplies the urgency.
+*Why now:* A developer showed the demand with a hosted service, which can disappear or change its terms. A collector you run cannot. The files are public; the work is one parser per exchange and noticing when a format changes.
 
-*Scores:* reward 3 · disruption 3 · effort 2 · demand 2 · moat risk 3
+*Scores:* reward 3 · disruption 3 · effort 3 · demand 2 · moat risk 1
 
-*Legal note:* Reads the user's own account through Samsung's documented API. After October a user may need one paid month to run the export.
+*Legal note:* The developer reports that ESMA allows free redistribution as long as nobody charges for it. Confirm this, and each exchange's own terms, before publishing data.
 
-*Evidence:* [2026-09-05](https://community.home-assistant.io/t/leaving-smartthings-before-the-october-api-fees-my-apartment-now-runs-on-an-old-macbook/1024088)
+*Evidence:* [2026-12-21](https://news.ycombinator.com/item?id=50987780)
 
-<sub>first seen 2026-09-12 · last scored 2026-09-12 · rubric v1</sub>
+<sub>first seen 2026-12-30 · last scored 2026-12-30 · rubric v1</sub>
+
+### proton-exit-kit
+
+**16. One guided move out of Proton: mail, calendar, passwords, files** — xhit **4.00**
+
+*What:* A local tool that walks through each Proton export, checks nothing is missing, converts folders, labels, calendars and passwords to standard formats, and loads them into the providers you chose.
+
+*Target:* Proton's bundled suite (closed source) — The products are sold as one bundle but have to be exported one at a time. Proton's open export tool covers mail only.
+
+*Why now:* Three large threads in one week asked where to go after the chief executive's remarks. The destination is debated; the move itself is the same work for everyone. Aliases are the hardest part, because every site that knows one has to be changed.
+
+*Scores:* reward 3 · disruption 3 · effort 3 · demand 4 · moat risk 2
+
+*Evidence:* [2026-11-06](https://jlai.lu/post/45818039) · [2026-11-03](https://lemmy.zip/post/74354273) · [2026-11-03](https://jlai.lu/post/45686870) · [2026-11-03](https://lemmy.ml/post/54861736)
+
+<sub>first seen 2026-12-30 · last scored 2026-12-30 · rubric v1</sub>
+
+### earth-pro-project-rescue
+
+**17. Open viewer for Google Earth Pro projects before it retires** — xhit **3.33**
+
+*What:* A desktop viewer that opens KML and KMZ projects with tours, overlays and measurements intact, on open imagery or any map server you choose, and reports what it could not convert.
+
+*Target:* Google Earth Pro desktop (closed source) — Google ends downloads on 25 June 2027 and updates with them. Years of local KML projects depend on a program nobody can fix.
+
+*Why now:* TechRadar quotes users who expect a heavy impact on their companies. KML is an open standard and QGIS and Marble already read parts of it. The gap is faithful overlays, tours and measuring tools. Google's own imagery cannot be reused.
+
+*Scores:* reward 3 · disruption 3 · effort 4 · demand 3 · moat risk 1
+
+*Evidence:* [2026-07-16](https://hackaday.com/2026/07/16/google-earth-desktop-client-to-be-retired-in-2027/) · [2026-07-08](https://techradar.com/computing/the-impact-to-thousands-of-companies-across-industries-will-be-huge-google-earth-pro-for-desktop-is-being-discontinued-and-some-users-are-furious) · [2026-07-07](https://www.theverge.com/tech/962479/get-google-earth-pro-while-you-still-can)
+
+<sub>first seen 2026-12-30 · last scored 2026-12-30 · rubric v1</sub>
 
 ### appflowy-open-server
 
-**11. Community server for the last AGPL AppFlowy release** — xhit **2.33**
+**18. Community server for the last AGPL AppFlowy release** — xhit **2.33**
 
 *What:* A maintained fork of the archived AppFlowy server that keeps the collaboration, auth and storage endpoints working for the open clients, with no seat count and no commercial image in the path.
 
@@ -212,4 +343,4 @@ pseudo-monopolies.
 
 *Evidence:* [2026-09-11](https://github.com/AppFlowy-IO/AppFlowy-Cloud)
 
-<sub>first seen 2026-09-12 · last scored 2026-09-12 · rubric v1</sub>
+<sub>first seen 2026-09-12 · last scored 2026-12-30 · rubric v1</sub>

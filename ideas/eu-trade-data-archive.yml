@@ -1,0 +1,30 @@
+slug: eu-trade-data-archive
+title: Self-hosted archive of free EU stock trade data
+status: live
+pinned: false
+target:
+  kind: pseudo_monopoly
+  name: Paid market data vendors
+  why_vulnerable: EU rules make exchanges publish delayed trades for free, but each uses its
+    own format and, per one developer, keeps them about two business days.
+what: A small collector that downloads the free delayed trade files from EU and UK exchanges
+  every day, converts them to one format, and keeps your own history in Parquet.
+rationale: A developer showed the demand with a hosted service, which can disappear or change
+  its terms. A collector you run cannot. The files are public; the work is one parser per
+  exchange and noticing when a format changes.
+scores:
+  reward: 3
+  disruption: 3
+  effort: 3
+  demand: 2
+  moat_risk: 1
+evidence:
+- url: https://news.ycombinator.com/item?id=50987780
+  date: '2026-12-21'
+  note: 334-point thread on a hosted API built from these files
+first_seen: '2026-12-30'
+last_scored: '2026-12-30'
+rubric_version: 1
+legal_note: The developer reports that ESMA allows free redistribution as long as nobody charges
+  for it. Confirm this, and each exchange's own terms, before publishing data.
+xhit: 4.0

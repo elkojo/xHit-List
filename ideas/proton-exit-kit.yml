@@ -1,0 +1,38 @@
+slug: proton-exit-kit
+title: 'One guided move out of Proton: mail, calendar, passwords, files'
+status: live
+pinned: false
+target:
+  kind: closed_source
+  name: Proton's bundled suite
+  why_vulnerable: The products are sold as one bundle but have to be exported one at a time.
+    Proton's open export tool covers mail only.
+what: A local tool that walks through each Proton export, checks nothing is missing, converts
+  folders, labels, calendars and passwords to standard formats, and loads them into the providers
+  you chose.
+rationale: Three large threads in one week asked where to go after the chief executive's remarks.
+  The destination is debated; the move itself is the same work for everyone. Aliases are the
+  hardest part, because every site that knows one has to be changed.
+scores:
+  reward: 3
+  disruption: 3
+  effort: 3
+  demand: 4
+  moat_risk: 2
+evidence:
+- url: https://lemmy.zip/post/74354273
+  date: '2026-11-03'
+  note: 1,422-point thread on users cancelling
+- url: https://jlai.lu/post/45686870
+  date: '2026-11-03'
+  note: '518 points, 383 comments: planning a replacement for each product'
+- url: https://jlai.lu/post/45818039
+  date: '2026-11-06'
+  note: 379-point follow-up comparing destinations
+- url: https://lemmy.ml/post/54861736
+  date: '2026-11-03'
+  note: Request for a non-profit European replacement
+first_seen: '2026-12-30'
+last_scored: '2026-12-30'
+rubric_version: 1
+xhit: 4.0

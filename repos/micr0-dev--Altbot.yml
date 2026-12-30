@@ -1,0 +1,39 @@
+repo: micr0-dev/Altbot
+theme: decentralised
+verdict: contribute
+what: Fediverse bot that writes missing image descriptions for blind users, with a model that
+  runs on the operator's own server.
+why: A Mastodon community runs its own fork and offers the improvements back, such as writing
+  the description into the post itself. The owner answered a security report the same day.
+first_step: Read issue 112 and the fork's page, pick the edit-the-post feature, and ask the
+  owner whether a pull request with only that part is welcome.
+scores:
+  potential: 4
+  opening: 4
+  usability: 4
+  proof: 4
+  effort: 2
+  risk: 2
+ai: none
+evidence:
+- url: https://github.com/micr0-dev/Altbot/issues/112
+  date: '2026-11-11'
+  note: Fork offers its features upstream
+- url: https://github.com/micr0-dev/Altbot/issues/111
+  date: '2026-11-11'
+  note: Security contact opened the same day
+- url: https://github.com/micr0-dev/Altbot/issues/94
+  date: '2026-02-09'
+  note: German descriptions are poor
+added: '2026-12-30'
+facts:
+  stars: 144
+  outsiders: 16
+  open_issues: 9
+  closed_issues: 45
+  releases: 20
+  last_release: '2026-11-10'
+  pushed: '2026-11-11'
+  licence: AGPL-3.0
+  language: Go
+  as_of: '2026-12-30'

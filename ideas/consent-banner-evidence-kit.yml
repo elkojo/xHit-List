@@ -39,7 +39,10 @@ evidence:
 - url: https://lemmy.ml/post/52539308
   date: '2026-09-10'
   note: 306-point thread; industry lobbying against killing the banner
+- url: https://noyb.eu/en/noyb-win-french-electronics-retailer-fnac-darty-fined-eu7-million
+  date: '2026-10-29'
+  note: EUR 7 million fine for trackers without consent, from a 2023 complaint
 first_seen: '2026-09-13'
-last_scored: '2026-09-13'
+last_scored: '2026-12-30'
 rubric_version: 1
 xhit: 5.33

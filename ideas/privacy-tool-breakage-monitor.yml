@@ -1,0 +1,34 @@
+slug: privacy-tool-breakage-monitor
+title: Monitor of websites that lock out privacy tools
+status: live
+pinned: false
+target:
+  kind: pseudo_monopoly
+  name: Cloudflare bot checks
+  why_vulnerable: One company's check decides who may enter a large part of the web, and no
+    public record shows whom it turns away.
+what: A scheduled test that opens well-known sites with Tor, a VPN, anti-fingerprinting add-ons
+  and email aliases, records which combination is refused, and publishes the history per site.
+rationale: Cloudflare now loops visitors who block canvas fingerprinting, and people keep
+  asking which services refuse aliases. A dated public record turns anecdotes into something
+  a site owner can fix. The hard parts are telling a block from a glitch and keeping the tests
+  honest.
+scores:
+  reward: 3
+  disruption: 2
+  effort: 2
+  demand: 3
+  moat_risk: 2
+evidence:
+- url: https://lemmy.ml/post/56812152
+  date: '2026-12-20'
+  note: '990-point thread: anti-fingerprinting add-ons loop forever'
+- url: https://discuss.privacyguides.net/t/is-there-a-list-of-known-services-that-block-email-aliases/42862
+  date: '2026-12-09'
+  note: Request for a list of services that refuse aliases
+first_seen: '2026-12-30'
+last_scored: '2026-12-30'
+rubric_version: 1
+legal_note: Test at low volume and as an ordinary visitor. The tool records refusals and must
+  not try to get around them.
+xhit: 4.33

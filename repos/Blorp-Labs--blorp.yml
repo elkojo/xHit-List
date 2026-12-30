@@ -1,0 +1,41 @@
+repo: Blorp-Labs/blorp
+theme: decentralised
+verdict: take_over
+what: Client for Lemmy and PieFed on the web, iOS, Android and Mac, already in the app stores
+  and on F-Droid.
+why: Development stopped on 11 June with 13 pull requests open. People keep asking for fixes,
+  most recently on 29 December. A finished, published client without a driver is rare.
+first_step: Test pull requests 482 and 483, both opened the day work stopped, report the result
+  there, and ask the owner whether they want a second maintainer.
+scores:
+  potential: 4
+  opening: 5
+  usability: 4
+  proof: 5
+  effort: 3
+  risk: 2
+ai: assisted
+evidence:
+- url: https://github.com/Blorp-Labs/blorp/issues/499
+  date: '2026-12-29'
+  note: Newest request, six months after the last change
+- url: https://github.com/Blorp-Labs/blorp/issues/491
+  date: '2026-08-04'
+  note: Comments written offline are lost
+- url: https://github.com/Blorp-Labs/blorp/pull/483
+  date: '2026-06-11'
+  note: Finished feature waiting for a merge
+added: '2026-12-30'
+risk_note: The store listings belong to the current owner. A fork would need its own name
+  and accounts.
+facts:
+  stars: 135
+  outsiders: 16
+  open_issues: 69
+  closed_issues: 148
+  releases: 72
+  last_release: '2026-05-21'
+  pushed: '2026-06-11'
+  licence: AGPL-3.0
+  language: TypeScript
+  as_of: '2026-12-30'

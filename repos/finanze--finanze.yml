@@ -1,0 +1,38 @@
+repo: finanze/finanze
+theme: payments
+verdict: use
+what: Private net worth tracker that collects bank accounts, brokers, crypto and property
+  into one encrypted local database.
+why: It reads accounts through official open banking and runs on desktop, Android and iPhone.
+  Support for an investment platform a user asked for in June arrived by September.
+first_step: Install the desktop version, add one account by hand first, and connect a bank
+  only once you are happy with what it shows.
+scores:
+  potential: 3
+  opening: 2
+  usability: 4
+  proof: 3
+  effort: 1
+  risk: 3
+ai: assisted
+evidence:
+- url: https://github.com/finanze/finanze/issues/127
+  date: '2026-06-10'
+  note: Platform requested in June, added by September
+- url: https://github.com/finanze/finanze/issues/70
+  date: '2025-12-27'
+  note: Request for graphs over time
+added: '2026-12-30'
+risk_note: It asks for access to your financial accounts, and the README mentions no independent
+  review. Start with read-only or manual entries.
+facts:
+  stars: 99
+  outsiders: 16
+  open_issues: 2
+  closed_issues: 30
+  releases: 29
+  last_release: '2026-06-06'
+  pushed: '2026-12-30'
+  licence: AGPL-3.0
+  language: Python
+  as_of: '2026-12-30'

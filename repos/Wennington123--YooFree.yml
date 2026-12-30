@@ -1,0 +1,38 @@
+repo: Wennington123/YooFree
+theme: android
+verdict: use
+what: Open client for Yoosee, GW and other cheap cameras. It talks to the camera on your own
+  network, without account, cloud or adverts.
+why: Cheap cameras usually tie you to the maker's app and cloud account. This one needs neither
+  and also runs on Linux, Windows and Mac. The author works through failure reports with users.
+first_step: Find the camera's model and RTSP port, install from F-Droid, and connect. If the
+  picture stays black, issue 56 shows which details the author needs.
+scores:
+  potential: 4
+  opening: 3
+  usability: 4
+  proof: 3
+  effort: 1
+  risk: 3
+ai: none
+evidence:
+- url: https://github.com/Wennington123/YooFree/issues/56
+  date: '2026-12-20'
+  note: Black picture; author asks for model and port
+- url: https://github.com/Wennington123/YooFree/issues/3
+  date: '2026-10-31'
+  note: Connection failure worked out with a user
+added: '2026-12-30'
+risk_note: The documentation is in Portuguese. A camera update could break it, and the camera
+  itself may still contact its maker.
+facts:
+  stars: 90
+  outsiders: 14
+  open_issues: 1
+  closed_issues: 44
+  releases: 38
+  last_release: '2026-12-26'
+  pushed: '2026-12-30'
+  licence: GPL-3.0
+  language: Python
+  as_of: '2026-12-30'

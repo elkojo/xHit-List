@@ -1,0 +1,37 @@
+repo: trypsynth/fedra
+theme: decentralised
+verdict: contribute
+what: Fast Mastodon client for Windows, built so that a screen reader or the keyboard alone
+  is enough.
+why: Few clients treat accessibility as the main purpose. The requests come from people who
+  use it every day and describe exactly what they hear.
+first_step: 'Reproduce issue 206 with the NVDA screen reader: opening a thread says nothing.
+  Propose what it should read out first.'
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 4
+  effort: 2
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/trypsynth/fedra/issues/206
+  date: '2026-12-04'
+  note: Opening a thread gives no speech
+- url: https://github.com/trypsynth/fedra/issues/199
+  date: '2026-11-25'
+  note: Links in posts are not announced
+added: '2026-12-30'
+risk_note: You need Windows and a screen reader to test changes properly.
+facts:
+  stars: 58
+  outsiders: 14
+  open_issues: 9
+  closed_issues: 91
+  releases: 16
+  last_release: '2026-11-19'
+  pushed: '2026-12-29'
+  licence: MIT
+  language: Rust
+  as_of: '2026-12-30'

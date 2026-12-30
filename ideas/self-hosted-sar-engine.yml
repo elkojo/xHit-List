@@ -22,7 +22,7 @@ rationale: 'The right is free; exercising it a hundred times is not, which is th
   '
 scores:
   reward: 4
-  disruption: 3
+  disruption: 2
   effort: 3
   demand: 4
   moat_risk: 1
@@ -40,6 +40,6 @@ evidence:
   date: '2026-09-10'
   note: Credit bureau refuses to delete its shadow database; lawsuit now certain
 first_seen: '2026-09-13'
-last_scored: '2026-09-13'
+last_scored: '2026-12-30'
 rubric_version: 1
-xhit: 5.14
+xhit: 4.57

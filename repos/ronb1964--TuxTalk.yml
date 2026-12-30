@@ -1,0 +1,38 @@
+repo: ronb1964/TuxTalk
+theme: local-ai
+verdict: use
+what: 'Voice dictation for Linux: hold a key, talk, let go. Works offline, on Wayland and
+  X11, without any setup.'
+why: A German user reported wrong punctuation on 28 December and had an answer the same day.
+  That is rare for a free tool.
+first_step: Download the .deb or the AppImage, pick the Parakeet model, and dictate into a
+  text editor. Report punctuation errors the way issue 98 does.
+scores:
+  potential: 4
+  opening: 3
+  usability: 5
+  proof: 5
+  effort: 1
+  risk: 3
+ai: assisted
+evidence:
+- url: https://github.com/ronb1964/TuxTalk/issues/98
+  date: '2026-12-28'
+  note: German punctuation bug, answered the same day
+- url: https://github.com/ronb1964/TuxTalk/issues/84
+  date: '2026-12-23'
+  note: Microphone error with eight comments
+added: '2026-12-30'
+risk_note: Its helper reads the keyboard directly to catch the hotkey, so it can see all typing.
+  Read that part of the README first.
+facts:
+  stars: 88
+  outsiders: 19
+  open_issues: 3
+  closed_issues: 23
+  releases: 77
+  last_release: '2026-12-27'
+  pushed: '2026-12-28'
+  licence: MIT
+  language: Python
+  as_of: '2026-12-30'

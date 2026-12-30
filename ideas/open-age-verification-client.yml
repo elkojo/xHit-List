@@ -50,6 +50,6 @@ evidence:
   date: '2026-09-07'
   note: ID-scanning vendor leaked a live feed of every scan for a year
 first_seen: '2026-09-13'
-last_scored: '2026-09-13'
+last_scored: '2026-12-30'
 rubric_version: 1
 xhit: 4.17

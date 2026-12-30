@@ -1,0 +1,38 @@
+slug: app-attestation-lockout-register
+title: Which apps refuse your phone because it is not Google's
+status: live
+pinned: false
+target:
+  kind: pseudo_monopoly
+  name: Google Play Integrity
+  why_vulnerable: Each refusal is a visible choice by a named bank or authority. Nobody records
+    them across countries in a form a regulator can use.
+what: An Android app that lists which installed apps ask for Play Integrity, records which
+  of them then refuse to run, and publishes the results per app, version and system, with
+  a complaint letter to the company behind each.
+rationale: A European citizens' initiative against this lock-in is being drafted now and will
+  need numbers. GrapheneOS and PrivSec keep lists for one system, mostly banks. A register
+  fed by the phones themselves covers every app and system.
+scores:
+  reward: 3
+  disruption: 3
+  effort: 2
+  demand: 3
+  moat_risk: 1
+evidence:
+- url: https://lemmy.world/post/55788257
+  date: '2026-12-16'
+  note: 437-point thread on banning Play Integrity in the EU
+- url: https://lobste.rs/s/s8bo3z
+  date: '2026-10-15'
+  note: Remote attestation should not be tolerated; 67 comments
+- url: https://lemmy.ca/post/75510732
+  date: '2026-12-17'
+  note: 261-point thread on the same citizens' initiative
+- url: https://www.ownyourphone.org/
+  date: '2026-12-30'
+  note: 'Campaign page: banking and public apps must not depend on one vendor'
+first_seen: '2026-12-30'
+last_scored: '2026-12-30'
+rubric_version: 1
+xhit: 6.0
