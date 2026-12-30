@@ -467,6 +467,39 @@ COLLECTORS = {
 }
 
 
+# ------------------------------------------------------------------ what is stored
+
+# A stored signal is written again only when its engagement has at least doubled
+# and moved by this much. Everything else already on disk is a repeat: before this
+# check, nine rows in ten were.
+GROWTH_FLOOR = 50
+
+
+def engagement(row: dict) -> int:
+    return row["score"] + 2 * row["comments"]
+
+
+def load_stored() -> dict[str, int]:
+    """url -> highest engagement on disk. The candidate files are the ledger, so
+    there is no second file that can disagree with them."""
+    stored: dict[str, int] = {}
+    for path in CANDIDATES.glob("*.jsonl"):
+        with path.open(encoding="utf-8") as fh:
+            for line in fh:
+                if line.strip():
+                    row = json.loads(line)
+                    stored[row["url"]] = max(stored.get(row["url"], 0), engagement(row))
+    return stored
+
+
+def worth_storing(row: dict, stored: dict[str, int]) -> bool:
+    before = stored.get(row["url"])
+    if before is None:
+        return True
+    now = engagement(row)
+    return now >= 2 * before and now - before >= GROWTH_FLOOR
+
+
 # -------------------------------------------------------------------------- main
 
 
@@ -487,6 +520,7 @@ def main() -> int:
     rows: list[dict] = []
     today = date.today().isoformat()
     health = load_health()
+    stored = load_stored()
 
     cap = cfg.get("max_sources")
     if cap and len(spec["sources"]) > cap:
@@ -508,7 +542,11 @@ def main() -> int:
             warn(f"{src['id']} raised {type(exc).__name__}: {exc}")
             found = []
 
-        fresh = [r for r in found if r["url"] and r["url"] not in seen_urls]
+        fresh = [
+            r
+            for r in found
+            if r["url"] and r["url"] not in seen_urls and worth_storing(r, stored)
+        ]
         seen_urls.update(r["url"] for r in fresh)
         rows.extend(fresh)
         record(health, src["id"], today, len(found), list(_WARNINGS))

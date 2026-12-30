@@ -198,19 +198,13 @@ sources:
     query: "shutting down"
     min_points: 30
 
-  - id: hn-deprecated-api
-    added: 2026-09-12
-    collector: hn_algolia
-    group: enshittification
-    query: "deprecating API"
-    min_points: 20
-
   - id: hn-price-increase
     added: 2026-09-12
     collector: hn_algolia
     group: enshittification
-    query: "price increase"
-    min_points: 25
+    query: "raises prices"
+    min_points: 15
+    window_days: 60
 
   - id: hn-relicensing
     added: 2026-09-12
@@ -261,7 +255,7 @@ sources:
     collector: hn_algolia
     group: mandate
     query: "digital sovereignty"
-    min_points: 15
+    min_points: 3
     window_days: 90
 
   - id: hn-right-to-repair
@@ -702,15 +696,6 @@ sources:
     period: monthly
     min_likes: 5
 
-  - id: discourse-obsidian
-    added: 2026-09-13
-    collector: discourse
-    group: pain
-    host: forum.obsidian.md
-    period: monthly
-    min_likes: 10
-    note: a closed app's own users listing what they cannot have
-
   # ----------------------------------------------------------- more pain: lemmy
 
   - id: lemmy-android
@@ -977,3 +962,13 @@ retired:
     where: https://sh.itjust.works/c/technology
     retired_on: 2026-09-13
     why: no posts above threshold; lemmy.world/c/technology already covers it
+
+  - id: hn-deprecated-api
+    where: https://hn.algolia.com/?query=deprecating%20API
+    retired_on: 2026-12-30
+    why: 62 dry runs in a row; one off-topic hit in 90 days even at 5 points
+
+  - id: discourse-obsidian
+    where: https://forum.obsidian.md
+    retired_on: 2026-12-30
+    why: 23 dry runs in a row; monthly top is bug reports with under 12 likes
