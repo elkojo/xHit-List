@@ -1,0 +1,33 @@
+repo: AlexxIT/FasterWhisper
+theme: local-ai
+verdict: contribute
+what: Speech recognition for Home Assistant that runs on your own machine, so voice commands
+  never go to a cloud.
+why: It works without a separate container. The large models land in the settings folder,
+  though, so they end up in every backup, and a user asked for a choice in 2024.
+first_step: Add a folder setting. In custom_components/faster_whisper/utils.py, download_root
+  is fixed to the settings folder; read it from a new optional field in config_flow.py.
+scores:
+  potential: 2
+  opening: 4
+  usability: 4
+  proof: 3
+  effort: 1
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/AlexxIT/FasterWhisper/issues/4
+  date: '2024-06-04'
+  note: Asks for a separate folder for the models
+added: '2026-12-31'
+facts:
+  stars: 111
+  outsiders: 9
+  open_issues: 2
+  closed_issues: 9
+  releases: 1
+  last_release: '2026-06-05'
+  pushed: '2026-06-05'
+  licence: MIT
+  language: Python
+  as_of: '2026-12-30'

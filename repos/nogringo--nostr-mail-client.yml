@@ -1,0 +1,41 @@
+repo: nogringo/nostr-mail-client
+theme: nostr
+verdict: contribute
+what: Email-like app on Nostr. Messages are encrypted, and your address belongs to your own
+  key instead of a company.
+why: It looks like normal email, which makes Nostr useful to newcomers. A user asked for F-Droid
+  in October. On 31 December neither F-Droid nor IzzyOnDroid had it.
+first_step: Ask the owner in issue 72 if you may submit it, then request inclusion at IzzyOnDroid.
+  Every release already contains a "foss" APK without proprietary parts.
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 4
+  effort: 1
+  risk: 3
+ai: assisted
+evidence:
+- url: https://github.com/nogringo/nostr-mail-client/issues/72
+  date: '2026-10-10'
+  note: Asks for F-Droid, IzzyOnDroid and PGP
+- url: https://github.com/nogringo/nostr-mail-client/pull/80
+  date: '2026-11-03'
+  note: Outsider blocks screenshots of mail; still waiting for review
+- url: https://github.com/nogringo/nostr-mail-client/issues/91
+  date: '2026-12-14'
+  note: Asks to open attached emails
+added: '2026-12-31'
+risk_note: The encryption has had no independent review, and five security fixes sent by outsiders
+  were still open on 31 December.
+facts:
+  stars: 95
+  outsiders: 12
+  open_issues: 11
+  closed_issues: 37
+  releases: 38
+  last_release: '2026-12-18'
+  pushed: '2026-12-29'
+  licence: MIT
+  language: Dart
+  as_of: '2026-12-30'

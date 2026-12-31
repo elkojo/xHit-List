@@ -1,0 +1,39 @@
+slug: galaxy-release-witness
+title: Independent checksum record for Ansible Galaxy releases
+status: live
+pinned: false
+target:
+  kind: pseudo_monopoly
+  name: Ansible Galaxy (Red Hat)
+  why_vulnerable: It is the default source for Ansible content, and for unsigned collections
+    the verify command compares your files with a copy held by Galaxy itself.
+what: A public, append-only record of checksums for every Galaxy release, each compared with
+  the matching tag in its source repository, plus a command that checks your installed collections
+  against it.
+rationale: After a zero-day used on 7 December exposed the tokens of 12 administrators, one
+  analysis told users to compare files with a source outside Galaxy. By hand, that means finding
+  the right tag for every collection. Red Hat reports no tampering, but only an independent
+  record lets users confirm that themselves.
+scores:
+  reward: 3
+  disruption: 2
+  effort: 2
+  demand: 3
+  moat_risk: 1
+evidence:
+- url: https://lava.security/blog/ansible-galaxy-zero-day-breach
+  date: '2026-12-29'
+  note: Analysis advises comparing files with a source outside Galaxy
+- url: https://news.ycombinator.com/item?id=51079983
+  date: '2026-12-28'
+  note: 249 points; a commenter asks for an outside archive to check against
+- url: https://forum.ansible.com/t/galaxy-ansible-com-is-in-limited-functionality-mode/47041
+  date: '2026-12-26'
+  note: 65-post official thread; downloads on, uploads off, no tampering found
+- url: https://lemmy.nocturnal.garden/post/1052638
+  date: '2026-12-28'
+  note: Self-hosters discuss the same breach
+first_seen: '2026-12-31'
+last_scored: '2026-12-31'
+rubric_version: 1
+xhit: 5.2

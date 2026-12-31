@@ -1,0 +1,36 @@
+repo: pyCGNS/pyCGNS
+theme: engineering
+verdict: take_over
+what: Python library for reading and writing CGNS files, the standard format for data from
+  flow simulations.
+why: Engineers still send fixes, but nothing has been pushed since June 2026, and two careful
+  fixes from an outsider have had no reply since August.
+first_step: Run the tests on pull requests 161 and 162, which correct how paths are handled,
+  and post your results there. Then offer to help with maintenance.
+scores:
+  potential: 3
+  opening: 4
+  usability: 3
+  proof: 3
+  effort: 3
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/pyCGNS/pyCGNS/pull/161
+  date: '2026-08-04'
+  note: Fixes paths that go above the root; no reply
+- url: https://github.com/pyCGNS/pyCGNS/pull/162
+  date: '2026-08-05'
+  note: Fixes edge cases in path functions; no reply
+added: '2026-12-31'
+facts:
+  stars: 52
+  outsiders: 14
+  open_issues: 23
+  closed_issues: 80
+  releases: 19
+  last_release: '2026-02-19'
+  pushed: '2026-06-30'
+  licence: LGPL-2.1
+  language: Python
+  as_of: '2026-12-30'

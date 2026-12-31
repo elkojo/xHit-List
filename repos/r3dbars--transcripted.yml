@@ -1,0 +1,34 @@
+repo: r3dbars/transcripted
+theme: local-ai
+verdict: use
+what: Records meetings and dictation on your Mac and writes them down locally, as plain text
+  files. No bot joins the call.
+why: It does what paid meeting assistants do, without sending the recording anywhere. A user
+  asked for easier corrections and got them within a month.
+first_step: Install it on a Mac with Apple silicon and macOS 26, record a two-minute test
+  call, and open the Markdown file it saves.
+scores:
+  potential: 3
+  opening: 3
+  usability: 5
+  proof: 3
+  effort: 1
+  risk: 2
+ai: assisted
+evidence:
+- url: https://github.com/r3dbars/transcripted/issues/2743
+  date: '2026-12-04'
+  note: Asks to fix misheard words in the transcript; released
+added: '2026-12-31'
+risk_note: Tell the others before you record. In many countries you need their consent.
+facts:
+  stars: 123
+  outsiders: 8
+  open_issues: 3
+  closed_issues: 156
+  releases: 94
+  last_release: '2026-12-30'
+  pushed: '2026-12-30'
+  licence: MIT
+  language: Swift
+  as_of: '2026-12-30'

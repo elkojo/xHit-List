@@ -1,0 +1,38 @@
+repo: onlyreadai/onlyread
+theme: privacy
+verdict: use
+what: Browser extension that lets an AI agent read your mail, calendar and work tools but
+  blocks every send, edit or delete before it leaves the browser.
+why: Telling an agent to be careful is not protection. This blocks changes at the network
+  level, for any agent in a Chromium browser. Outsiders send tests and accessibility fixes.
+first_step: Install it from the Chrome Web Store and guard Gmail. Then ask your agent to send
+  you a test email and check that OnlyRead refuses it.
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 4
+  effort: 1
+  risk: 3
+ai: none
+evidence:
+- url: https://github.com/onlyreadai/onlyread/pull/201
+  date: '2026-12-29'
+  note: Outsider adds tests for the request logger
+- url: https://github.com/onlyreadai/onlyread/issues/175
+  date: '2026-12-26'
+  note: Missing tests listed for newcomers to take
+added: '2026-12-31'
+risk_note: Unclear requests are judged by an AI model through a service you choose or their
+  paid one. The README says cookies and page content are never sent.
+facts:
+  stars: 113
+  outsiders: 11
+  open_issues: 30
+  closed_issues: 70
+  releases: 4
+  last_release: '2026-12-30'
+  pushed: '2026-12-30'
+  licence: AGPL-3.0
+  language: TypeScript
+  as_of: '2026-12-30'

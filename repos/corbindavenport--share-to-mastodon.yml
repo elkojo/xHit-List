@@ -1,0 +1,39 @@
+repo: corbindavenport/share-to-mastodon
+theme: decentralised
+verdict: take_over
+what: Browser button that shares the current page, a link or selected text to your Mastodon
+  or Misskey server, without needing access to your account.
+why: Small, useful and already published for Chrome, but there has been no commit since April
+  2025 while requests keep coming.
+first_step: Add Friendica support in js/share.js. Every server now gets the same /share?text=
+  address, and issue 22 says which one Friendica needs. Test it, then open a pull request.
+scores:
+  potential: 2
+  opening: 4
+  usability: 4
+  proof: 3
+  effort: 2
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/corbindavenport/share-to-mastodon/issues/22
+  date: '2025-04-04'
+  note: Does not work with Friendica; reporter suggests the fix
+- url: https://github.com/corbindavenport/share-to-mastodon/issues/15
+  date: '2024-01-10'
+  note: Asks for a larger window; owner calls it easy
+- url: https://github.com/corbindavenport/share-to-mastodon/issues/24
+  date: '2026-12-02'
+  note: New bug caused by a change in Mastodon
+added: '2026-12-31'
+facts:
+  stars: 68
+  outsiders: 9
+  open_issues: 8
+  closed_issues: 15
+  releases: 5
+  last_release: '2024-08-25'
+  pushed: '2025-04-20'
+  licence: GPL-3.0
+  language: JavaScript
+  as_of: '2026-12-30'

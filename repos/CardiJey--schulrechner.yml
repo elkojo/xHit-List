@@ -1,0 +1,36 @@
+repo: CardiJey/schulrechner
+theme: android
+verdict: contribute
+what: The scientific calculator you know from school, as an app for Android, Linux and the
+  browser.
+why: A free stand-in when the real one stays at school. The web version fails offline in some
+  browsers, and the owner suspects this missing piece.
+first_step: 'Add the missing service worker: www/ has a manifest.json but nothing that stores
+  the page for offline use. Test it in Brave, where issue 176 was reported.'
+scores:
+  potential: 3
+  opening: 3
+  usability: 5
+  proof: 4
+  effort: 1
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/CardiJey/schulrechner/issues/176
+  date: '2026-07-14'
+  note: Web version does not work offline; owner names a likely cause
+- url: https://github.com/CardiJey/schulrechner/issues/178
+  date: '2026-09-22'
+  note: Asks for an equation mode
+added: '2026-12-31'
+facts:
+  stars: 104
+  outsiders: 21
+  open_issues: 9
+  closed_issues: 30
+  releases: 99
+  last_release: '2026-12-25'
+  pushed: '2026-12-30'
+  licence: GPL-3.0
+  language: JavaScript
+  as_of: '2026-12-30'

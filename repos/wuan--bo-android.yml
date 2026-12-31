@@ -1,0 +1,37 @@
+repo: wuan/bo-android
+theme: android
+verdict: contribute
+what: Live map of lightning strikes with alarms when a storm comes close, using data from
+  the volunteer network Blitzortung.
+why: A user stood outside with a group of children while the school Wi-Fi silently blocked
+  the app, so a quiet map looked like good weather.
+first_step: 'Do issue 295: when the server has not answered for a few minutes, show a clear
+  warning instead of an empty map. Test it by blocking the server on your own router.'
+scores:
+  potential: 3
+  opening: 3
+  usability: 5
+  proof: 3
+  effort: 1
+  risk: 2
+ai: assisted
+evidence:
+- url: https://github.com/wuan/bo-android/issues/295
+  date: '2025-05-01'
+  note: Wi-Fi filter hid an approaching storm; asks for a warning
+- url: https://github.com/wuan/bo-android/issues/232
+  date: '2022-01-08'
+  note: Asks for alarms only when a storm approaches
+added: '2026-12-31'
+risk_note: It depends on a volunteer network. Do not rely on it alone for safety.
+facts:
+  stars: 141
+  outsiders: 13
+  open_issues: 14
+  closed_issues: 150
+  releases: 79
+  last_release: '2026-10-31'
+  pushed: '2026-12-22'
+  licence: Apache-2.0
+  language: Kotlin
+  as_of: '2026-12-30'

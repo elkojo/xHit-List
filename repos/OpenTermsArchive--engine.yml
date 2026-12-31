@@ -1,0 +1,39 @@
+repo: OpenTermsArchive/engine
+theme: civic
+verdict: use
+what: Follows the terms and privacy policies of online services and records every change,
+  so you can see exactly what was added and when.
+why: 'The best base for a tool that warns you about new AI clauses: it already does the hard
+  part of fetching documents and showing clean differences.'
+first_step: Follow "Track your first terms" on docs.opentermsarchive.org for one service you
+  use, then run "npx ota track" and look at the recorded version.
+scores:
+  potential: 4
+  opening: 3
+  usability: 4
+  proof: 3
+  effort: 1
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/OpenTermsArchive/engine/issues/1279
+  date: '2026-09-29'
+  note: Outsider reports that checks fail on sites with rate limits
+- url: https://github.com/OpenTermsArchive/engine/issues/166
+  date: '2020-10-09'
+  note: Long thread on sites that block automatic reading
+added: '2026-12-31'
+risk_note: A maintainer has complained about AI-written pull requests on one issue. Talk to
+  them before you send code.
+idea: ai-clause-watch
+facts:
+  stars: 140
+  outsiders: 6
+  open_issues: 51
+  closed_issues: 556
+  releases: 154
+  last_release: '2026-12-22'
+  pushed: '2026-12-22'
+  licence: EUPL-1.2
+  language: JavaScript
+  as_of: '2026-12-31'

@@ -1,0 +1,36 @@
+repo: KodeStar/audiosilo-meta
+theme: civic
+verdict: contribute
+what: 'Open database of audiobooks: titles, narrators, series and editions. The data is free
+  for anyone to use, without asking Audible.'
+why: Self-hosted audiobook apps often rely on data from Audible, which belongs to Amazon.
+  This is a free replacement, and it grows with every book people add.
+first_step: 'Look up an audiobook you own at audiosilo.app/metadata. If it is missing, add
+  it with the issue form. You need no code: a bot checks the entry and opens the pull request.'
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 3
+  effort: 1
+  risk: 2
+ai: assisted
+evidence:
+- url: https://github.com/KodeStar/audiosilo-meta/issues/3407
+  date: '2026-12-12'
+  note: Asks to reuse data people already have
+- url: https://github.com/KodeStar/audiosilo-meta/issues/3410
+  date: '2026-12-12'
+  note: Reports slow scanning of long audiobooks
+added: '2026-12-31'
+facts:
+  stars: 41
+  outsiders: 6
+  open_issues: 23
+  closed_issues: 1160
+  releases: 1752
+  last_release: '2026-12-30'
+  pushed: '2026-12-30'
+  licence: AGPL-3.0
+  language: Go
+  as_of: '2026-12-30'

@@ -1,0 +1,39 @@
+repo: jiacai2050/flauth
+theme: privacy
+verdict: take_over
+what: App for two-factor login codes on Android, Windows, macOS and Linux, with a command-line
+  version and backup to your own WebDAV server.
+why: It covers every desktop and Android with one open codebase. It has been quiet since 1
+  July, and its F-Droid release is blocked by a build failure nobody has fixed.
+first_step: Read the build log linked in issue 29, update the lock file it complains about,
+  and offer the fix as a pull request. That unblocks F-Droid and shows whether the owner still
+  answers.
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 3
+  effort: 3
+  risk: 3
+ai: assisted
+evidence:
+- url: https://github.com/jiacai2050/flauth/issues/29
+  date: '2026-07-02'
+  note: F-Droid build fails; asks for an updated lock file
+- url: https://github.com/jiacai2050/flauth/issues/33
+  date: '2026-12-02'
+  note: Asks for Scoop, Homebrew, apt and Nix packages
+added: '2026-12-31'
+risk_note: It stores login secrets and has had no independent review. Keep a second copy of
+  your codes.
+facts:
+  stars: 69
+  outsiders: 9
+  open_issues: 2
+  closed_issues: 11
+  releases: 7
+  last_release: '2026-07-01'
+  pushed: '2026-07-01'
+  licence: MIT
+  language: Dart
+  as_of: '2026-12-30'
