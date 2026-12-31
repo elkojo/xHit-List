@@ -1,0 +1,33 @@
+repo: debjitbis08/sim8085
+theme: engineering
+verdict: use
+what: 'Simulator for the Intel 8085 processor in the browser: write assembly code, run it
+  step by step, and watch the memory change.'
+why: Made for students and teachers of assembly language. It needs no installation, and outsiders
+  have been reporting problems and sending fixes for years.
+first_step: 'Open sim8085.com and run the example that adds two numbers. If it stops at "MOV
+  C, 00H", change it to "MVI C, 00H": pull request 79 fixes that mistake.'
+scores:
+  potential: 2
+  opening: 2
+  usability: 5
+  proof: 4
+  effort: 1
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/debjitbis08/sim8085/pull/79
+  date: '2026-12-27'
+  note: Outsider corrects an example that does not run
+added: '2026-12-31'
+facts:
+  stars: 136
+  outsiders: 28
+  open_issues: 0
+  closed_issues: 50
+  releases: 146
+  last_release: '2026-11-29'
+  pushed: '2026-11-29'
+  licence: BSD-3-Clause
+  language: JavaScript
+  as_of: '2026-12-30'

@@ -1,0 +1,36 @@
+repo: maniac103/squeezeclient
+theme: android
+verdict: use
+what: Android remote and player for Lyrion Music Server, the open successor to Logitech Squeezebox.
+  The F-Droid version contains no Google parts.
+why: Keeps old Squeezebox players useful with a modern app. Outsiders ask real questions,
+  the owner explains the choices made, and Android Auto is on the way.
+first_step: Install it from F-Droid, connect it to your music server, and switch on local
+  playback so that the phone becomes a player too.
+scores:
+  potential: 2
+  opening: 3
+  usability: 5
+  proof: 4
+  effort: 1
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/maniac103/squeezeclient/issues/66
+  date: '2026-10-05'
+  note: Asks for unlimited quality on wired devices
+- url: https://github.com/maniac103/squeezeclient/issues/41
+  date: '2026-03-14'
+  note: Asks for Android Auto; basic version now works
+added: '2026-12-31'
+facts:
+  stars: 57
+  outsiders: 19
+  open_issues: 9
+  closed_issues: 42
+  releases: 14
+  last_release: '2026-11-27'
+  pushed: '2026-12-28'
+  licence: GPL-3.0
+  language: Kotlin
+  as_of: '2026-12-30'

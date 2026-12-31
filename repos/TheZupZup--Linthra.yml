@@ -1,0 +1,38 @@
+repo: TheZupZup/Linthra
+theme: privacy
+verdict: contribute
+what: Music player for Android and Linux that plays your own files or streams from your Jellyfin,
+  Navidrome, Subsonic or Plex server. No ads, tracking or account.
+why: People offered to translate it, and the setup for that is now in place, but only English,
+  French and Portuguese exist. The owner replies and thanks people for their work.
+first_step: Copy lib/l10n/app_en.arb to app_cs.arb, or to your own language. It has about
+  1,300 short texts. Translate them with AI help, read them through on your phone, and open
+  a pull request.
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 4
+  effort: 1
+  risk: 2
+ai: none
+evidence:
+- url: https://github.com/TheZupZup/Linthra/issues/906
+  date: '2026-10-21'
+  note: Outsider asks to contribute translations
+- url: https://github.com/TheZupZup/Linthra/issues/484
+  date: '2026-08-18'
+  note: Request for audiobooks from Audiobookshelf, partly built
+added: '2026-12-31'
+risk_note: Young project with one main developer.
+facts:
+  stars: 88
+  outsiders: 8
+  open_issues: 27
+  closed_issues: 263
+  releases: 71
+  last_release: '2026-12-24'
+  pushed: '2026-12-30'
+  licence: AGPL-3.0
+  language: Dart
+  as_of: '2026-12-30'

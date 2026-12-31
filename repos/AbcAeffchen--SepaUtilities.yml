@@ -1,0 +1,33 @@
+repo: AbcAeffchen/SepaUtilities
+theme: payments
+verdict: take_over
+what: PHP helper that checks bank details for SEPA payments, such as IBANs, creditor numbers
+  and names.
+why: It catches typing errors before a payment fails. It has been quiet since August 2025,
+  and it wrongly rejects every IBAN from Angola and Bahrain.
+first_step: 'Test pull request 11: the patterns for AO and BH in src/SepaUtilities.php start
+  with AL by mistake. Run phpunit --filter testCheckIBAN and post the result.'
+scores:
+  potential: 2
+  opening: 4
+  usability: 4
+  proof: 3
+  effort: 2
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/AbcAeffchen/SepaUtilities/pull/11
+  date: '2026-09-25'
+  note: Outsider fixes the wrong country codes; no merge yet
+added: '2026-12-31'
+facts:
+  stars: 31
+  outsiders: 9
+  open_issues: 0
+  closed_issues: 4
+  releases: 24
+  last_release: '2025-05-16'
+  pushed: '2025-08-22'
+  licence: LGPL-3.0
+  language: PHP
+  as_of: '2026-12-30'

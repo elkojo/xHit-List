@@ -6,7 +6,7 @@ Every place `harvest.py` looks for candidates, capped at 100. Past the
 cap a new source has to displace a worse one: move the loser to the
 [retired](#retired) table with a reason, so nobody re-adds it next month.
 
-`98/100 active` · `19 retired` · updated 2026-12-30
+`98/100 active` · `19 retired` · updated 2026-12-31
 
 | group | what it means | sources |
 |---|---|---:|

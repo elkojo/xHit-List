@@ -49,7 +49,10 @@ evidence:
 - url: https://lemmy.ml/post/52400553
   date: '2026-09-07'
   note: ID-scanning vendor leaked a live feed of every scan for a year
+- url: https://netzpolitik.org/2026/kampagne-gegen-kids-act-digital-und-jugendorganisationen-warnen-vor-digitalem-hausarrest/
+  date: '2026-12-29'
+  note: 13 organisations oppose age checks by EU wallet or face scan
 first_seen: '2026-09-13'
-last_scored: '2026-12-30'
+last_scored: '2026-12-31'
 rubric_version: 1
 xhit: 4.17

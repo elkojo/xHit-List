@@ -1,0 +1,33 @@
+repo: JSv4/Docxodus
+theme: civic
+verdict: use
+what: Compares two Word documents and writes a third with real tracked changes that Word can
+  accept or reject. Works without Word, also in the browser.
+why: Comparing contracts usually needs Word or a paid legal tool. An outside benchmark measured
+  it against Word itself and named it best for comparing in the browser.
+first_step: 'Download "redline" for your system from the latest release and run: redline old.docx
+  new.docx out.docx. Open the result in Word or LibreOffice and check a few changes.'
+scores:
+  potential: 3
+  opening: 2
+  usability: 5
+  proof: 3
+  effort: 1
+  risk: 1
+ai: assisted
+evidence:
+- url: https://github.com/JSv4/Docxodus/issues/1918
+  date: '2026-12-07'
+  note: Outside benchmark reports its results against Word
+added: '2026-12-31'
+facts:
+  stars: 137
+  outsiders: 5
+  open_issues: 2
+  closed_issues: 734
+  releases: 97
+  last_release: '2026-12-29'
+  pushed: '2026-12-30'
+  licence: MIT
+  language: C#
+  as_of: '2026-12-30'

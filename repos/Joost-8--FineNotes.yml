@@ -1,0 +1,36 @@
+repo: Joost-8/FineNotes
+theme: self-hosted
+verdict: use
+what: 'Handwriting notebooks inside Obsidian, in the style of Goodnotes: real pages, PDF notes
+  and search in your handwriting, all saved as plain files.'
+why: It replaces a subscription app without locking your notes in. It works with Apple Pencil,
+  Android pens and drawing tablets, and the owner ships test versions for reported problems.
+first_step: Install FineNotes from the community plugins in Obsidian, or try the demo on finenotes.app
+  first. On an Android tablet, also switch on "Draw ahead of the pen" under Troubleshooting.
+scores:
+  potential: 3
+  opening: 3
+  usability: 5
+  proof: 4
+  effort: 1
+  risk: 2
+ai: assisted
+evidence:
+- url: https://github.com/Joost-8/FineNotes/issues/287
+  date: '2026-11-21'
+  note: Reports slow ink on Android; new option released in response
+- url: https://github.com/Joost-8/FineNotes/issues/632
+  date: '2026-12-28'
+  note: Setting for new notebooks is ignored
+added: '2026-12-31'
+facts:
+  stars: 105
+  outsiders: 16
+  open_issues: 19
+  closed_issues: 92
+  releases: 49
+  last_release: '2026-12-22'
+  pushed: '2026-12-30'
+  licence: GPL-3.0
+  language: TypeScript
+  as_of: '2026-12-30'

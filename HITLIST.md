@@ -6,7 +6,7 @@ Top 30 projects worth building, ranked by reward against effort and
 weighted toward breaking closed source, state service monopolies and
 pseudo-monopolies.
 
-`18/30 live` · `rubric v1` · updated 2026-12-30
+`22/30 live` · `rubric v1` · updated 2026-12-31
 
 | # | idea | xhit | target | R | D | E | Dm | M | evidence |
 |---:|---|---:|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -16,18 +16,22 @@ pseudo-monopolies.
 | 4 | **[Compliance tracker for EU smartphone repair obligations](#repair-info-compliance-tracker)** | 5.60 | EPREL, the EU energy-label product database <sup>state service</sup> | 3 | 3 | 2 | 2 | 1 | [2026-09-10](https://www.ifixit.com/News/119217/one-year-into-eu-ecodesign-rules-80-of-smartphones-lack-repair-info) |
 | 5 | **[Per-device telemetry watch for smart TVs and appliances](#lan-telemetry-observatory)** | 5.43 | Smart TV and appliance firmware (LG webOS, Samsung Tizen) <sup>closed source</sup> | 4 | 3 | 3 | 5 | 1 | [2026-11-01](https://news.ycombinator.com/item?id=50328896) |
 | 6 | **[Evidence kit for illegal cookie banners](#consent-banner-evidence-kit)** | 5.33 | IAB TCF consent-management platforms <sup>pseudo-monopoly</sup> | 3 | 3 | 2 | 4 | 2 | [2026-10-29](https://noyb.eu/en/noyb-win-french-electronics-retailer-fnac-darty-fined-eu7-million) |
-| 7 | **[Appeal kit for people locked out of a platform account](#platform-lockout-appeal-kit)** | 5.20 | Apple, Google and Wix account suspensions <sup>pseudo-monopoly</sup> | 3 | 2 | 2 | 3 | 1 | [2026-12-19](https://news.ycombinator.com/item?id=50962809) |
-| 8 | **[Checker for cloud switching fees the EU bans in January](#cloud-switching-fee-checker)** | 5.20 | AWS, Azure and other cloud providers' exit terms <sup>pseudo-monopoly</sup> | 3 | 3 | 2 | 1 | 1 | [2026-12-14](https://sapinsider.org/articles/eu-data-act-bans-cloud-switching-charges-2027/) |
-| 9 | **[How to take your car's modem offline, model by model](#car-modem-offline-atlas)** | 4.57 | Carmaker telematics (Toyota, GM, Honda and others) <sup>closed source</sup> | 3 | 3 | 3 | 4 | 1 | [2026-12-11](https://programming.dev/post/60674469) |
-| 10 | **[Self-hosted engine for GDPR access and erasure requests](#self-hosted-sar-engine)** | 4.57 | Data-broker removal subscriptions (Incogni, DeleteMe) <sup>closed source</sup> | 4 | 2 | 3 | 4 | 1 | [2026-09-10](https://noyb.eu/en/schufa-insists-shadow-database-noyb-lawsuit-now-certain) |
-| 11 | **[Monitor of websites that lock out privacy tools](#privacy-tool-breakage-monitor)** | 4.33 | Cloudflare bot checks <sup>pseudo-monopoly</sup> | 3 | 2 | 2 | 3 | 2 | [2026-12-20](https://lemmy.ml/post/56812152) |
-| 12 | **[Escape hatch for SmartThings now that its API costs money](#smartthings-exit-exporter)** | 4.29 | Samsung SmartThings cloud <sup>closed source</sup> | 3 | 3 | 2 | 3 | 3 | [2026-11-04](https://community.smartthings.com/t/311942) |
-| 13 | **[Open age-verification client for de-Googled and Linux devices](#open-age-verification-client)** | 4.17 | EU age-verification and eID wallet apps <sup>state service</sup> | 5 | 5 | 4 | 5 | 4 | [2026-09-07](https://edri.org/our-work/eu-age-verification-tool-does-not-solve-privacy-concerns/) |
-| 14 | **[Triage your Android apps before Google's sideload cutoff](#play-store-exit-triage)** | 4.00 | Google Play app distribution <sup>pseudo-monopoly</sup> | 3 | 2 | 2 | 4 | 3 | [2026-09-10](https://discuss.privacyguides.net/t/best-android-privacy-friendly-keyboard-after-google-blocks-non-play-store-in-2027/40598) |
-| 15 | **[Self-hosted archive of free EU stock trade data](#eu-trade-data-archive)** | 4.00 | Paid market data vendors <sup>pseudo-monopoly</sup> | 3 | 3 | 3 | 2 | 1 | [2026-12-21](https://news.ycombinator.com/item?id=50987780) |
-| 16 | **[One guided move out of Proton: mail, calendar, passwords, files](#proton-exit-kit)** | 4.00 | Proton's bundled suite <sup>closed source</sup> | 3 | 3 | 3 | 4 | 2 | [2026-11-06](https://jlai.lu/post/45818039) |
-| 17 | **[Open viewer for Google Earth Pro projects before it retires](#earth-pro-project-rescue)** | 3.33 | Google Earth Pro desktop <sup>closed source</sup> | 3 | 3 | 4 | 3 | 1 | [2026-07-16](https://hackaday.com/2026/07/16/google-earth-desktop-client-to-be-retired-in-2027/) |
-| 18 | **[Community server for the last AGPL AppFlowy release](#appflowy-open-server)** | 2.33 | AppFlowy open-core relicensing <sup>closed source</sup> | 3 | 3 | 4 | 2 | 4 | [2026-09-11](https://github.com/AppFlowy-IO/AppFlowy-Cloud) |
+| 7 | **[Get told when a service claims your data for AI training](#ai-clause-watch)** | 5.20 | Consumer terms that claim AI training rights (Sony, Etsy, Chamberlain) <sup>closed source</sup> | 3 | 2 | 2 | 3 | 1 | [2026-12-29](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training) |
+| 8 | **[Independent checksum record for Ansible Galaxy releases](#galaxy-release-witness)** | 5.20 | Ansible Galaxy (Red Hat) <sup>pseudo-monopoly</sup> | 3 | 2 | 2 | 3 | 1 | [2026-12-29](https://lava.security/blog/ansible-galaxy-zero-day-breach) |
+| 9 | **[Appeal kit for people locked out of a platform account](#platform-lockout-appeal-kit)** | 5.20 | Apple, Google and Wix account suspensions <sup>pseudo-monopoly</sup> | 3 | 2 | 2 | 3 | 1 | [2026-12-19](https://news.ycombinator.com/item?id=50962809) |
+| 10 | **[Checker for cloud switching fees the EU bans in January](#cloud-switching-fee-checker)** | 5.20 | AWS, Azure and other cloud providers' exit terms <sup>pseudo-monopoly</sup> | 3 | 3 | 2 | 1 | 1 | [2026-12-14](https://sapinsider.org/articles/eu-data-act-bans-cloud-switching-charges-2027/) |
+| 11 | **[Open checker and filer for the Czech monthly employer report](#jmhz-open-filer)** | 4.57 | Czech monthly employer report (JMHZ) and ePortál ČSSZ <sup>state service</sup> | 3 | 3 | 3 | 4 | 1 | [2026-12-15](https://github.com/davnozdu/money-s3-jmhz) |
+| 12 | **[How to take your car's modem offline, model by model](#car-modem-offline-atlas)** | 4.57 | Carmaker telematics (Toyota, GM, Honda and others) <sup>closed source</sup> | 3 | 3 | 3 | 4 | 1 | [2026-12-11](https://programming.dev/post/60674469) |
+| 13 | **[Self-hosted engine for GDPR access and erasure requests](#self-hosted-sar-engine)** | 4.57 | Data-broker removal subscriptions (Incogni, DeleteMe) <sup>closed source</sup> | 4 | 2 | 3 | 4 | 1 | [2026-09-10](https://noyb.eu/en/schufa-insists-shadow-database-noyb-lawsuit-now-certain) |
+| 14 | **[Monitor of websites that lock out privacy tools](#privacy-tool-breakage-monitor)** | 4.33 | Cloudflare bot checks <sup>pseudo-monopoly</sup> | 3 | 2 | 2 | 3 | 2 | [2026-12-20](https://lemmy.ml/post/56812152) |
+| 15 | **[Escape hatch for SmartThings now that its API costs money](#smartthings-exit-exporter)** | 4.29 | Samsung SmartThings cloud <sup>closed source</sup> | 3 | 3 | 2 | 3 | 3 | [2026-11-04](https://community.smartthings.com/t/311942) |
+| 16 | **[See what a desktop app reads about your computer](#desktop-app-inspection-register)** | 4.29 | Closed desktop apps with broad access to your computer <sup>closed source</sup> | 3 | 2 | 3 | 5 | 1 | [2026-12-29](https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/) |
+| 17 | **[Open age-verification client for de-Googled and Linux devices](#open-age-verification-client)** | 4.17 | EU age-verification and eID wallet apps <sup>state service</sup> | 5 | 5 | 4 | 5 | 4 | [2026-12-29](https://netzpolitik.org/2026/kampagne-gegen-kids-act-digital-und-jugendorganisationen-warnen-vor-digitalem-hausarrest/) |
+| 18 | **[Triage your Android apps before Google's sideload cutoff](#play-store-exit-triage)** | 4.00 | Google Play app distribution <sup>pseudo-monopoly</sup> | 3 | 2 | 2 | 4 | 3 | [2026-09-10](https://discuss.privacyguides.net/t/best-android-privacy-friendly-keyboard-after-google-blocks-non-play-store-in-2027/40598) |
+| 19 | **[Self-hosted archive of free EU stock trade data](#eu-trade-data-archive)** | 4.00 | Paid market data vendors <sup>pseudo-monopoly</sup> | 3 | 3 | 3 | 2 | 1 | [2026-12-21](https://news.ycombinator.com/item?id=50987780) |
+| 20 | **[One guided move out of Proton: mail, calendar, passwords, files](#proton-exit-kit)** | 4.00 | Proton's bundled suite <sup>closed source</sup> | 3 | 3 | 3 | 4 | 2 | [2026-11-06](https://jlai.lu/post/45818039) |
+| 21 | **[Open viewer for Google Earth Pro projects before it retires](#earth-pro-project-rescue)** | 3.33 | Google Earth Pro desktop <sup>closed source</sup> | 3 | 3 | 4 | 3 | 1 | [2026-07-16](https://hackaday.com/2026/07/16/google-earth-desktop-client-to-be-retired-in-2027/) |
+| 22 | **[Community server for the last AGPL AppFlowy release](#appflowy-open-server)** | 2.33 | AppFlowy open-core relicensing <sup>closed source</sup> | 3 | 3 | 4 | 2 | 4 | [2026-09-11](https://github.com/AppFlowy-IO/AppFlowy-Cloud) |
 
 <sub>R reward · D disruption · E effort (lower is easier) · Dm demand · M moat risk. See [rubric/SCORING.md](rubric/SCORING.md).</sub>
 
@@ -133,9 +137,45 @@ pseudo-monopolies.
 
 <sub>first seen 2026-09-13 · last scored 2026-12-30 · rubric v1</sub>
 
+### ai-clause-watch
+
+**7. Get told when a service claims your data for AI training** — xhit **5.20**
+
+*What:* You list the services you use. It follows their terms through Open Terms Archive, flags clauses that claim your data for AI training, shows the exact change, and drafts an objection letter for your country.
+
+*Target:* Consumer terms that claim AI training rights (Sony, Etsy, Chamberlain) (closed source) — New terms take effect quietly, sometimes months before users hear of them. Under public pressure at least one company has already withdrawn much of its claim.
+
+*Why now:* PlayStation users learned in late December about terms in force since September. Etsy sellers closed shops over a similar clause, and Chamberlain backed down after an outcry. Open Terms Archive already collects the documents; what is missing is the alert for one person and the letter to send.
+
+*Scores:* reward 3 · disruption 2 · effort 2 · demand 3 · moat risk 1
+
+*Already started by:* [OpenTermsArchive/engine](https://github.com/OpenTermsArchive/engine)
+
+*Legal note:* A drafted letter is not legal advice. The right to object differs by country and by the legal basis the company claims, so each template needs a check by a lawyer.
+
+*Evidence:* [2026-12-29](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training) · [2026-12-06](https://lemmy.world/post/55288711) · [2026-12-04](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license)
+
+<sub>first seen 2026-12-31 · last scored 2026-12-31 · rubric v1</sub>
+
+### galaxy-release-witness
+
+**8. Independent checksum record for Ansible Galaxy releases** — xhit **5.20**
+
+*What:* A public, append-only record of checksums for every Galaxy release, each compared with the matching tag in its source repository, plus a command that checks your installed collections against it.
+
+*Target:* Ansible Galaxy (Red Hat) (pseudo-monopoly) — It is the default source for Ansible content, and for unsigned collections the verify command compares your files with a copy held by Galaxy itself.
+
+*Why now:* After a zero-day used on 7 December exposed the tokens of 12 administrators, one analysis told users to compare files with a source outside Galaxy. By hand, that means finding the right tag for every collection. Red Hat reports no tampering, but only an independent record lets users confirm that themselves.
+
+*Scores:* reward 3 · disruption 2 · effort 2 · demand 3 · moat risk 1
+
+*Evidence:* [2026-12-29](https://lava.security/blog/ansible-galaxy-zero-day-breach) · [2026-12-28](https://news.ycombinator.com/item?id=51079983) · [2026-12-28](https://lemmy.nocturnal.garden/post/1052638) · [2026-12-26](https://forum.ansible.com/t/galaxy-ansible-com-is-in-limited-functionality-mode/47041)
+
+<sub>first seen 2026-12-31 · last scored 2026-12-31 · rubric v1</sub>
+
 ### platform-lockout-appeal-kit
 
-**7. Appeal kit for people locked out of a platform account** — xhit **5.20**
+**9. Appeal kit for people locked out of a platform account** — xhit **5.20**
 
 *What:* A local tool that asks what was suspended and where you live, picks the rules that apply, writes the complaint with its deadlines, keeps the evidence log, and lists the certified bodies you can escalate to.
 
@@ -153,7 +193,7 @@ pseudo-monopolies.
 
 ### cloud-switching-fee-checker
 
-**8. Checker for cloud switching fees the EU bans in January** — xhit **5.20**
+**10. Checker for cloud switching fees the EU bans in January** — xhit **5.20**
 
 *What:* A local tool that reads a cloud bill, flags switching and egress charges the Data Act forbids, and drafts the switching notice with its legal deadlines: two months' notice, 30 days to move, 30 days to retrieve data.
 
@@ -169,9 +209,27 @@ pseudo-monopolies.
 
 <sub>first seen 2026-12-30 · last scored 2026-12-30 · rubric v1</sub>
 
+### jmhz-open-filer
+
+**11. Open checker and filer for the Czech monthly employer report** — xhit **4.57**
+
+*What:* Checks a JMHZ file against the official schema and published checks before you send it, says in plain Czech which employee and field is wrong, and builds the file that ePortál ČSSZ accepts.
+
+*Target:* Czech monthly employer report (JMHZ) and ePortál ČSSZ (state service) — Every employer must file it monthly. Format and checks are public, yet employers call the errors unintelligible, and at least one payroll program charges extra for the export.
+
+*Why now:* In a survey of 448 employers, 79% complained of unintelligible error messages, 55% had paid over 5,000 CZK, and about a tenth filed without problems the first time. The state publishes the schema and the check list for developers, so a checker can run entirely on your own computer.
+
+*Scores:* reward 3 · disruption 3 · effort 3 · demand 4 · moat risk 1
+
+*Legal note:* Payroll files hold birth numbers and wages, so keep everything local. The employer stays responsible for what is filed. Law 323/2025 Sb. sets the duty.
+
+*Evidence:* [2026-12-15](https://github.com/davnozdu/money-s3-jmhz) · [2026-12-11](https://www.cssz.gov.cz/web/cz/pro-vyvojare-jmhz) · [2026-07-02](https://www.lupa.cz/aktuality/katastrofalni-dopady-a-byrokraticka-zatez-tak-asociace-malych-a-strednich-podniku-a-zivnostniku-vyhodnotila-jmhz/) · [2026-06-01](https://www.petice.com/petice_za_zrueni_povinneho_systemu_jednotneho_msiniho_hlaeni_zamstnavatele_jmhz) · [2026-05-27](https://www.lupa.cz/clanky/jmhz-stale-vykazuje-chyby-ucetni-pisou-petice-a-data-hovori-o-neuspesnych-podanich/)
+
+<sub>first seen 2026-12-31 · last scored 2026-12-31 · rubric v1</sub>
+
 ### car-modem-offline-atlas
 
-**9. How to take your car's modem offline, model by model** — xhit **4.57**
+**12. How to take your car's modem offline, model by model** — xhit **4.57**
 
 *What:* A structured, versioned guide per model and year: where the modem and antenna are, how to disconnect them reversibly, which functions stop working, and what owners report months later.
 
@@ -189,7 +247,7 @@ pseudo-monopolies.
 
 ### self-hosted-sar-engine
 
-**10. Self-hosted engine for GDPR access and erasure requests** — xhit **4.57**
+**13. Self-hosted engine for GDPR access and erasure requests** — xhit **4.57**
 
 *What:* A self-hosted tool that generates, sends and tracks Article 15 and 17 requests against a maintained controller list, parses the replies, and keeps your identity documents on your own disk.
 
@@ -207,7 +265,7 @@ pseudo-monopolies.
 
 ### privacy-tool-breakage-monitor
 
-**11. Monitor of websites that lock out privacy tools** — xhit **4.33**
+**14. Monitor of websites that lock out privacy tools** — xhit **4.33**
 
 *What:* A scheduled test that opens well-known sites with Tor, a VPN, anti-fingerprinting add-ons and email aliases, records which combination is refused, and publishes the history per site.
 
@@ -225,7 +283,7 @@ pseudo-monopolies.
 
 ### smartthings-exit-exporter
 
-**12. Escape hatch for SmartThings now that its API costs money** — xhit **4.29**
+**15. Escape hatch for SmartThings now that its API costs money** — xhit **4.29**
 
 *What:* A one-shot exporter that pulls rooms, devices, scenes and automations from the SmartThings API and writes Home Assistant YAML plus a Zigbee re-pairing plan for the hardware already on the wall.
 
@@ -241,9 +299,27 @@ pseudo-monopolies.
 
 <sub>first seen 2026-09-12 · last scored 2026-12-30 · rubric v1</sub>
 
+### desktop-app-inspection-register
+
+**16. See what a desktop app reads about your computer** — xhit **4.29**
+
+*What:* A local recorder for Windows, macOS and Linux that logs which files, settings and system queries an app touches, sorts them into plain categories, and lets people publish the result to a searchable register.
+
+*Target:* Closed desktop apps with broad access to your computer (closed source) — They ask for full disk or screen access, and nobody outside can see what they read. Android apps have a public tracker register; we found none for desktop apps.
+
+*Why now:* Two cases drew over 1,000 points each on Hacker News this week: an interview app that demands full disk access, and a hidden device check in Claude Desktop that its maker then removed. Both came to light because individuals looked closely. A shared recorder makes such checks routine and comparable between versions.
+
+*Scores:* reward 3 · disruption 2 · effort 3 · demand 5 · moat risk 1
+
+*Legal note:* Watching what software does on your own computer is generally allowed, but some licences forbid analysis. Publish observed behaviour, not decompiled code, and give vendors a way to reply.
+
+*Evidence:* [2026-12-29](https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/) · [2026-12-28](https://news.ycombinator.com/item?id=51090202) · [2026-12-28](https://news.ycombinator.com/item?id=51093851) · [2026-12-28](https://forum.level1techs.com/t/claude-desktop-quietly-collecting-system-information/262781)
+
+<sub>first seen 2026-12-31 · last scored 2026-12-31 · rubric v1</sub>
+
 ### open-age-verification-client
 
-**13. Open age-verification client for de-Googled and Linux devices** — xhit **4.17**
+**17. Open age-verification client for de-Googled and Linux devices** — xhit **4.17**
 
 *What:* A client implementing the EU age-verification spec's proofs on GrapheneOS, LineageOS and Linux phones, using device-held keys instead of Google or Apple attestation.
 
@@ -255,13 +331,13 @@ pseudo-monopolies.
 
 *Legal note:* Verifiers may refuse any client without vendor attestation, so shipping this probably means arguing device neutrality with a regulator as well as writing code. The California licence exemption is the strongest precedent to lean on.
 
-*Evidence:* [2026-09-07](https://edri.org/our-work/eu-age-verification-tool-does-not-solve-privacy-concerns/) · [2026-09-07](https://lemmy.ml/post/52400553) · [2026-08-30](https://lemmy.ml/post/52060560) · [2026-08-28](https://lemmy.ml/post/52003644) · [2026-08-19](https://chachara.club/post/1541945) · [2026-07-14](https://news.ycombinator.com/item?id=48903777)
+*Evidence:* [2026-12-29](https://netzpolitik.org/2026/kampagne-gegen-kids-act-digital-und-jugendorganisationen-warnen-vor-digitalem-hausarrest/) · [2026-09-07](https://edri.org/our-work/eu-age-verification-tool-does-not-solve-privacy-concerns/) · [2026-09-07](https://lemmy.ml/post/52400553) · [2026-08-30](https://lemmy.ml/post/52060560) · [2026-08-28](https://lemmy.ml/post/52003644) · [2026-08-19](https://chachara.club/post/1541945)
 
-<sub>first seen 2026-09-13 · last scored 2026-12-30 · rubric v1</sub>
+<sub>first seen 2026-09-13 · last scored 2026-12-31 · rubric v1</sub>
 
 ### play-store-exit-triage
 
-**14. Triage your Android apps before Google's sideload cutoff** — xhit **4.00**
+**18. Triage your Android apps before Google's sideload cutoff** — xhit **4.00**
 
 *What:* An on-device inventory that flags which installed apps depend on Play distribution, finds each one's F-Droid, Codeberg or GitHub release channel, and exports an Obtainium import file.
 
@@ -279,7 +355,7 @@ pseudo-monopolies.
 
 ### eu-trade-data-archive
 
-**15. Self-hosted archive of free EU stock trade data** — xhit **4.00**
+**19. Self-hosted archive of free EU stock trade data** — xhit **4.00**
 
 *What:* A small collector that downloads the free delayed trade files from EU and UK exchanges every day, converts them to one format, and keeps your own history in Parquet.
 
@@ -297,7 +373,7 @@ pseudo-monopolies.
 
 ### proton-exit-kit
 
-**16. One guided move out of Proton: mail, calendar, passwords, files** — xhit **4.00**
+**20. One guided move out of Proton: mail, calendar, passwords, files** — xhit **4.00**
 
 *What:* A local tool that walks through each Proton export, checks nothing is missing, converts folders, labels, calendars and passwords to standard formats, and loads them into the providers you chose.
 
@@ -313,7 +389,7 @@ pseudo-monopolies.
 
 ### earth-pro-project-rescue
 
-**17. Open viewer for Google Earth Pro projects before it retires** — xhit **3.33**
+**21. Open viewer for Google Earth Pro projects before it retires** — xhit **3.33**
 
 *What:* A desktop viewer that opens KML and KMZ projects with tours, overlays and measurements intact, on open imagery or any map server you choose, and reports what it could not convert.
 
@@ -329,7 +405,7 @@ pseudo-monopolies.
 
 ### appflowy-open-server
 
-**18. Community server for the last AGPL AppFlowy release** — xhit **2.33**
+**22. Community server for the last AGPL AppFlowy release** — xhit **2.33**
 
 *What:* A maintained fork of the archived AppFlowy server that keeps the collaboration, auth and storage endpoints working for the open clients, with no seat count and no commercial image in the path.
 

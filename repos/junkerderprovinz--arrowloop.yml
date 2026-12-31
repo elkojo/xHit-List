@@ -1,0 +1,38 @@
+repo: junkerderprovinz/arrowloop
+theme: self-hosted
+verdict: use
+what: Keeps two folders in step, for example a laptop and a NAS or a phone and a WebDAV cloud.
+  It lists every change first and stops rather than delete too much.
+why: It aims to replace the paid GoodSync and runs on Docker, Windows, macOS, Linux and Android,
+  with over 60 storage types through rclone.
+first_step: Install the desktop app and create a job between two test folders. Delete a few
+  files on one side, then read the plan it shows before you run it.
+scores:
+  potential: 3
+  opening: 3
+  usability: 5
+  proof: 3
+  effort: 1
+  risk: 3
+ai: generated
+evidence:
+- url: https://github.com/junkerderprovinz/arrowloop/issues/423
+  date: '2026-12-30'
+  note: Asks to fill in the Nextcloud address automatically
+- url: https://github.com/junkerderprovinz/arrowloop/issues/424
+  date: '2026-12-30'
+  note: Report about memory use in the preview
+added: '2026-12-31'
+risk_note: About four months old and changing very fast. Keep a separate backup until you
+  trust it with real data.
+facts:
+  stars: 114
+  outsiders: 13
+  open_issues: 4
+  closed_issues: 179
+  releases: 26
+  last_release: '2026-12-29'
+  pushed: '2026-12-30'
+  licence: AGPL-3.0
+  language: TypeScript
+  as_of: '2026-12-30'

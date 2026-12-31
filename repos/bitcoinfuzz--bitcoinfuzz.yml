@@ -1,0 +1,40 @@
+repo: bitcoinfuzz/bitcoinfuzz
+theme: bitcoin
+verdict: contribute
+what: Feeds the same random input to several Bitcoin and Lightning programs and reports where
+  they disagree. Such differences can become serious bugs.
+why: Outsiders regularly find real differences between major projects with it. The list of
+  missing tests is public, and several have waited for more than a year.
+first_step: Read CONTRIBUTING.md and build it with Docker. Then comment on issue 164, which
+  asks for a BOLT12 invoice request test. The custommutator folder covers offers and invoices,
+  but not requests.
+scores:
+  potential: 4
+  opening: 4
+  usability: 3
+  proof: 4
+  effort: 2
+  risk: 1
+ai: assisted
+evidence:
+- url: https://github.com/bitcoinfuzz/bitcoinfuzz/issues/670
+  date: '2026-10-05'
+  note: Contributor shows Core and rust-miniscript disagree within seconds
+- url: https://github.com/bitcoinfuzz/bitcoinfuzz/issues/748
+  date: '2026-12-16'
+  note: One extra byte makes one Lightning program fail
+- url: https://github.com/bitcoinfuzz/bitcoinfuzz/issues/164
+  date: '2025-05-09'
+  note: Open request for a BOLT12 invoice request test
+added: '2026-12-31'
+facts:
+  stars: 101
+  outsiders: 15
+  open_issues: 16
+  closed_issues: 136
+  releases: 0
+  last_release: ''
+  pushed: '2026-12-29'
+  licence: MIT
+  language: C++
+  as_of: '2026-12-30'

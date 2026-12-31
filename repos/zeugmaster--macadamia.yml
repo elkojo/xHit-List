@@ -1,0 +1,39 @@
+repo: zeugmaster/macadamia
+theme: bitcoin
+verdict: contribute
+what: iPhone wallet for Cashu, a form of digital cash on top of Bitcoin that hides who paid
+  whom.
+why: A native iPhone app for private payments. Users send detailed reports and pull requests,
+  and the owner is open to this one.
+first_step: 'Do issue 52: hide old payments when their only mint was removed. EventList.swift
+  already skips entries that are not marked visible, so removing a mint only has to clear
+  that mark.'
+scores:
+  potential: 3
+  opening: 4
+  usability: 3
+  proof: 4
+  effort: 1
+  risk: 4
+ai: none
+evidence:
+- url: https://github.com/zeugmaster/macadamia/issues/52
+  date: '2025-11-15'
+  note: Asks to hide payments of removed mints; owner is open to it
+- url: https://github.com/zeugmaster/macadamia/pull/74
+  date: '2026-06-22'
+  note: Outsider adds amounts in local currency to iMessage
+added: '2026-12-31'
+risk_note: Early beta. Its README warns that bugs can lose funds, so test only with amounts
+  you can afford to lose.
+facts:
+  stars: 96
+  outsiders: 13
+  open_issues: 19
+  closed_issues: 16
+  releases: 18
+  last_release: '2026-12-12'
+  pushed: '2026-12-29'
+  licence: MIT
+  language: Swift
+  as_of: '2026-12-30'

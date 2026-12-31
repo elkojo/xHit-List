@@ -1,0 +1,40 @@
+repo: Impressia/Impressia
+theme: decentralised
+verdict: take_over
+what: iPhone app for Pixelfed, the open alternative to Instagram. It shows only photos, so
+  the timeline stays calm.
+why: A complete, native app that people also use with other servers. Nothing has been pushed
+  since May 2026, while login and readability problems stay open.
+first_step: 'Fix issue 165 first: the comment toolbar has too little contrast in both light
+  and dark mode. It is small, comes with screenshots, and shows whether pull requests still
+  get reviewed.'
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 3
+  effort: 3
+  risk: 2
+ai: none
+evidence:
+- url: https://github.com/Impressia/Impressia/issues/165
+  date: '2026-05-14'
+  note: Comment toolbar is hard to read
+- url: https://github.com/Impressia/Impressia/issues/126
+  date: '2025-01-06'
+  note: Login gets stuck; still discussed in April 2026
+- url: https://github.com/Impressia/Impressia/issues/133
+  date: '2025-02-24'
+  note: User happily runs it with GoToSocial
+added: '2026-12-31'
+facts:
+  stars: 121
+  outsiders: 11
+  open_issues: 20
+  closed_issues: 68
+  releases: 21
+  last_release: '2026-05-20'
+  pushed: '2026-05-20'
+  licence: Apache-2.0
+  language: Swift
+  as_of: '2026-12-30'

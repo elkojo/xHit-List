@@ -1,0 +1,36 @@
+repo: adrbn/aura
+theme: self-hosted
+verdict: use
+what: Plays the music on your Navidrome or Subsonic server on iPhone, iPad, Apple Watch, Mac
+  and Apple TV, with lyrics, offline copies and lossless sound.
+why: Free and in the App Store, and one app covers phone, tablet, watch, computer and TV.
+  Many outsiders send requests, and the owner often answers the same day.
+first_step: Install Aura from the App Store, enter your Navidrome address, and save one album
+  for offline use. No server yet? It also plays without one.
+scores:
+  potential: 3
+  opening: 2
+  usability: 5
+  proof: 4
+  effort: 1
+  risk: 2
+ai: none
+evidence:
+- url: https://github.com/adrbn/aura/issues/97
+  date: '2026-12-30'
+  note: Asks for a self-hosted server for the yearly review; answered the same day
+- url: https://github.com/adrbn/aura/issues/74
+  date: '2026-12-19'
+  note: Request for a screensaver
+added: '2026-12-31'
+facts:
+  stars: 82
+  outsiders: 21
+  open_issues: 7
+  closed_issues: 70
+  releases: 34
+  last_release: '2026-12-29'
+  pushed: '2026-12-29'
+  licence: GPL-3.0
+  language: Swift
+  as_of: '2026-12-30'

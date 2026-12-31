@@ -1,0 +1,37 @@
+repo: shopstr-eng/shopstr
+theme: nostr
+verdict: contribute
+what: Open marketplace on Nostr where people sell to each other for Bitcoin, without a company
+  in between.
+why: A working shop with many contributors. Sellers still cannot see what buyers wrote for
+  them, such as the text to print on a mug, and a fix is waiting.
+first_step: Run pull request 1144 on your computer, place a test order that asks the buyer
+  a question, and report whether the seller now sees the answer.
+scores:
+  potential: 3
+  opening: 4
+  usability: 2
+  proof: 4
+  effort: 1
+  risk: 3
+ai: assisted
+evidence:
+- url: https://github.com/shopstr-eng/shopstr/issues/1143
+  date: '2026-12-28'
+  note: Sellers cannot see the information they ask buyers for
+- url: https://github.com/shopstr-eng/shopstr/issues/803
+  date: '2026-12-04'
+  note: No automatic check that the app still builds
+added: '2026-12-31'
+risk_note: It handles payments and has no company to appeal to when a trade goes wrong.
+facts:
+  stars: 109
+  outsiders: 13
+  open_issues: 52
+  closed_issues: 198
+  releases: 0
+  last_release: ''
+  pushed: '2026-12-29'
+  licence: GPL-3.0
+  language: TypeScript
+  as_of: '2026-12-30'

@@ -1,0 +1,38 @@
+slug: ai-clause-watch
+title: Get told when a service claims your data for AI training
+status: live
+pinned: false
+target:
+  kind: closed_source
+  name: Consumer terms that claim AI training rights (Sony, Etsy, Chamberlain)
+  why_vulnerable: New terms take effect quietly, sometimes months before users hear of them.
+    Under public pressure at least one company has already withdrawn much of its claim.
+what: You list the services you use. It follows their terms through Open Terms Archive, flags
+  clauses that claim your data for AI training, shows the exact change, and drafts an objection
+  letter for your country.
+rationale: PlayStation users learned in late December about terms in force since September.
+  Etsy sellers closed shops over a similar clause, and Chamberlain backed down after an outcry.
+  Open Terms Archive already collects the documents; what is missing is the alert for one
+  person and the letter to send.
+scores:
+  reward: 3
+  disruption: 2
+  effort: 2
+  demand: 3
+  moat_risk: 1
+evidence:
+- url: https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training
+  date: '2026-12-29'
+  note: In force since 29 September, users told in late December
+- url: https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
+  date: '2026-12-04'
+  note: Company withdraws much of its AI licence after an outcry
+- url: https://lemmy.world/post/55288711
+  date: '2026-12-06'
+  note: '412 points: Etsy sellers close shops over an AI clause'
+first_seen: '2026-12-31'
+last_scored: '2026-12-31'
+rubric_version: 1
+legal_note: A drafted letter is not legal advice. The right to object differs by country and
+  by the legal basis the company claims, so each template needs a check by a lawyer.
+xhit: 5.2

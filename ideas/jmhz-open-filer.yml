@@ -1,0 +1,45 @@
+slug: jmhz-open-filer
+title: Open checker and filer for the Czech monthly employer report
+status: live
+pinned: false
+target:
+  kind: state_service
+  name: Czech monthly employer report (JMHZ) and ePortál ČSSZ
+  why_vulnerable: Every employer must file it monthly. Format and checks are public, yet employers
+    call the errors unintelligible, and at least one payroll program charges extra for the
+    export.
+what: Checks a JMHZ file against the official schema and published checks before you send
+  it, says in plain Czech which employee and field is wrong, and builds the file that ePortál
+  ČSSZ accepts.
+rationale: In a survey of 448 employers, 79% complained of unintelligible error messages,
+  55% had paid over 5,000 CZK, and about a tenth filed without problems the first time. The
+  state publishes the schema and the check list for developers, so a checker can run entirely
+  on your own computer.
+scores:
+  reward: 3
+  disruption: 3
+  effort: 3
+  demand: 4
+  moat_risk: 1
+evidence:
+- url: https://www.lupa.cz/aktuality/katastrofalni-dopady-a-byrokraticka-zatez-tak-asociace-malych-a-strednich-podniku-a-zivnostniku-vyhodnotila-jmhz/
+  date: '2026-07-02'
+  note: 'Survey of 448 employers: 79% name unintelligible error messages'
+- url: https://www.lupa.cz/clanky/jmhz-stale-vykazuje-chyby-ucetni-pisou-petice-a-data-hovori-o-neuspesnych-podanich/
+  date: '2026-05-27'
+  note: Accountants petition; data shows failed submissions
+- url: https://www.petice.com/petice_za_zrueni_povinneho_systemu_jednotneho_msiniho_hlaeni_zamstnavatele_jmhz
+  date: '2026-06-01'
+  note: Petition against the system with 2,874 signatures
+- url: https://github.com/davnozdu/money-s3-jmhz
+  date: '2026-12-15'
+  note: One user wrote an exporter because the official one is paid
+- url: https://www.cssz.gov.cz/web/cz/pro-vyvojare-jmhz
+  date: '2026-12-11'
+  note: Official developer page with schema and check list
+first_seen: '2026-12-31'
+last_scored: '2026-12-31'
+rubric_version: 1
+legal_note: Payroll files hold birth numbers and wages, so keep everything local. The employer
+  stays responsible for what is filed. Law 323/2025 Sb. sets the duty.
+xhit: 4.57

@@ -1,0 +1,37 @@
+repo: Techlm77/NowCaption
+theme: local-ai
+verdict: use
+what: Live captions for Linux in a small floating window, for calls, videos and games. Works
+  offline in 30 languages and is made for deaf people.
+why: The owner turns requests into releases within days and thinks carefully about how deaf
+  people read. It also covers calls and games, not only videos with their own subtitles.
+first_step: Install the Flatpak with the command in the README, play a video, and check the
+  captions. Other languages are under More options, about 120 MB each.
+scores:
+  potential: 4
+  opening: 3
+  usability: 5
+  proof: 4
+  effort: 1
+  risk: 2
+ai: none
+evidence:
+- url: https://github.com/Techlm77/NowCaption/issues/24
+  date: '2026-12-29'
+  note: Asks for a counter of unread lines; released a day later
+- url: https://github.com/Techlm77/NowCaption/issues/16
+  date: '2026-12-19'
+  note: Asks for offline translation; now planned
+added: '2026-12-31'
+risk_note: Young project with one developer.
+facts:
+  stars: 40
+  outsiders: 10
+  open_issues: 4
+  closed_issues: 15
+  releases: 69
+  last_release: '2026-12-30'
+  pushed: '2026-12-30'
+  licence: MIT
+  language: Python
+  as_of: '2026-12-30'

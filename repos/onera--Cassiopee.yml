@@ -1,0 +1,33 @@
+repo: onera/Cassiopee
+theme: engineering
+verdict: contribute
+what: Python toolkit from the French aerospace lab ONERA for preparing meshes and processing
+  results of flow simulations.
+why: Serious research software, in use since the early 2000s and open since 2024. Linux users
+  can now install it with pip; Windows users still cannot.
+first_step: Ask in issue 607 whether the volunteer is still working on Windows. If not, adapt
+  tools/buildWheels.sh, which makes the Linux packages, to a Windows machine on GitHub Actions.
+scores:
+  potential: 3
+  opening: 3
+  usability: 4
+  proof: 4
+  effort: 2
+  risk: 1
+ai: none
+evidence:
+- url: https://github.com/onera/Cassiopee/issues/607
+  date: '2026-03-13'
+  note: Asks for pip or conda packages on Windows; maintainer explains the new build
+added: '2026-12-31'
+facts:
+  stars: 42
+  outsiders: 10
+  open_issues: 3
+  closed_issues: 31
+  releases: 2
+  last_release: '2026-11-06'
+  pushed: '2026-12-30'
+  licence: LGPL-3.0
+  language: C
+  as_of: '2026-12-30'

@@ -1,0 +1,43 @@
+slug: desktop-app-inspection-register
+title: See what a desktop app reads about your computer
+status: live
+pinned: false
+target:
+  kind: closed_source
+  name: Closed desktop apps with broad access to your computer
+  why_vulnerable: They ask for full disk or screen access, and nobody outside can see what
+    they read. Android apps have a public tracker register; we found none for desktop apps.
+what: A local recorder for Windows, macOS and Linux that logs which files, settings and system
+  queries an app touches, sorts them into plain categories, and lets people publish the result
+  to a searchable register.
+rationale: 'Two cases drew over 1,000 points each on Hacker News this week: an interview app
+  that demands full disk access, and a hidden device check in Claude Desktop that its maker
+  then removed. Both came to light because individuals looked closely. A shared recorder makes
+  such checks routine and comparable between versions.'
+scores:
+  reward: 3
+  disruption: 2
+  effort: 3
+  demand: 5
+  moat_risk: 1
+evidence:
+- url: https://news.ycombinator.com/item?id=51090202
+  date: '2026-12-28'
+  note: '1144 points: interview app demands screen recording, accessibility and full disk
+    access'
+- url: https://news.ycombinator.com/item?id=51093851
+  date: '2026-12-28'
+  note: '1155 points: script to check whether a hidden device check ran'
+- url: https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/
+  date: '2026-12-29'
+  note: Vendor removes the check, says it was broader than needed
+- url: https://forum.level1techs.com/t/claude-desktop-quietly-collecting-system-information/262781
+  date: '2026-12-28'
+  note: Separate forum thread on the same system queries
+first_seen: '2026-12-31'
+last_scored: '2026-12-31'
+rubric_version: 1
+legal_note: Watching what software does on your own computer is generally allowed, but some
+  licences forbid analysis. Publish observed behaviour, not decompiled code, and give vendors
+  a way to reply.
+xhit: 4.29

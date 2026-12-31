@@ -1,0 +1,37 @@
+repo: MattXcz/CEZ
+theme: civic
+verdict: contribute
+what: 'Brings your electricity data from the Czech grid company ČEZ Distribuce into Home Assistant:
+  meter readings, usage, low-tariff times and outages.'
+why: Your own meter data becomes usable at home. Users write detailed reports in Czech, and
+  one has already sent a fix for shared solar power.
+first_step: 'Do issue 56: after a meter is replaced, the old one is read. Let the user choose,
+  or skip expired meters. The code that finds meters is in custom_components/cez/api.py.'
+scores:
+  potential: 3
+  opening: 4
+  usability: 4
+  proof: 4
+  effort: 1
+  risk: 3
+ai: none
+evidence:
+- url: https://github.com/MattXcz/CEZ/issues/56
+  date: '2026-11-30'
+  note: Old meter is read after a replacement
+- url: https://github.com/MattXcz/CEZ/pull/62
+  date: '2026-12-29'
+  note: Outsider fixes data for shared solar power
+added: '2026-12-31'
+risk_note: It uses the customer portal, which ČEZ can change or close at any time.
+facts:
+  stars: 7
+  outsiders: 18
+  open_issues: 6
+  closed_issues: 18
+  releases: 29
+  last_release: '2026-12-22'
+  pushed: '2026-12-22'
+  licence: MIT
+  language: Python
+  as_of: '2026-12-30'
