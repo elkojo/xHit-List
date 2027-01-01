@@ -8,7 +8,7 @@ that stops the harvester re-proposing the same dead idea every week.
 An entry comes back to life if new evidence lifts its score above the
 current rank-30 cutoff.
 
-`1 buried` · updated 2026-12-31
+`1 buried` · updated 2027-01-01
 
 | idea | xhit | target | evicted | why |
 |---|---:|---|---|---|
